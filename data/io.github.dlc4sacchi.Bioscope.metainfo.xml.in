@@ -4,9 +4,11 @@
 	<metadata_license>CC0-1.0</metadata_license>
 	<project_license>GPL-3.0-or-later</project_license>
 	<name>Bioscope</name>
-	<summary>Watch without distraction</summary>
+	<summary>Watch videos with ease</summary>
 	<description>
-	  <p>Play your favorite movies and video files without hassle. Bioscope features simple playback controls that fade out of your way when you're watching, fullscreen, a queue, previews on the seek bar, adjustable playback speed, multiple language and subtitle tracks, and screenshots — everything you need for a straightforward viewing experience.</p>
+		<p>Bioscope keeps the controls out of the way and the useful things close. Point at the seek bar to see the frame and the chapter there, line up a whole folder of episodes, and continue a film where you stopped.</p>
+		<p>Shrink the video into a small window while you do something else, show subtitles in two languages at once, or paste a link to a video. If a video is dark, sideways or out of sync, you can correct it without touching the file.</p>
+		<p>This is a beta version. Bioscope is based on Showtime, the video player of GNOME, and is developed independently.</p>
 	</description>
 	<launchable type="desktop-id">@APP_ID@.desktop</launchable>
 	<translation type="gettext">@BIN_NAME@</translation>
@@ -32,11 +34,36 @@
 	</requires>
 	<screenshots>
 		<screenshot type="default">
-			<caption>The app playing a video</caption>
-			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/1.png</image>
+			<caption>Watch a film with simple controls that fade away</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/player.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>See the frame and the chapter before you jump there</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/preview.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Line up a whole folder and change the order</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/queue.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Show subtitles in two languages at once</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/subtitles.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Choose how subtitles look</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/style.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Keep watching in a small window</caption>
+			<image type="source">https://raw.githubusercontent.com/dlc4sacchi/bioscope/main/data/screenshots/pip.png</image>
 		</screenshot>
 	</screenshots>
 	<releases>
 		@snapshot_release@
+		<release version="0.1.0" date="2026-12-31">
+			<description>
+				<p>Play local videos and web streams, preview frames on the seek bar, and resume where you left off. This first release also supports picture-in-picture and two subtitle tracks.</p>
+			</description>
+		</release>
 	</releases>
 </component>

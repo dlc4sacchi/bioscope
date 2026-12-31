@@ -7,7 +7,15 @@ from typing import TYPE_CHECKING
 
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
 
-from bioscope import APP_ID, PREFIX, VERSION, log_file, logger, state_settings
+from bioscope import (
+    APP_ID,
+    PREFIX,
+    VERSION,
+    install,
+    log_file,
+    logger,
+    state_settings,
+)
 from bioscope.play_queue import QueueEntry
 from bioscope.utils import (
     expand_folders,
@@ -285,18 +293,51 @@ def show_error(window: "Window", entry: QueueEntry | None, message: str) -> None
     copy = Adw.ButtonRow(title=_("Copy Technical Details"))
     copy.connect("activated", copy_details)
 
-    group = Adw.PreferencesGroup(
-        halign=Gtk.Align.CENTER, width_request=250, separate_rows=True
-    )
-    for row in (retry, another, copy):
-        group.add(row)
-
-    window.error_status_page.props.child = group
-    window.error_status_page.props.description = GLib.markup_escape_text(
+    _show_status(
+        window,
+        window.error_status_page,
         _("“{}” may be damaged, missing or in a format that isn’t supported.").format(
             entry.title
         )
         if entry
-        else ""
+        else "",
+        retry,
+        another,
+        copy,
     )
-    window.placeholder_stack.props.visible_child = window.error_status_page
+
+
+def show_missing_codec(window: "Window", entry: QueueEntry, codec: str) -> None:
+    """Tell which codec a video needs, and help to get it."""
+    ready = install.can_install_codecs()
+    get = Adw.ButtonRow(
+        title=_("Install Codecs…") if ready else _("How to Get Codecs"),
+        end_icon_name="" if ready else "adw-external-link-symbolic",
+    )
+    get.add_css_class("suggested-action")
+    get.connect("activated", lambda *_: install.get_codecs(window))
+    another = Adw.ButtonRow(
+        title=_("Open Another Video…"), action_name="win.open-video"
+    )
+    _show_status(
+        window,
+        window.missing_codec_status_page,
+        _("“{}” needs the {} codec. Reopen Bioscope after installing it.").format(
+            entry.title, codec
+        ),
+        get,
+        another,
+    )
+
+
+def _show_status(
+    window: "Window", page: Adw.StatusPage, description: str, *rows: Adw.ButtonRow
+) -> None:
+    group = Adw.PreferencesGroup(
+        halign=Gtk.Align.CENTER, width_request=250, separate_rows=True
+    )
+    for row in rows:
+        group.add(row)
+    page.props.child = group
+    page.props.description = GLib.markup_escape_text(description)
+    window.placeholder_stack.props.visible_child = page

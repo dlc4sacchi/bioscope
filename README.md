@@ -3,70 +3,71 @@
 
   # Bioscope
 
-  A video player for GNOME built with GTK 4, libadwaita and mpv.
+  A video player for GNOME.
 
-  <img src="data/screenshots/1.png" alt="Bioscope playing Big Buck Bunny with the playback controls visible">
+  <img src="data/screenshots/readme/preview.webp" alt="Pointing at the seek bar shows a frame from Pather Panchali with its time and chapter name">
 </div>
 
-Open a video, drop a folder onto the window, or paste a link. Move the pointer
-over the seek bar to preview a frame. When you return to a video, choose
-**Resume** or **Start Again** on the saved frame.
+I'm Saintin, a student in Warsaw. I like how simple GNOME's Showtime is, but I wanted a queue, seek previews and two subtitle tracks, so I built on it. The name comes from the bioscope, the hand-cranked picture box from Bengal.
 
-- Rearrange the queue, shuffle it, or undo a removal.
-- Jump between chapters and skip marked intros and credits.
-- Select two subtitle tracks and preview font, outline and shadow changes.
-- Adjust speed, crop, rotation and audio timing for individual videos.
-- Control playback with media keys or the GNOME media panel.
+## Install 0.1.0
 
-## Picture-in-picture
-
-Press **I** to enter picture-in-picture. To return to the player, move the
-pointer over the small window and click **Back to Window** in the top left.
-When the window has keyboard focus, you can also press **I** again.
-
-Bioscope works on its own. The optional [PiP Corner GNOME Shell extension](https://github.com/dlc4sacchi/pip-corner)
-places the small window in a corner, keeps it on top and locks the video
-shape while you resize. Its **Never in Focus** setting lets you keep typing
-in another app. Tiled, maximized and fullscreen windows keep the space
-assigned by the desktop.
-
-## Build and install
-
-Use Python 3.13 or newer with PyGObject, GTK 4.18+, libadwaita 1.8+,
-Blueprint Compiler 0.17+, Meson 1.8+, Ninja, gettext, Rust with Cargo, and
-the development files for libmpv (mpv client API 2.5+). Install FFmpeg and
-ffprobe for thumbnails and media details. Web playlists use yt-dlp.
-
-From the repository root, install for your user account with the system Python.
+On x86-64 Linux, [download the Flatpak](https://github.com/dlc4sacchi/bioscope/releases/download/v0.1.0/Bioscope-x86_64.flatpak).
+With Flatpak installed, run this in the download folder.
 
 ```sh
-meson setup _build --prefix="$HOME/.local" -Dbuildtype=release -Dpython_exec=/usr/bin/python3
-meson compile -C _build
-meson install -C _build
-"$HOME/.local/bin/bioscope" /path/to/video.mkv
+flatpak install --user ./Bioscope-x86_64.flatpak
 ```
+
+[AppImage](docs/install-help.md#appimage) · [Fedora 45](docs/install-help.md#fedora-45) ·
+[Ubuntu and Debian](docs/install-help.md#ubuntu-and-debian) · [Arch Linux](docs/install-help.md#arch-package) ·
+[Install and uninstall guide](docs/install-help.md)
+
+This is a beta. [Report a problem](https://github.com/dlc4sacchi/bioscope/issues/new/choose).
+
+## Watching a film
+
+Point anywhere on the timeline to see a frame and the chapter name before
+you jump. If you stop halfway through, you can pick up where you left off.
+
+Open one episode and Bioscope queues the other videos in the folder.
+You can shuffle them, drag them into a different order or undo a removal.
+
+<img src="data/screenshots/readme/queue.webp" alt="The three films in the Apu Trilogy in the queue, with their running times">
+
+You can read two subtitle tracks at once. In this scene from *Apur Sansar*,
+Aparna’s words appear in Bengali at the bottom and in English at the top.
+
+<img src="data/screenshots/readme/subtitles.webp" alt="Aparna in Apur Sansar, with “Shall I tell you?” at the top and “আমি বলব?” at the bottom">
+
+The preview shows how the subtitles will look as you change the font,
+size, color, outline or background.
+
+<img src="data/screenshots/readme/style.webp" alt="Subtitle settings with a preview of the text">
+
+Press **I** for picture-in-picture. Press **I** again or click **Back to Window**
+to return. On GNOME, the optional [PiP Corner extension](https://github.com/dlc4sacchi/pip-corner)
+keeps the small window on top and puts it in a corner.
+
+<img src="data/screenshots/readme/pip-over-app.webp" alt="A boat on the river in Apur Sansar, playing in a small window over a text editor">
+
+For online videos, paste a direct link or a page that [yt-dlp](https://github.com/yt-dlp/yt-dlp) supports.
+
+If the sound or subtitles are late, you can adjust the timing. You can also
+crop, rotate or flip the picture and change the colors.
+
+Scroll sideways to seek. Scroll up or down on the left for volume or on the
+right for brightness. [External monitors need ddcutil](docs/install-help.md#external-monitor-brightness).
 
 ## Contributing
 
-[Report a bug](https://github.com/dlc4sacchi/bioscope/issues/new/choose) with
-the steps to reproduce it and your desktop and player versions. Please follow
-the [GNOME Code of Conduct](https://conduct.gnome.org/).
-
-Run the Python integration tests, desktop metadata checks and Rust player tests
-from the repository root.
-
-```sh
-meson test -C _build --print-errorlogs
-cargo test --locked
-```
-
-The interface is written in Python and Blueprint. The [Rust core](player-core/)
-handles libmpv events and rendering.
+[Build Bioscope, run the tests or send a patch](CONTRIBUTING.md).
 
 ## Credits and license
 
-Bioscope is an independent project based on [Showtime](https://gitlab.gnome.org/GNOME/showtime).
-The source is available under the [GNU GPL, version 3 or later](COPYING).
+Thanks to kramo and the [Showtime](https://gitlab.gnome.org/GNOME/showtime)
+contributors for the player, its controls and the resume dialog.
 
-The screenshot shows [Big Buck Bunny](https://peach.blender.org/), © 2008
-Blender Foundation, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+The [GNU GPL, version 3 or later](COPYING) covers the source code.
+See the [screenshot credits](data/screenshots/CREDITS.md) for the films and fonts,
+including Satyajit Ray’s *Pather Panchali*, *Aparajito* and *Apur Sansar*.

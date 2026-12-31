@@ -39,7 +39,7 @@ class SoundOptions(Adw.Bin):
     def _get_volume_icon(self, _obj, mute: bool, volume: float) -> str:
         return (
             "audio-volume-muted-symbolic"
-            if mute
+            if mute or round(volume, 2) == 0
             else "audio-volume-high-symbolic"
             if volume > HIGH_VOLUME
             else "audio-volume-medium-symbolic"

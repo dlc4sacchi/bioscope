@@ -3,10 +3,22 @@
 
 from typing import TYPE_CHECKING
 
+from gi.repository import Adw
+
 from bioscope import logger
 
 if TYPE_CHECKING:
     from .window import Window
+
+
+class ResumeBin(Adw.BreakpointBin):
+    """As large as the window to know its size, but only its buttons take clicks."""
+
+    __gtype_name__ = "ResumeBin"
+
+    def do_contains(self, _x: float, _y: float) -> bool:
+        """Leave everything around the buttons to the controls below."""
+        return False
 
 
 class ResumePrompt:

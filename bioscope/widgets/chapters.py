@@ -63,7 +63,10 @@ class Chapters:
 
     def chapter_title(self, index: int) -> str:
         """Get the title of a chapter, or its number when it has none."""
-        return self.chapters[index].title or _("Chapter {}").format(index + 1)
+        title = self.chapters[index].title.strip()
+        if not title or title == "(unnamed)":
+            return _("Chapter {}").format(index + 1)
+        return title
 
     def chapter_title_at(self, position: int) -> str:
         """Get the title of the chapter at a position, empty when there is none."""

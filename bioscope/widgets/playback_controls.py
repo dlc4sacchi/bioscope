@@ -224,6 +224,8 @@ def on_setting_changed(window: "Window", settings: Gio.Settings, key: str) -> No
             update_buttons(window)
         case "skip-button":
             window.chapter_controls.update_skip_button()
+        case "external-brightness":
+            window.brightness.external.read()
         case "chapter-marks":
             window.chapter_controls.show_marks()
         case "lock-shape":

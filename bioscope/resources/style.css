@@ -128,6 +128,11 @@ scale.overlaid slider {
 }
 
 /* Opaque, so that nothing shows through */
+.subtitle-preview {
+  background-color: #303030;
+  border-radius: 12px;
+}
+
 .seek-preview .frame {
   background-color: black;
   border-radius: 12px;
@@ -232,7 +237,7 @@ popover.menu spinbutton > button {
 }
 
 /* Keep messages clear of the seek bar */
-.over-video toast {
+window:not(.pip) .over-video toast {
   margin-bottom: 104px;
 }
 

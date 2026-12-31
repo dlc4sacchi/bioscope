@@ -15,7 +15,6 @@ pkgdatadir = "@pkgdatadir@"
 localedir = "@localedir@"
 
 sys.path.insert(0, "@pythondir@")
-os.environ.setdefault("BIOSCOPE_PLAYER_CORE", "@player_core@")
 signal.signal(signal.SIGINT, signal.SIG_DFL)
 
 # libmpv draws with OpenGL. With Vulkan every frame would have to cross over.

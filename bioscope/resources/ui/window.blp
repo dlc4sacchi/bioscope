@@ -147,9 +147,10 @@ template $Window: Adw.ApplicationWindow {
                 title: _("Unable to Play Video");
               }
 
-              Adw.StatusPage missing_plugin_status_page {
-                icon-name: "puzzle-piece";
-                title: _("Missing Plugin");
+              Adw.StatusPage missing_codec_status_page {
+                icon-name: "dialog-error-symbolic";
+                title: _("Missing Codec");
+                styles ["compact"]
               }
             };
           };
@@ -397,7 +398,7 @@ template $Window: Adw.ApplicationWindow {
             }
 
             [overlay]
-            Adw.BreakpointBin resume_bin {
+            $ResumeBin resume_bin {
               opacity: 0;
               can-target: false;
               width-request: 1;

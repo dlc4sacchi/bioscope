@@ -57,6 +57,7 @@ class Tracks:
         self._subtitle_place = 100
         self._subtitle_margin = 0.0
         self._select_first = False
+        self._select_language = False
         self._look_later = SourceId()
         self._shape = window.shape
 
@@ -101,6 +102,7 @@ class Tracks:
         """Show a subtitle track, or none for -1. The next videos follow the choice."""
         self._subtitles_wanted = index >= 0
         self._select_first = False
+        self._select_language = False
         if index < 0:
             self.play.select_subtitles(-1)
             return
@@ -238,12 +240,8 @@ class Tracks:
         if not wanted:
             self.play.select_subtitles(-1)
         elif web:
-            # Web videos come in many languages, and mpv takes the first
-            preferred = (self.play.get_option("slang") or "").split(",")
-            if not any(preferred):
-                preferred = [n.partition(".")[0] for n in GLib.get_language_names()]
-            codes = [track.language for track in self.play.get_tracks()[1]]
-            self.play.select_subtitles(matching_language(codes, preferred))
+            self._select_language = True
+            self._look_later.ensure_timeout(LOOK_DELAY, self._look)
         else:
             self._select_first = True
 
@@ -254,16 +252,25 @@ class Tracks:
     def reset(self) -> None:
         self._look_later.remove()
         self._select_first = False
+        self._select_language = False
         self.pending = ()
 
     def _look(self) -> None:
-        if (
+        if self._select_language:
+            # Web videos come in many languages, and mpv takes the first
+            preferred = (self.play.get_option("slang") or "").split(",")
+            if not any(preferred):
+                preferred = [n.partition(".")[0] for n in GLib.get_language_names()]
+            codes = [track.language for track in self.play.get_tracks()[1]]
+            self.play.select_subtitles(matching_language(codes, preferred))
+        elif (
             self._select_first
             and self.play.get_option("sid") in (None, "no", "auto")
             and self.play.get_tracks()[1]
         ):
             self.play.select_subtitles(0)
         self._select_first = False
+        self._select_language = False
         self._measure_subtitles()
 
     def _measure_subtitles(self) -> None:

@@ -193,6 +193,10 @@
 			<default>false</default>
 			<summary>Reduce the difference between quiet and loud parts</summary>
 		</key>
+		<key name="external-brightness" type="b">
+			<default>false</default>
+			<summary>Change the brightness of external monitors with ddcutil</summary>
+		</key>
 		<key name="hardware-decoding" type="b">
 			<default>true</default>
 			<summary>Decode video on the graphics card</summary>

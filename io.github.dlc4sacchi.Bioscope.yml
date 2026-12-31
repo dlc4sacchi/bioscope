@@ -1,0 +1,108 @@
+app-id: io.github.dlc4sacchi.Bioscope
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: bioscope
+branch: stable
+separate-locales: false
+finish-args:
+  - --socket=wayland                     # Native GTK windows
+  - --socket=fallback-x11                # Desktops without Wayland
+  - --share=ipc                          # X11 shared memory
+  - --device=dri                         # OpenGL rendering and hardware decoding
+  - --socket=pulseaudio                  # Audio, including PipeWire's Pulse server
+  - --share=network                      # Stream URLs and resolve web playlists
+  - --own-name=org.mpris.MediaPlayer2.io.github.dlc4sacchi.Bioscope  # Media keys
+  - --filesystem=xdg-videos:ro           # Nearby subtitles and episodes in Videos
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /share/man
+  - '*.a'
+  - '*.la'
+modules:
+  - name: libass
+    sources:
+      - type: archive
+        url: https://github.com/libass/libass/releases/download/0.17.4/libass-0.17.4.tar.xz
+        sha256: 78f1179b838d025e9c26e8fef33f8092f65611444ffa1bfc0cfac6a33511a05a
+
+  - name: libplacebo
+    buildsystem: meson
+    config-opts: [-Ddemos=false, -Dvulkan=disabled, -Dopengl=enabled]
+    sources:
+      - type: archive
+        url: https://code.videolan.org/videolan/libplacebo/-/archive/v7.351.0/libplacebo-v7.351.0.tar.gz
+        sha256: 4efe1c8d4da3c61295eb5fdfa50e6037409d8425eb3c15dd86788679c4ce59ee
+      - type: archive
+        url: https://github.com/Dav1dde/glad/archive/refs/tags/v2.0.8.tar.gz
+        sha256: 44f06f9195427c7017f5028d0894f57eb216b0a8f7c4eda7ce883732aeb2d0fc
+        dest: 3rdparty/glad
+
+  # mpv uses its built-in Lua hook to hand web URLs to yt-dlp.
+  - name: lua
+    buildsystem: simple
+    build-commands:
+      - make -C src liblua.a MYCFLAGS="-fPIC -DLUA_USE_LINUX $CFLAGS"
+      - install -Dm644 src/liblua.a /app/lib/liblua.a
+      - install -Dm644 -t /app/include src/{lua,luaconf,lauxlib,lualib}.h
+      - |
+        mkdir -p /app/lib/pkgconfig
+        cat > /app/lib/pkgconfig/lua.pc <<END
+        Name: Lua
+        Description: Lua interpreter
+        Version: 5.2.4
+        Libs: -L/app/lib -llua -lm -ldl
+        Cflags: -I/app/include
+        END
+    sources:
+      - type: archive
+        url: https://www.lua.org/ftp/lua-5.2.4.tar.gz
+        sha256: b9e2e4aad6789b3b63a056d442f7b39f0ecfca3ae0f1fc0ae4e9614401b69f4b
+
+  - name: libXpresent
+    sources:
+      - type: archive
+        url: https://www.x.org/releases/individual/lib/libXpresent-1.0.2.tar.xz
+        sha256: 4e5b21b4812206a4b223013606ae31170502c1043038777a1ef8f70c09d37602
+
+  # Detect the encoding of older subtitle files.
+  - name: uchardet
+    buildsystem: cmake-ninja
+    config-opts: [-DCMAKE_POLICY_VERSION_MINIMUM=3.5, -DBUILD_STATIC=OFF, -DBUILD_BINARY=OFF, -DBUILD_TESTS=OFF]
+    sources:
+      - type: archive
+        url: https://www.freedesktop.org/software/uchardet/releases/uchardet-0.0.8.tar.xz
+        sha256: e97a60cfc00a1c147a674b097bb1422abd9fa78a2d9ce3f3fdcc2e78a34ac5f0
+
+  # GNOME 51 supplies FFmpeg, ffprobe and the codec extension.
+  - name: libmpv
+    buildsystem: meson
+    config-opts: [-Dcplayer=false, -Dlibmpv=true, -Dlua=enabled, -Dplain-gl=enabled, -Duchardet=enabled,
+                  -Degl-x11=enabled, -Degl-wayland=enabled,
+                  -Dvulkan=disabled, -Dpipewire=disabled, -Dalsa=disabled, -Dpulse=enabled]
+    sources:
+      - type: archive
+        url: https://github.com/mpv-player/mpv/archive/refs/tags/v0.41.0.tar.gz
+        sha256: ee21092a5ee427353392360929dc64645c54479aefdb5babc5cfbb5fad626209
+
+  - name: python-dependencies
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-index --no-deps --prefix=/app *.whl
+    sources:
+      - type: file
+        url: https://files.pythonhosted.org/packages/22/f3/4c632eaacebfc62ab9414586137aecf6c0ea2a1e99708cf5a4c0dec13ae0/python_mpv-1.0.8-py3-none-any.whl
+        sha256: b5296403e990fb7348df4ca2211937a030f524bf638657bda7e45a00bc2df0cd
+      - type: file
+        url: https://files.pythonhosted.org/packages/c8/b0/648ddb4e9c0a03af66f85e363f8034def1ca281c48e73118238e00676299/yt_dlp-2026.12.12-py3-none-any.whl
+        sha256: 76b13e5485f34841bf10807be1103bb9d8e0551c0aef9aedbfd0e8eb69d9d974
+
+  - name: bioscope
+    buildsystem: meson
+    config-opts: [-Dprofile=release, -Dbuildtype=release]
+    run-tests: true
+    sources:
+      - type: dir
+        path: .
+        skip: [.git, .flatpak-builder, artifacts, _build]

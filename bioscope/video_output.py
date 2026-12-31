@@ -2,98 +2,283 @@
 """Drawing video into GTK, and showing frames while the position keeps changing."""
 
 import ctypes
+import locale
+import os
+import re
 import time
 from typing import Any
 
-from gi.repository import Gdk, GLib, GLibUnix, Gtk
+import mpv
+from gi.repository import Gdk, GLib, Gtk
+from mpv import MpvEventEndFile, MpvEventID
 
 from bioscope import logger
-from bioscope.core import Core, Event, EventKind
 from bioscope.util.source import SourceId
 from bioscope.utils import media_uri
 
+SECOND = 1_000_000_000
+# mpv goes on without the picture or the sound, and only its log says why.
+NO_DECODER = re.compile(r"Failed to initialize a decoder for codec '([^']+)'")
 # In seconds. Exact frames that take longer than this make scrubbing choppy.
 SLOW_SEEK = 0.12
 # In milliseconds
 SCRUB_TIMEOUT = 1000
 
-RENDER_PARAM_X11_DISPLAY = 8
-RENDER_PARAM_WL_DISPLAY = 9
+# python-mpv translates libmpv errors to built-in exceptions.
+MPV_ERRORS = (AttributeError, RuntimeError, SystemError, TypeError, ValueError)
+
+
+def _new_player(*, still_frames: bool) -> mpv.MPV:
+    # libmpv requires a decimal point even in locales that use a comma.
+    locale.setlocale(locale.LC_NUMERIC, "C")
+    if still_frames:
+        # Only decode keyframes, with a small buffer and no sound or subtitles.
+        options = {
+            "pause": True,
+            "aid": "no",
+            "sid": "no",
+            "ao": "null",
+            "ytdl": False,
+            "scale": "bilinear",
+            "cscale": "bilinear",
+            "dscale": "bilinear",
+            "sws-scaler": "fast-bilinear",
+            "panscan": 1,
+            "hr-seek": "no",
+            "vd-lavc-threads": 2,
+            "vd-lavc-fast": True,
+            "vd-lavc-skiploopfilter": "all",
+            "vd-lavc-software-fallback": 1,
+            "demuxer-readahead-secs": 0,
+            "demuxer-max-bytes": "128KiB",
+            "dither": False,
+            "linear-downscaling": False,
+            "sigmoid-upscaling": False,
+            "hdr-compute-peak": False,
+        }
+    else:
+        options = {
+            "vd-lavc-threads": 8,
+            "demuxer-max-bytes": "64MiB",
+            "demuxer-max-back-bytes": "32MiB",
+            "sub-auto": "fuzzy",
+            "audio-file-auto": "fuzzy",
+            "sub-file-paths": "sub:subs:subtitles:Subs:Subtitles",
+        }
+    return mpv.MPV(
+        vo="libmpv",
+        gpu_context="wayland" if os.environ.get("WAYLAND_DISPLAY") else "x11egl",
+        hwdec="auto-safe",
+        network_timeout=20,
+        keep_open=True,
+        video_timing_offset=0,
+        audio_client_name="Bioscope",
+        audio_fallback_to_null=True,
+        title="${media-title}",
+        msg_level="all=error",
+        # Disable the scripts and shortcuts for mpv's own window.
+        load_scripts=False,
+        load_console=False,
+        load_stats_overlay=False,
+        load_auto_profiles="no",
+        load_select=False,
+        load_positioning=False,
+        load_commands=False,
+        load_context_menu=False,
+        input_builtin_bindings=False,
+        **options,
+    )
 
 
 class VideoOutput:
-    """An mpv player that draws into a Gtk.GLArea, and seeks as fast as it can show frames."""
+    """Draw into a Gtk.GLArea and seek as fast as the player can show frames."""
 
-    def _load(self, uri: str) -> bool:
-        source = media_uri(uri)
-        return source is not None and self._core.call("load", source.encode()) >= 0
-
-    def _set_up_output(self, *, still_frames: bool = False) -> None:
-        self._core = Core(still_frames=still_frames)
-        self._event_source = GLibUnix.fd_add_full(
-            GLib.PRIORITY_DEFAULT,
-            self._core.call("event_fd"),
-            GLib.IOCondition.IN,
-            self._handle_events,
-        )
-        self._frame_source = GLibUnix.fd_add_full(
-            GLib.PRIORITY_HIGH_IDLE,
-            self._core.call("frame_fd"),
-            GLib.IOCondition.IN,
-            self._queue_render,
-        )
-        self._generation = 0
+    def __init__(self, *, still_frames: bool = False, **kwargs: Any) -> None:
+        super().__init__(**kwargs)
+        self._closed = False
+        self._mpv = _new_player(still_frames=still_frames)
+        self._pending_loads = 0
+        self._active = False
+        self._playlist_remaining = 0
+        self._next_seek = 0
+        self._accepted_seek: int | None = None
+        self._running_seek: int | None = None
         self._render_area: Gtk.GLArea | None = None
         self._render_ready = False
         self._restore_video: str | None = None
         self._render_context: Gdk.GLContext | None = None
-        self._egl = ctypes.CDLL("libEGL.so.1")
-        self._render_width = 0
-        self._render_height = 0
-        self._native_display_type = 0
-        self._native_display = ctypes.c_void_p()
+        self._renderer: mpv.MpvRenderContext | None = None
+        self._native_display: dict[str, int] = {}
+        self._render_width = self._render_height = 0
         self._scrub_target: int | None = None
         self._scrub_request: int | None = None
         self._scrub_since: float | None = None
         self._scrub_exact = False
         self._scrub_source = SourceId()
         self._exact_cost = 0.0
+        self._mpv.register_event_callback(self._on_mpv_event)
+        if not still_frames:
+            self._mpv.set_loglevel("error")
+
+    def _load(self, uri: str) -> bool:
+        self._active = False
+        self._playlist_remaining = 0
+        source = media_uri(uri)
+        if source is None:
+            return False
+
+        def reply(error: Exception | None, _result: object) -> None:
+            GLib.idle_add(self._load_reply, error is None)
+
+        try:
+            self._mpv.command_async("loadfile", source, "replace", callback=reply)
+        except MPV_ERRORS:
+            return False
+        self._pending_loads += 1
+        return True
+
+    def _load_reply(self, success: bool) -> None:
+        self._pending_loads -= 1
+        if not self._closed and not self._pending_loads and not success:
+            self._on_load_failed()
+
+    def _on_mpv_event(self, event: mpv.MpvEvent) -> None:
+        # The event belongs to mpv's thread and expires when the callback returns.
+        kind = event.event_id.value
+        if kind == MpvEventID.END_FILE:
+            end = event.data
+            GLib.idle_add(self._end_file, end.reason, end.playlist_insert_num_entries)
+        elif kind == MpvEventID.LOG_MESSAGE:
+            message = event.data
+            if message.prefix in ("vd", "ad") and (match := NO_DECODER.search(message.text)):
+                GLib.idle_add(self._missing_codec, match[1], message.prefix == "vd")
+        elif kind in (
+            MpvEventID.START_FILE,
+            MpvEventID.FILE_LOADED,
+            MpvEventID.SEEK,
+            MpvEventID.PLAYBACK_RESTART,
+        ):
+            GLib.idle_add(self._handle_event, kind)
+
+    def _handle_event(self, kind: int) -> None:
+        if self._closed or self._pending_loads:
+            return
+        if kind == MpvEventID.START_FILE:
+            # loadfile replies before the old file ends. Ignore it up to this point.
+            self._active = True
+            self._playlist_remaining = max(0, self._playlist_remaining - 1)
+            self._accepted_seek = self._running_seek = None
+            self._on_start_file()
+        elif not self._active:
+            return
+        elif kind == MpvEventID.FILE_LOADED:
+            self._on_file_loaded()
+        elif kind == MpvEventID.SEEK:
+            # A command can be accepted while the previous frame is still decoding.
+            if self._accepted_seek is not None:
+                self._running_seek, self._accepted_seek = self._accepted_seek, None
+            self._on_seek()
+        elif kind == MpvEventID.PLAYBACK_RESTART:
+            request, self._running_seek = self._running_seek, None
+            if request is not None:
+                self._finish_seek(request, success=True)
+            self._on_restart()
+
+    def _end_file(self, reason: int, inserted: int) -> None:
+        if self._closed or not self._active:
+            return
+        if reason == MpvEventEndFile.EOF:
+            self._on_end()
+        elif reason in (MpvEventEndFile.REDIRECT, MpvEventEndFile.ERROR):
+            # mpv tries the next playlist entry itself after a broken file.
+            self._playlist_remaining += inserted
+            if not self._playlist_remaining:
+                self._on_load_failed()
+
+    def _missing_codec(self, codec: str, video: bool) -> None:
+        if self._active and not self._closed and not self._pending_loads:
+            self._on_missing_codec(codec, video)
+
+    def _on_missing_codec(self, codec: str, video: bool) -> None:
+        """Handle a picture or sound that can't be decoded."""
+
+    def _on_start_file(self) -> None:
+        """Forget the previous file's properties."""
+
+    def _on_file_loaded(self) -> None:
+        """Handle the opened file."""
+
+    def _on_load_failed(self) -> None:
+        """Handle an unreadable file."""
+
+    def _on_seek(self) -> None:
+        """Discard positions from before the seek."""
+
+    def _on_restart(self) -> None:
+        """Show the new position immediately."""
+
+    def _on_end(self) -> None:
+        """Handle the end of the video."""
+
+    def _on_render_ready(self) -> None:
+        """Do what had to wait until frames can be drawn."""
+
+    def get_option(self, name: str) -> str | None:
+        """Read a property in mpv's raw string format, including flags and lists."""
+        try:
+            return self._mpv.expand_text("${=" + name + "}") or None
+        except MPV_ERRORS:
+            return None
+
+    def set_option(self, name: str, value: object) -> bool:
+        """Return whether mpv accepted this property."""
+        if isinstance(value, bool):
+            value = "yes" if value else "no"
+        try:
+            self._mpv.command("set", name, str(value))
+        except MPV_ERRORS:
+            logger.warning("mpv rejected %s=%s", name, value)
+            return False
+        return True
 
     @property
     def slow_to_seek(self) -> bool:
         """Whether exact frames of this video take too long for smooth scrubbing."""
         return self._exact_cost > SLOW_SEEK
 
-    def _on_render_ready(self) -> None:
-        """Do what had to wait until frames can be drawn."""
+    def _seek(self, target: int, *, exact: bool) -> int:
+        self._next_seek += 1
+        request = self._next_seek
+        mode = "absolute+exact" if exact else "absolute+keyframes"
 
-    def _handle(self, event: Event) -> None:
-        """Do something about news from the player."""
-        if event.kind not in (EventKind.RESTARTED, EventKind.SEEK_FAILED):
+        def reply(error: Exception | None, _result: object) -> None:
+            GLib.idle_add(self._seek_reply, request, error is None)
+
+        try:
+            self._mpv.command_async(
+                "seek", f"{target / SECOND:.6f}", mode, callback=reply
+            )
+        except MPV_ERRORS:
+            return -1
+        return request
+
+    def _seek_reply(self, request: int, success: bool) -> None:
+        if self._closed:
             return
-        if self._scrub_request != event.value:
-            return
-        if self._scrub_since is not None and event.kind == EventKind.RESTARTED:
-            self._record_cost(self._scrub_since)
-        self._scrub_next()
+        if success:
+            self._accepted_seek = request
+        else:
+            self._finish_seek(request, success=False)
+
+    def _finish_seek(self, request: int, *, success: bool) -> None:
+        if self._scrub_request == request:
+            if success and self._scrub_since is not None:
+                self._record_cost(self._scrub_since)
+            self._scrub_next()
 
     def _record_cost(self, since: float) -> None:
         taken = time.monotonic() - since
         self._exact_cost += (taken - self._exact_cost) * 0.3
-
-    def _handle_events(self, *_args: Any) -> bool:
-        generation = self._generation
-        for event in self._core.poll():
-            if generation != self._generation or not self._event_source:
-                break
-            self._handle(event)
-        return GLib.SOURCE_CONTINUE
-
-    def get_option(self, name: str) -> str | None:
-        """Read an mpv property, or None when it is unavailable."""
-        buffer = ctypes.create_string_buffer(4096)
-        length = self._core.call("option", name.encode(), buffer, len(buffer))
-        return buffer.value.decode("utf-8", "replace") if length >= 0 else None
 
     # Scrubbing
 
@@ -116,7 +301,7 @@ class VideoOutput:
         target, self._scrub_target = self._scrub_target, None
         exact = self._scrub_exact and not self.slow_to_seek
         since = time.monotonic() if exact else None
-        request = self._core.call("seek", target, exact)
+        request = self._seek(target, exact=exact)
         if request < 0:
             return
         self._scrub_since = since
@@ -148,19 +333,19 @@ class VideoOutput:
 
     def _on_resize(self, area: Gtk.GLArea, width: int, height: int) -> None:
         self._render_width, self._render_height = width, height
-        area.queue_render()
+        # GLArea can resize during a snapshot. Queue another draw once the new
+        # framebuffer is in place, even when paused and mpv sends no new frame.
+        GLib.idle_add(self._queue_render, priority=GLib.PRIORITY_HIGH_IDLE)
 
     def _on_scale_factor_changed(self, area: Gtk.GLArea, *_args: Any) -> None:
         self._update_render_size(area)
         area.queue_render()
 
-    def _queue_render(self, *_args: Any) -> bool:
-        self._core.call("lower_frame")
+    def _queue_render(self) -> None:
         if self._render_ready and self._render_area is not None:
             self._render_area.queue_render()
-        return GLib.SOURCE_CONTINUE
 
-    def set_native_display(self, display: Any) -> None:
+    def set_native_display(self, display: Gdk.Display) -> None:
         """Pass GTK's native Wayland/X11 display to libmpv for VA-API interop."""
         try:
             ctypes.pythonapi.PyCapsule_GetPointer.restype = ctypes.c_void_p
@@ -173,20 +358,20 @@ class VideoOutput:
             display_name = display.__class__.__name__
             if display_name.endswith("WaylandDisplay"):
                 getter = gtk.gdk_wayland_display_get_wl_display
-                self._native_display_type = RENDER_PARAM_WL_DISPLAY
+                parameter = "wl_display"
             elif display_name.endswith("X11Display"):
                 getter = gtk.gdk_x11_display_get_xdisplay
-                self._native_display_type = RENDER_PARAM_X11_DISPLAY
+                parameter = "x11_display"
             else:
                 return
             getter.argtypes = [ctypes.c_void_p]
             getter.restype = ctypes.c_void_p
-            self._native_display = ctypes.c_void_p(getter(pointer))
+            self._native_display = {parameter: getter(pointer)}
         except (AttributeError, OSError, TypeError, ValueError):
-            self._native_display_type = 0
+            self._native_display = {}
 
     def _on_realize(self, area: Gtk.GLArea) -> None:
-        if not self._event_source or self._render_ready:
+        if self._closed or self._render_ready:
             return
         if self._render_context and not self._free_renderer():
             return
@@ -199,59 +384,83 @@ class VideoOutput:
         ):
             return
         self._update_render_size(area)
-        result = self._core.call(
-            "create_renderer",
-            self._egl.eglGetProcAddress,
-            self._native_display_type,
-            self._native_display,
+        egl = ctypes.CDLL("libEGL.so.1")
+        egl.eglGetProcAddress.restype = ctypes.c_void_p
+        self._get_proc = mpv.MpvGlGetProcAddressFn(
+            lambda _ctx, name: egl.eglGetProcAddress(name)
         )
-        if result < 0:
-            logger.error("Could not create Rust libmpv OpenGL renderer")
+        self._get_integer = ctypes.CDLL("libGL.so.1").glGetIntegerv
+        self._get_integer.restype = None
+        try:
+            self._renderer = mpv.MpvRenderContext(
+                self._mpv,
+                "opengl",
+                opengl_init_params={"get_proc_address": self._get_proc},
+                **self._native_display,
+            )
+        except MPV_ERRORS:
+            logger.exception("Could not create libmpv OpenGL renderer")
             return
+        self._renderer.update_cb = lambda: GLib.idle_add(
+            self._queue_render, priority=GLib.PRIORITY_HIGH_IDLE
+        )
         self._render_context = context
         self._render_ready = True
         if self._restore_video:
-            self._core.call("set_option", b"vid", self._restore_video.encode())
+            self.set_option("vo", "libmpv")
+            self.set_option("vid", self._restore_video)
             self._restore_video = None
-        area.queue_render()
+        GLib.idle_add(self._queue_render, priority=GLib.PRIORITY_HIGH_IDLE)
         self._on_render_ready()
 
     def _free_renderer(self) -> bool:
         # The area can already be in an error state. Use the original context.
         context = self._render_context
-        if context is not None:
+        if context is not None and self._renderer is not None:
             context.make_current()
             if Gdk.GLContext.get_current() != context:
                 logger.error("Could not make the video context current")
                 return False
-            self._core.call("destroy_renderer")
+            self._renderer.free()
+            self._renderer = None
             self._render_context = None
         return True
 
     def _on_unrealize(self, _area: Gtk.GLArea) -> None:
         self._render_ready = False
-        if self._render_context and self._event_source:
-            self._restore_video = self.get_option("options/vid")
+        if self._render_context and not self._closed:
+            # Freeing the only output can end a silent video. Keep the track
+            # active until GTK supplies a new GL context.
+            self._restore_video = self.get_option("options/vid") or "auto"
+            self.set_option("vo", "null")
         self._free_renderer()
 
-    def _render(self, area: Gtk.GLArea, _context: Any) -> bool:
-        if self._render_ready:
-            result = self._core.call("render", self._render_width, self._render_height)
-            if result < 0:
-                logger.error(
-                    "libmpv render failed at %dx%d",
-                    self._render_width,
-                    self._render_height,
+    def _render(self, _area: Gtk.GLArea, _context: Gdk.GLContext) -> bool:
+        if self._render_ready and self._renderer is not None:
+            # GTK can bind a different framebuffer on every draw.
+            fbo = ctypes.c_int()
+            self._get_integer(0x8CA6, ctypes.byref(fbo))  # GL_FRAMEBUFFER_BINDING
+            try:
+                self._renderer.update()
+                self._renderer.render(
+                    opengl_fbo={
+                        "fbo": fbo.value,
+                        "w": self._render_width,
+                        "h": self._render_height,
+                    },
+                    flip_y=True,
+                    block_for_target_time=False,
                 )
+            except MPV_ERRORS:
+                logger.exception("libmpv render failed")
         return True
 
     def teardown(self) -> None:
-        """Free the player."""
-        if not self._event_source:
+        """Free the renderer with its GL context current, then stop mpv."""
+        if self._closed:
             return
-        GLib.source_remove(self._event_source)
-        GLib.source_remove(self._frame_source)
-        self._event_source = self._frame_source = 0
+        self._closed = True
+        self._mpv.unregister_event_callback(self._on_mpv_event)
         self._stop_scrubbing()
         if self._render_area is not None:
             for handler in self._render_handlers:
@@ -259,17 +468,17 @@ class VideoOutput:
             self._on_unrealize(self._render_area)
             self._render_area = None
         if self._render_context is None:
-            self._core.close()
+            self._mpv.terminate()
         else:
             # libmpv cannot free a renderer without its GL context.
-            self._core.call("set_paused", True)
+            self._mpv.pause = True
 
 
 class FramePlayer(VideoOutput):
     """Shows single frames of a video for the seek bar preview."""
 
     def __init__(self) -> None:
-        self._set_up_output(still_frames=True)
+        super().__init__(still_frames=True)
         self._uri = ""
         self._pending_uri = ""
         self._loading = False
@@ -278,7 +487,6 @@ class FramePlayer(VideoOutput):
         """Open a video, if it isn't open yet."""
         if uri in (self._uri, self._pending_uri):
             return
-        self._generation += 1
         self._stop_scrubbing()
         self._uri = ""
         self._pending_uri = uri
@@ -296,22 +504,17 @@ class FramePlayer(VideoOutput):
         if self._uri:
             super()._scrub_next()
 
-    def _handle(self, event: Event) -> None:
-        if event.kind == EventKind.FILE_LOADED and self._loading:
+    def _on_file_loaded(self) -> None:
+        if self._loading:
             self._loading = False
             self._uri, self._pending_uri = self._pending_uri, ""
             self._scrub_next()
-        elif event.kind == EventKind.LOAD_FAILED:
-            self._loading = False
-            self._pending_uri = self._uri = ""
-            self._stop_scrubbing()
-        else:
-            super()._handle(event)
+
+    def _on_load_failed(self) -> None:
+        self._loading = False
+        self._pending_uri = self._uri = ""
+        self._stop_scrubbing()
 
     def cancel(self) -> None:
         """Discard the last hover target, including one waiting for a file."""
         self._stop_scrubbing()
-
-    def set_option(self, name: str, value: str) -> None:
-        """Set an mpv property."""
-        self._core.call("set_option", name.encode(), value.encode())

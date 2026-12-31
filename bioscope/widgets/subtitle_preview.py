@@ -25,6 +25,7 @@ class SubtitlePreview(Gtk.Widget):
 
     def __init__(self) -> None:
         super().__init__(
+            css_classes=["subtitle-preview"],
             overflow=Gtk.Overflow.HIDDEN,
             accessible_role=Gtk.AccessibleRole.IMG,
         )

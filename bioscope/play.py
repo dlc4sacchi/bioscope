@@ -1,29 +1,32 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The player behind the window."""
 
-import ctypes
 import math
-import os
 import time
 from dataclasses import dataclass, replace
 from enum import IntEnum
 from pathlib import Path
 from typing import Any
 
-from gi.repository import GObject
+from gi.repository import GLib, GObject
 
-from bioscope import logger
-from bioscope.core import Event, EventKind, RawChapter, RawTrack
+from bioscope.util.source import SourceId
 from bioscope.utils import media_name
-from bioscope.video_output import VideoOutput
+from bioscope.video_output import MPV_ERRORS, SECOND, VideoOutput
 
-SECOND = 1_000_000_000
+METADATA = ("duration", "media-title", "chapter-list")
+FILE_PROPERTIES = (*METADATA, "video-params", "playback-time", "eof-reached")
 
-# Kind of a track, the other one is subtitles
-AUDIO = 1
+
+def _nanoseconds(value: float | None) -> int | None:
+    if value is not None and 0 <= value < 2**63 / SECOND:
+        return round(value * SECOND)
+    return None
 
 
 class PlayState(IntEnum):
+    """Playback state reported to the window."""
+
     STOPPED = 0
     PLAYING = 1
     PAUSED = 2
@@ -42,6 +45,8 @@ class Track:
 
 @dataclass(frozen=True)
 class Chapter:
+    """A chapter and its start time in nanoseconds."""
+
     time: int
     title: str
 
@@ -60,12 +65,12 @@ class MediaInfo:
         return replace(self, length=length)
 
 
-def _text(data: bytes) -> str:
-    return data.decode("utf-8", "replace")
+def _text(value: str | bytes) -> str:
+    return value.decode("utf-8", "replace") if isinstance(value, bytes) else value
 
 
 class MpvPlayer(VideoOutput, GObject.Object):
-    """Plays one video at a time and tells about it with signals. Times are in nanoseconds."""
+    """Play one video at a time and report changes in nanoseconds."""
 
     __gtype_name__ = "MpvPlayer"
 
@@ -78,6 +83,7 @@ class MpvPlayer(VideoOutput, GObject.Object):
     chapters_updated = GObject.Signal(name="chapters-updated", arg_types=(object,))
     volume_changed = GObject.Signal(name="volume-changed", arg_types=(object,))
     end_of_stream = GObject.Signal(name="end-of-stream")
+    missing_codec = GObject.Signal(name="missing-codec", arg_types=(str, bool))
     load_failed = GObject.Signal(name="load-failed")
     error = GObject.Signal(name="error", arg_types=(object,))
     video_size_changed = GObject.Signal(name="video-size-changed", arg_types=(int, int))
@@ -88,24 +94,30 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
-        self._set_up_output()
         self._second_subtitles = -1
         self._exact_seek: tuple[int, int, float] | None = None
         self.preview_options = {"video-rotate": "0", "video-aspect-override": "-1"}
+        self._paused = False
+        self._position_source = SourceId()
+        self._observing = False
+        self._mpv.observe_property("pause", self._property_changed)
         self._reset_media()
         self._state = PlayState.STOPPED
         self._pending_uri: str | None = None
         self._handlers = (
             self.connect("notify::uri", self._on_uri_changed),
             self.connect(
-                "notify::rate", lambda *_: self._core.call("set_speed", self.rate)
+                "notify::rate", lambda *_: self.set_option("speed", self.rate)
             ),
-            self.connect(
-                "notify::mute", lambda *_: self._core.call("set_muted", self.mute)
-            ),
+            self.connect("notify::mute", lambda *_: self.set_option("mute", self.mute)),
         )
 
     def teardown(self) -> None:
+        """Detach property observers and release the player."""
+        if self._closed:
+            return
+        self._stop_observing_file()
+        self._mpv.unobserve_property("pause", self._property_changed)
         for handler in self._handlers:
             self.disconnect(handler)
         self._handlers = ()
@@ -118,7 +130,10 @@ class MpvPlayer(VideoOutput, GObject.Object):
             self.state_changed.emit(state)
 
     def _reset_media(self) -> None:
-        self._generation += 1
+        self._active = False
+        self._position_source.remove()
+        self._position: int | None = None
+        self._last_position = 0.0
         self._stop_scrubbing()
         self._exact_seek = None
         self._exact_cost = 0.0
@@ -152,12 +167,12 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def play(self) -> None:
         """Start or go on."""
-        self._core.call("set_paused", False)
+        self._set_async("pause", "no")
         self._set_state(PlayState.PLAYING)
 
     def pause(self) -> None:
         """Stand still."""
-        self._core.call("set_paused", True)
+        self._set_async("pause", "yes")
         if self._media_info:
             self._set_state(PlayState.PAUSED)
 
@@ -171,7 +186,7 @@ class MpvPlayer(VideoOutput, GObject.Object):
         self._stop_scrubbing()
         target = max(0, int(nanoseconds))
         since = time.monotonic()
-        request = self._core.call("seek", target, True)
+        request = self._seek(target, exact=True)
         if request < 0:
             self._exact_seek = None
             self.seek_failed.emit(request)
@@ -179,25 +194,27 @@ class MpvPlayer(VideoOutput, GObject.Object):
             self._exact_seek = (request, target, since)
 
     def scrub(self, nanoseconds: int, *, exact: bool = False) -> None:
+        """Follow the pointer, cancelling any pending exact seek."""
         self._exact_seek = None
         super().scrub(nanoseconds, exact=exact)
 
     def hold(self, held: bool) -> None:
-        """Stand still while the user drags the seek bar. This doesn't count as pausing."""
+        """Hold a frame during a drag without changing the playback state."""
         if self._state == PlayState.PLAYING:
-            self._core.call("set_paused", held)
+            self._set_async("pause", "yes" if held else "no")
 
     def set_volume(self, volume: float) -> None:
         """Set the volume, from 0 to 1."""
         if not math.isfinite(volume):
             return
         volume = max(0.0, min(1.0, volume))
-        self._core.call("set_volume", volume)
+        self._set_async("volume", str(volume * 100))
         self.volume_changed.emit(volume)
 
     def select_audio(self, index: int) -> None:
         """Play an audio track, counted from 0."""
-        self._core.call("select_audio", index)
+        audio, _ = self.get_tracks()
+        self.set_option("aid", audio[index].id if 0 <= index < len(audio) else "no")
 
     def select_subtitles(self, index: int) -> None:
         """Show a subtitle track, counted from 0. None are shown with -1."""
@@ -206,7 +223,10 @@ class MpvPlayer(VideoOutput, GObject.Object):
         if index < 0:
             self.set_option_later("sid", "no")
         else:
-            self._core.call("select_subtitle", index)
+            _, subtitles = self.get_tracks()
+            self.set_option(
+                "sid", subtitles[index].id if index < len(subtitles) else "no"
+            )
 
     @property
     def second_subtitles(self) -> int:
@@ -228,40 +248,61 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def get_chapters(self) -> tuple[Chapter, ...]:
         """Get the chapters of the current file."""
-        chapters = (RawChapter * 256)()
-        count = self._core.call("chapters", chapters, len(chapters))
-        return tuple(
-            Chapter(max(0, int(chapter.time * SECOND)), _text(chapter.title))
-            for chapter in chapters[:count]
-        )
+        return self._chapters
 
     def get_tracks(self) -> tuple[tuple[Track, ...], tuple[Track, ...]]:
         """Get the audio and subtitle tracks of the current file."""
-        tracks = (RawTrack * 128)()
-        count = self._core.call("tracks", tracks, len(tracks))
         audio, subtitles = [], []
-        for track in tracks[:count]:
-            (audio if track.kind == AUDIO else subtitles).append(
-                Track(
-                    _text(track.language), _text(track.title), track.channels, track.id
-                )
+        for track in self._mpv.track_list or ():
+            if track["type"] not in ("audio", "sub"):
+                continue
+            entry = Track(
+                _text(track.get("lang", "")),
+                _text(track.get("title", "")),
+                track.get("audio-channels", 0),
+                track["id"],
             )
+            (audio if track["type"] == "audio" else subtitles).append(entry)
         return tuple(audio), tuple(subtitles)
 
+    def _set_async(self, name: str, value: str, *, optional: bool = False) -> bool:
+        def reply(error: Exception | None, _result: object) -> None:
+            if error and not optional:
+                GLib.idle_add(self._command_failed)
+
+        try:
+            self._mpv.command_async("set", name, value, callback=reply)
+        except MPV_ERRORS:
+            if not optional:
+                self._command_failed()
+            return False
+        return True
+
+    def _command_failed(self) -> None:
+        if self._active and not self._closed:
+            self._stop_scrubbing()
+            self._exact_seek = None
+            self.error.emit("libmpv command failed")
+
     def set_option_later(self, name: str, value: str) -> None:
-        """Set an mpv property without waiting, for when mpv is busy opening a file."""
-        self._core.call("set_option_later", name.encode(), value.encode())
+        """Set a layout or track option without waiting for a file to open."""
+        self._set_async(name, value, optional=True)
 
     def set_option(self, name: str, value: object) -> bool:
-        """Set an mpv property. Returns whether mpv accepted the value."""
-        if isinstance(value, bool):
-            value = "yes" if value else "no"
-        result = self._core.call("set_option", name.encode(), os.fsencode(str(value)))
-        if result < 0:
-            logger.warning("mpv rejected %s=%s", name, value)
-        elif name in self.preview_options:
+        """Return whether the change was applied or queued during loading."""
+        # Switching again resets the old video's settings while mpv is still
+        # opening it. Queue those changes on the same client as loadfile.
+        if self._state == PlayState.BUFFERING:
+            if isinstance(value, bool):
+                value = "yes" if value else "no"
+            accepted = self._set_async(name, str(value), optional=True)
+        else:
+            accepted = super().set_option(name, value)
+        if not accepted:
+            return False
+        if name in self.preview_options:
             self.preview_options[name] = str(value)
-        return result >= 0
+        return True
 
     def get_number(self, name: str, default: float = 0.0) -> float:
         """Read a numeric mpv property."""
@@ -272,8 +313,11 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def command(self, *args: str) -> bool:
         """Run an mpv command. Returns whether it succeeded."""
-        encoded = (ctypes.c_char_p * len(args))(*(os.fsencode(arg) for arg in args))
-        return self._core.call("command", encoded, len(args)) >= 0
+        try:
+            self._mpv.command(*args)
+        except MPV_ERRORS:
+            return False
+        return True
 
     def screenshot_to_file(self, path: str, *, subtitles: bool = False) -> bool:
         """Save the current frame with or without subtitles."""
@@ -283,15 +327,17 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def _add_track(self, command: str, path: str) -> bool:
         return (
-            os.path.isabs(path)
+            Path(path).is_absolute()
             and "\0" not in path
             and self.command(command, path, "select")
         )
 
     def add_audio(self, path: str) -> bool:
+        """Add and select a local audio file."""
         return self._add_track("audio-add", path)
 
     def add_subtitles(self, path: str) -> bool:
+        """Add and select a local subtitle file."""
         return self._add_track("sub-add", path)
 
     def rotate(self, degrees: int) -> None:
@@ -303,59 +349,140 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     # Events
 
-    def _handle(self, event: Event) -> None:
-        if not self.uri or self._pending_uri:
-            return
-        match event.kind:
-            case EventKind.FILE_LOADED:
-                self._on_file_loaded()
-            case EventKind.POSITION:
-                if self._exact_seek is None and self._media_info:
-                    self.position_updated.emit(max(0, int(event.value * SECOND)))
-            case EventKind.TITLE:
-                buffer = ctypes.create_string_buffer(1024)
-                self._core.call("title", buffer, len(buffer))
-                self._title = _text(buffer.value)
-            case EventKind.DURATION:
-                self._duration = int(event.value * SECOND)
-                if self._media_info:
-                    self.duration_changed.emit(self._duration)
-            case EventKind.VIDEO_SIZE if event.width > 0 and event.height > 0:
-                self.width, self.height = event.width, event.height
-                self.dwidth, self.dheight = event.dwidth, event.dheight
-                self.rotation = event.rotation
-                self.video_size_changed.emit(event.width, event.height)
-            case EventKind.RESTARTED | EventKind.SEEK_FAILED:
-                if self._exact_seek and self._exact_seek[0] == event.value:
-                    request, target, since = self._exact_seek
-                    self._exact_seek = None
-                    if event.kind == EventKind.RESTARTED:
-                        self._record_cost(since)
-                        self.seek_done.emit(request, target)
-                    else:
-                        self.seek_failed.emit(request)
-                else:
-                    super()._handle(event)
-            case EventKind.CHAPTERS:
-                self._chapters = self.get_chapters()
-                if self._media_info:
-                    self.chapters_updated.emit(self._chapters)
-            case EventKind.ENDED:
-                self._set_state(PlayState.STOPPED)
-                self.end_of_stream.emit()
-            case EventKind.LOAD_FAILED:
-                self._reset_media()
-                self._set_state(PlayState.STOPPED)
-                self.load_failed.emit()
-            case EventKind.COMMAND_FAILED:
-                self._stop_scrubbing()
-                self._exact_seek = None
-                self.error.emit("libmpv command failed")
+    def _stop_observing_file(self) -> None:
+        if self._observing:
+            for name in FILE_PROPERTIES:
+                self._mpv.unobserve_property(name, self._property_changed)
+            self._observing = False
+
+    def _on_start_file(self) -> None:
+        self._stop_observing_file()
+        # A playlist can advance to another entry without a change of URI.
+        self._reset_media()
+        self._active = bool(self.uri) and not self._pending_uri
 
     def _on_file_loaded(self) -> None:
+        # Even two identical files need an initial notification for every property.
+        # Reading the metadata synchronously here can stall GTK during startup.
+        self._metadata_pending = set(METADATA)
+        self._observing = True
+        for name in FILE_PROPERTIES:
+            self._mpv.observe_property(name, self._property_changed)
+
+    def _property_changed(self, name: str, value: Any) -> None:
+        GLib.idle_add(self._handle_property, name, value)
+
+    def _handle_property(self, name: str, value: Any) -> None:
+        if self._closed:
+            return
+        if name == "pause":
+            self._paused = value
+            if value:
+                self._show_position()
+            return
+        if not self._active or not self._observing:
+            return
+        match name:
+            case "playback-time":
+                position = _nanoseconds(value)
+                if position is not None:
+                    self._position = position
+                    self._schedule_position()
+            case "eof-reached" if value:
+                self._on_end()
+            case "media-title":
+                self._title = _text(value or "")
+            case "duration":
+                duration = _nanoseconds(value)
+                if duration is not None:
+                    self._duration = duration
+                    if self._media_info:
+                        self.duration_changed.emit(duration)
+            case "chapter-list":
+                self._chapters = tuple(
+                    Chapter(start, _text(chapter.get("title", "")))
+                    for chapter in value or ()
+                    if (start := _nanoseconds(chapter.get("time"))) is not None
+                )
+                if self._media_info:
+                    self.chapters_updated.emit(self._chapters)
+            case "video-params" if value:
+                self._update_size(value)
+        if name in self._metadata_pending:
+            self._metadata_pending.remove(name)
+            if not self._metadata_pending:
+                self._publish_media_info()
+
+    def _update_size(self, params: dict[str, Any]) -> None:
+        width, height = params.get("w", 0), params.get("h", 0)
+        if width <= 0 or height <= 0:
+            return
+        size = (
+            width,
+            height,
+            params.get("dw", width),
+            params.get("dh", height),
+            params.get("rotate", 0),
+        )
+        if size != (self.width, self.height, self.dwidth, self.dheight, self.rotation):
+            self.width, self.height, self.dwidth, self.dheight, self.rotation = size
+            self.video_size_changed.emit(width, height)
+
+    def _publish_media_info(self) -> None:
         title = self._title or Path(media_name(self.uri)).stem
         self._media_info = MediaInfo(self.uri, title, self._duration, self._chapters)
         self._set_state(PlayState.PAUSED)
         self.media_info_updated.emit(self._media_info)
         if self._duration is not None:
             self.duration_changed.emit(self._duration)
+
+    def _schedule_position(self) -> None:
+        # On long videos a pixel of the seek bar can span several seconds.
+        interval = min(0.25, max(0.033, (self._duration or 0) / SECOND / 4000))
+        remaining = self._last_position + interval - time.monotonic()
+        if self._paused or remaining <= 0:
+            self._show_position()
+        else:
+            self._position_source.ensure_timeout(
+                math.ceil(remaining * 1000), self._show_position
+            )
+
+    def _show_position(self) -> None:
+        self._position_source.remove()
+        if self._position is not None and self._media_info and not self._exact_seek:
+            position, self._position = self._position, None
+            self._last_position = time.monotonic()
+            self.position_updated.emit(position)
+
+    def _on_seek(self) -> None:
+        self._position_source.remove()
+        self._position = None
+
+    def _on_restart(self) -> None:
+        self._last_position = 0
+        self._show_position()
+
+    def _finish_seek(self, request: int, *, success: bool) -> None:
+        if not self._exact_seek or request != self.pending_seek:
+            super()._finish_seek(request, success=success)
+            return
+        _, target, since = self._exact_seek
+        self._exact_seek = None
+        if success:
+            self._record_cost(since)
+            self.seek_done.emit(request, target)
+        else:
+            self.seek_failed.emit(request)
+
+    def _on_end(self) -> None:
+        self._show_position()
+        self._set_state(PlayState.STOPPED)
+        self.end_of_stream.emit()
+
+    def _on_missing_codec(self, codec: str, video: bool) -> None:
+        self.missing_codec.emit(codec, video)
+
+    def _on_load_failed(self) -> None:
+        self._reset_media()
+        self._set_state(PlayState.STOPPED)
+        self.load_failed.emit()

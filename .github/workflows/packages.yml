@@ -1,0 +1,79 @@
+name: Test and package
+on: [push]
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Test and build the Flatpak
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          id=io.github.dlc4sacchi.Bioscope
+          mkdir artifacts
+          flatpak-builder -y --user --install-deps-from=flathub --jobs=2 --repo="$RUNNER_TEMP/repo" "$RUNNER_TEMP/app" "$id.yml"
+          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo "$RUNNER_TEMP/repo" artifacts/Bioscope-x86_64.flatpak "$id" stable
+
+      - name: Test and build for Ubuntu and Debian
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/src/artifacts" -w /src ubuntu:26.04 bash -euc '
+            apt-get update
+            DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends meson gettext blueprint-compiler libgtk-4-dev libadwaita-1-dev libmpv-dev python3-mpv python3-gi ffmpeg dbus-daemon desktop-file-utils appstream
+            packaging/ubuntu.sh
+          '
+
+      - name: Prepare the source archive
+        run: |
+          version=$(awk '/^Version:/ {print $2}' packaging/bioscope.spec)
+          git archive --prefix="bioscope-$version/" -o "artifacts/bioscope-$version.tar.gz" HEAD
+
+      - name: Test and build for Fedora
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /tmp registry.fedoraproject.org/fedora:45 bash -euc '
+            dnf install -y rpm-build dnf5-plugins
+            spec=/src/packaging/bioscope.spec
+            dnf builddep -y "$spec"
+            cp /out/*.tar.gz .
+            curl -fsSLO "$(grep ^Source1: "$spec" | cut -d: -f2- | xargs)"
+            echo "b5296403e990fb7348df4ca2211937a030f524bf638657bda7e45a00bc2df0cd  python_mpv-1.0.8-py3-none-any.whl" | sha256sum -c
+            rpmbuild -bb --define "_sourcedir /tmp" "$spec"
+            cp /root/rpmbuild/RPMS/noarch/*.rpm /out/
+          '
+
+      - name: Test and build for Arch Linux
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" archlinux:base-devel bash -euc '
+            pacman -Syu --noconfirm --needed pacman-contrib namcap sudo
+            useradd -m builder
+            cd /home/builder
+            cp /src/packaging/aur/PKGBUILD /out/*.tar.gz .
+            chown builder PKGBUILD
+            pacman -S --needed --noconfirm $(sudo -u builder makepkg --printsrcinfo | awk "/^[[:space:]]+(depends|makedepends|checkdepends) = / {print \$3}")
+            # Test the source from this push before the tag exists.
+            sudo -u builder updpkgsums
+            sudo -u builder makepkg --clean
+            pacman -U --noconfirm *.pkg.tar.zst
+            namcap PKGBUILD *.pkg.tar.zst
+            cp *.pkg.tar.zst /out/
+          '
+
+      - name: Bundle the x86-64 AppImage
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /out archlinux:base bash -euc '
+            pacman -Syu --noconfirm --needed curl binutils file patchelf squashfs-tools zstd findutils gawk mesa libarchive xz strace rsync
+            pacman -U --noconfirm bioscope-*.pkg.tar.zst
+            /src/packaging/appimage.sh
+            ./Bioscope-x86_64.AppImage --appimage-extract-and-run ffprobe -version
+          '
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: bioscope
+          path: artifacts/

@@ -1,0 +1,29 @@
+# Maintainer: Bioscope contributors <dlc4sacchi@users.noreply.github.com>
+pkgname=bioscope
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Video player for GNOME with seek previews and picture-in-picture'
+arch=(any)
+url=https://github.com/dlc4sacchi/bioscope
+license=(GPL-3.0-or-later)
+depends=(python python-gobject python-mpv gtk4 libadwaita libglvnd ffmpeg yt-dlp
+         dconf graphene pango gdk-pixbuf2 hicolor-icon-theme glib2)
+makedepends=(blueprint-compiler meson)
+checkdepends=(appstream desktop-file-utils dbus)
+optdepends=('ddcutil: brightness controls for external monitors')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+# Recompute against the published tag with updpkgsums before submitting to AUR.
+sha256sums=('25c7fa216038e9080ad847712b1625b56385d27e8c997e57466b1d0f86436b90')
+
+build() {
+    arch-meson "$pkgname-$pkgver" build -Dprofile=release
+    meson compile -C build
+}
+
+check() {
+    meson test -C build --print-errorlogs
+}
+
+package() {
+    meson install -C build --destdir "$pkgdir"
+}

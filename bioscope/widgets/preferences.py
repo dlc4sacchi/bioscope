@@ -6,6 +6,12 @@ from typing import Any
 from gi.repository import Adw, Gio, Gtk, Pango
 
 from bioscope import state_settings
+from bioscope.external_brightness import (
+    SANDBOXED,
+    ddcutil_installed,
+    monitors_reachable,
+)
+from bioscope.install import install_ddcutil
 
 from .pip import EXTENSION_URL, FOLLOWS_TITLE, extension_settings, find_extension
 from .player_settings import subtitle_color, subtitle_font
@@ -210,6 +216,39 @@ def _lock_shape() -> Adw.SwitchRow:
     return row
 
 
+def _external_brightness() -> tuple[Adw.PreferencesRow, ...]:
+    """Get the switch, and what is shown in its place while ddcutil is missing."""
+    if SANDBOXED:
+        return ()
+    title = _("Brightness of External Monitors")
+    switch = _switch("external-brightness", title)
+    button = Gtk.Button(label=_("Install…"), valign=Gtk.Align.CENTER)
+    missing = _with(Adw.ActionRow(title=title, subtitle=_("Needs ddcutil")), button)
+
+    def refresh(*_args: Any) -> None:
+        installed = ddcutil_installed()
+        switch.set_visible(installed)
+        missing.set_visible(not installed)
+        if installed:
+            switch.set_subtitle(
+                _("Changed with ddcutil")
+                if monitors_reachable()
+                else _("No monitor access. Try restarting the computer.")
+            )
+
+    def on_state_changed(row: Gtk.Widget, previous: Gtk.StateFlags) -> None:
+        # The software manager may have installed ddcutil while we were away.
+        backdrop = Gtk.StateFlags.BACKDROP
+        if previous & backdrop and not row.get_state_flags() & backdrop:
+            refresh()
+
+    missing.connect("state-flags-changed", on_state_changed)
+    missing.connect("map", refresh)
+    button.connect("clicked", lambda button: install_ddcutil(button.get_root()))
+    refresh()
+    return switch, missing
+
+
 def _general() -> tuple[Adw.PreferencesGroup, ...]:
     return (
         _group(
@@ -250,20 +289,27 @@ def _general() -> tuple[Adw.PreferencesGroup, ...]:
             ),
         ),
         _group(_("Window"), _lock_shape()),
+    )
+
+
+def _playback() -> tuple[Adw.PreferencesGroup, ...]:
+    return (
         _group(
-            _("Audio and Video"),
-            _languages("audio-languages", _("Preferred Audio Languages")),
+            _("Audio"),
+            _languages("audio-languages", _("Preferred Languages, Such as “en, pl”")),
             _switch(
                 "even-loudness",
                 _("Even Out Loudness"),
                 _("Makes quiet speech louder and loud scenes quieter"),
             ),
+        ),
+        _group(
+            _("Video"),
             _switch(
                 "hardware-decoding",
                 _("Hardware Decoding"),
                 _("Turn off if videos show glitches"),
             ),
-            _switch("screenshot-subtitles", _("Subtitles in Screenshots")),
             _choice(
                 "web-quality",
                 _("Quality of Web Videos"),
@@ -276,7 +322,13 @@ def _general() -> tuple[Adw.PreferencesGroup, ...]:
                 },
                 _("Lower ones start faster"),
             ),
+            _switch("screenshot-subtitles", _("Subtitles in Screenshots")),
         ),
+    )
+
+
+def _controls() -> tuple[Adw.PreferencesGroup, ...]:
+    return (
         _group(
             _("Mouse and Menu"),
             _choice(
@@ -308,15 +360,11 @@ def _general() -> tuple[Adw.PreferencesGroup, ...]:
                 "scroll-gestures",
                 _("Scroll on the Video"),
                 _(
-                    "Sideways to seek, up and down for volume on the left and brightness on the right"
+                    "Sideways to seek, up and down for volume, or for brightness on the right half"
                 ),
             ),
+            *_external_brightness(),
         ),
-    )
-
-
-def _buttons() -> tuple[Adw.PreferencesGroup, ...]:
-    return (
         _group(
             _("Buttons"),
             _choice(
@@ -338,7 +386,6 @@ def _buttons() -> tuple[Adw.PreferencesGroup, ...]:
                 _("Skip Intro Button"),
                 _("For episodes with named chapters"),
             ),
-            _switch("pip-button", _("Picture-in-Picture Button")),
         ),
         _group(
             _("Seeking"),
@@ -419,6 +466,11 @@ def _pip() -> tuple[Adw.PreferencesGroup, ...]:
                 _("Follows the size you last gave the window"),
             ),
             _switch("pip-seek-bar", _("Seek Bar")),
+            _switch(
+                "pip-button",
+                _("Picture-in-Picture Button"),
+                _("In the corner of the normal window"),
+            ),
         ),
         placement,
     )
@@ -493,8 +545,9 @@ def _subtitles() -> tuple[Adw.PreferencesGroup, ...]:
         _group(
             _("Language"),
             _switch("show-subtitles", _("Show Subtitles When Available")),
-            _languages("subtitle-languages", _("Preferred Languages")),
-            description=_("Codes in order of preference, such as “en, pl”"),
+            _languages(
+                "subtitle-languages", _("Preferred Languages, Such as “en, pl”")
+            ),
         ),
     )
 
@@ -507,13 +560,19 @@ class Preferences(Adw.PreferencesDialog):
     def __init__(self) -> None:
         super().__init__(
             title=_("Preferences"),
-            content_width=680,
-            content_height=620,
+            content_width=900,
+            content_height=740,
             search_enabled=True,
         )
         for name, title, icon, groups in (
             ("general", _("General"), "preferences-system-symbolic", _general()),
-            ("controls", _("Controls"), "input-mouse-symbolic", _buttons()),
+            (
+                "playback",
+                _("Playback"),
+                "media-playback-start-symbolic",
+                _playback(),
+            ),
+            ("controls", _("Controls"), "input-mouse-symbolic", _controls()),
             ("pip", _("PiP"), "picture-in-picture-symbolic", _pip()),
             (
                 "subtitles",

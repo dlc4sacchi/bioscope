@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The backlight of the screen a widget is on, through GNOME."""
+"""The brightness of the screen a window is on, through GNOME or ddcutil."""
 
 from collections.abc import Callable
 from typing import Any
@@ -8,16 +8,19 @@ from gi.repository import Gio, GLib, Gtk
 
 from bioscope import logger
 
+from .external_brightness import ExternalBrightness
+
 NAME = "org.gnome.Mutter.DisplayConfig"
 PATH = "/org/gnome/Mutter/DisplayConfig"
 
 
 class ScreenBrightness:
-    """Reads and sets the backlight without ever waiting for it."""
+    """Reads and sets the brightness without ever waiting for it."""
 
-    def __init__(self, widget: Gtk.Widget, on_set: Callable[[float], None]) -> None:
-        self._widget = widget
+    def __init__(self, window: Gtk.Window, on_set: Callable[[float], None]) -> None:
+        self._window = window
         self._on_set = on_set
+        self.external = ExternalBrightness(window)
         self._proxy: Gio.DBusProxy | None = None
         # Only the newest level is worth sending
         self._wanted: float | None = None
@@ -40,19 +43,23 @@ class ScreenBrightness:
             logger.info("No control over the screen brightness: %s", error.message)
 
     @property
-    def _backlight(self) -> tuple[int, dict[str, Any]] | None:
-        """The backlight of the screen the widget is on, and what identifies the state."""
-        native = self._widget.get_native()
-        surface = native.get_surface() if native else None
-        state = self._proxy and self._proxy.get_cached_property("Backlight")
-        if not surface or not state:
+    def _connector(self) -> str | None:
+        """Where the screen that the window is on is plugged in."""
+        if not (surface := self._window.get_surface()):
             return None
         monitor = surface.get_display().get_monitor_at_surface(surface)
+        return monitor and monitor.get_connector()
+
+    @property
+    def _backlight(self) -> tuple[int, dict[str, Any]] | None:
+        """The backlight of the screen, and what identifies the state."""
+        state = self._proxy and self._proxy.get_cached_property("Backlight")
+        if not state or not (connector := self._connector):
+            return None
         serial, backlights = state.unpack()
         for backlight in backlights:
             if (
-                monitor
-                and backlight.get("connector") == monitor.get_connector()
+                backlight.get("connector") == connector
                 and backlight.get("active")
                 and backlight.get("max", 0) > backlight.get("min", 0)
             ):
@@ -63,7 +70,7 @@ class ScreenBrightness:
     def level(self) -> float | None:
         """From 0 to 1, or `None` if this screen can't be adjusted."""
         if not (found := self._backlight):
-            return None
+            return self.external.level(self._connector or "")
         if self._wanted is not None:
             return self._wanted
         _serial, light = found
@@ -71,10 +78,13 @@ class ScreenBrightness:
         return max(0.0, min(1.0, level))
 
     def set_level(self, level: float) -> None:
+        self._on_set(level)
+        if not self._backlight:
+            self.external.set_level(self._connector or "", level)
+            return
         self._wanted = level
         if not self._sending:
             self._send()
-        self._on_set(level)
 
     def _send(self) -> None:
         if not (found := self._backlight):

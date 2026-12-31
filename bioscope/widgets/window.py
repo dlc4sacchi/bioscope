@@ -9,7 +9,15 @@ from typing import Any
 from gi.repository import Adw, Gio, GLib, GObject, Gtk
 
 import bioscope
-from bioscope import APP_ID, PREFIX, PROFILE, logger, state_settings, system
+from bioscope import (
+    APP_ID,
+    PREFIX,
+    PROFILE,
+    install,
+    logger,
+    state_settings,
+    system,
+)
 from bioscope.media_probe import MediaProbe
 from bioscope.play import Chapter, MediaInfo, MpvPlayer, PlayState
 from bioscope.play_queue import PlayQueue, QueueEntry
@@ -42,7 +50,7 @@ from .player_settings import web_format
 from .queue_controls import QueueControls
 from .queue_panel import QueuePanel
 from .recent_videos import remember_video, saved_positions
-from .resume_prompt import ResumePrompt
+from .resume_prompt import ResumeBin, ResumePrompt
 from .scroll import Scroll
 from .seek_controls import SeekControls
 from .seek_preview import SeekBar
@@ -74,6 +82,7 @@ class Window(Adw.ApplicationWindow):
     placeholder_primary_menu_button: Gtk.MenuButton = Gtk.Template.Child()
     open_status_page: Adw.StatusPage = Gtk.Template.Child()
     error_status_page: Adw.StatusPage = Gtk.Template.Child()
+    missing_codec_status_page: Adw.StatusPage = Gtk.Template.Child()
 
     video_page: Gtk.WindowHandle = Gtk.Template.Child()
     video_overlay: Gtk.Overlay = Gtk.Template.Child()
@@ -96,7 +105,7 @@ class Window(Adw.ApplicationWindow):
     toolbar_clamp: Adw.Clamp = Gtk.Template.Child()
     controls_box: Gtk.Box = Gtk.Template.Child()
     bottom_overlay_box: Gtk.Box = Gtk.Template.Child()
-    resume_bin: Adw.BreakpointBin = Gtk.Template.Child()
+    resume_bin: ResumeBin = Gtk.Template.Child()
     resume_button: Gtk.Button = Gtk.Template.Child()
 
     title_label: Gtk.Label = Gtk.Template.Child()
@@ -201,18 +210,19 @@ class Window(Adw.ApplicationWindow):
         self.timestamps = Timestamps(self)
         self.overlays = Overlays(self)
         self.resume_prompt = ResumePrompt(self)
+        self.brightness = ScreenBrightness(
+            self,
+            lambda level: self.brightness_osd.show_level(
+                "display-brightness-symbolic", level
+            ),
+        )
         self.scroll = Scroll(
             video=self.video_overlay,
             seek_bar=self.seek_scale,
             sound_button=self.sound_options,
             seeking=self.seeking,
             volume=self.audio,
-            brightness=ScreenBrightness(
-                self,
-                lambda level: self.brightness_osd.show_level(
-                    "display-brightness-symbolic", level
-                ),
-            ),
+            brightness=self.brightness,
             has_video=lambda: self.has_video,
             zoom_by=self.changes.zoom_by,
             pointer=lambda: self.overlays.pointer,
@@ -232,6 +242,7 @@ class Window(Adw.ApplicationWindow):
             ),
             Connection("volume-changed", self.audio.on_volume_changed, self.play),
             Connection("end-of-stream", self._on_end_of_stream, self.play),
+            Connection("missing-codec", self._on_missing_codec, self.play),
             Connection("load-failed", self._on_load_failed, self.play),
             Connection("error", self._on_error, self.play),
             Connection(
@@ -703,7 +714,20 @@ class Window(Adw.ApplicationWindow):
             self.pause()
             self._on_motion()
 
-    def _on_load_failed(self, _obj) -> None:
+    def _on_missing_codec(self, _obj, codec: str, video: bool) -> None:
+        if self._playing_entry is None:
+            return
+        if video:
+            self._on_load_failed(None, codec.upper())
+        else:
+            self.queue_controls.show_toast(
+                _("No sound. {} isn’t supported.").format(codec.upper()),
+                _("Get Codecs"),
+                partial(install.get_codecs, self),
+                timeout=10,
+            )
+
+    def _on_load_failed(self, _obj, codec: str | None = None) -> None:
         entry = self._playing_entry
         if entry is None:
             return
@@ -711,7 +735,15 @@ class Window(Adw.ApplicationWindow):
         logger.warning("Could not play %s", entry.gfile.get_uri())
         following = self.queue_controls.next_entry
         if other := following or self.queue.neighbour(-1):
-            self.queue_controls.show_toast(_("Couldn’t play “{}”").format(entry.title))
+            if codec:
+                self.queue_controls.show_toast(
+                    _("“{}” needs {}").format(entry.title, codec),
+                    _("Get Codecs"),
+                    partial(install.get_codecs, self),
+                    timeout=10,
+                )
+            else:
+                self.queue_controls.show_toast(_("Couldn’t play “{}”").format(entry.title))
             self.queue.select(other)
             # Going back is no reason to start that one again
             self._play_current(
@@ -719,7 +751,11 @@ class Window(Adw.ApplicationWindow):
             )
         else:
             self.queue.changed.emit()
-            self._on_error(None, f"libmpv could not open {entry.gfile.get_uri()}")
+            if codec:
+                self._stop_video()
+                dialogs.show_missing_codec(self, entry, codec)
+            else:
+                self._on_error(None, f"libmpv could not open {entry.gfile.get_uri()}")
 
     def _on_error(self, _obj, error: GLib.Error | str) -> None:
         entry = self._playing_entry
