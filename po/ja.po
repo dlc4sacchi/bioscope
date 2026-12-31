@@ -1,0 +1,360 @@
+# Japanese translation for bioscope.
+# Copyright (C) 2025-2026 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# Kusano Takayuki <https://bsky.app/profile/tkusano.jp>,  2025.
+# Makoto Sakaguchi <ycco34vx@gmail.com>, 2025.
+# 小山田 純 <oyamadajun@outlook.jp>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-02-28 11:22+0000\n"
+"PO-Revision-Date: 2026-03-02 21:16+0900\n"
+"Last-Translator: 小山田 純 <oyamadajun@outlook.jp>\n"
+"Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "ビデオプレイヤー"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "ビデオを再生"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr ""
+"Video;Movie;Film;Clip;Player;Bioscope;ビデオ;動画;ムービー;映画;フィルム;ク"
+"リップ;プレイヤー;プレーヤー;ショータイム;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "新しいウィンドウ"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "集中して動画を視聴"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"お気に入りの映画や動画ファイルを手間をかけずに再生できます。ビデオプレイヤー"
+"は、視聴中にフェードアウトするシンプルな再生コントロール、フルスクリーン、調"
+"整可能な再生速度、複数の言語と字幕トラック、スクリーンショットなど、快適な視"
+"聴体験に必要なすべてを備えています。"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "ビデオを再生するアプリ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "最後のタイムスタンプ位置に表示する内容"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "例: ビデオの総再生時間や残り時間など"
+
+#: bioscope/main.py:88
+msgid "Playing a video"
+msgstr "ビデオを再生中"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1061
+msgid "Unknown Title"
+msgstr "不明なタイトル"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:93
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "不明、{} チャンネル"
+
+#: bioscope/widgets/options.py:98
+msgid "Undetermined"
+msgstr "不明"
+
+#: bioscope/widgets/options.py:111
+msgid "No Audio"
+msgstr "音声なし"
+
+#: bioscope/widgets/options.py:116
+msgid "None"
+msgstr "なし"
+
+#: bioscope/widgets/options.py:122
+msgid "Undetermined Language"
+msgstr "不明な言語"
+
+#: bioscope/widgets/options.py:133
+msgid "Add Subtitle File…"
+msgstr "字幕ファイルを追加…"
+
+#: bioscope/widgets/window.py:182 bioscope/gtk/window.blp:161
+msgid "Play"
+msgstr "再生"
+
+#: bioscope/widgets/window.py:182
+msgid "Pause"
+msgstr "一時停止"
+
+#: bioscope/widgets/window.py:754
+msgid "Details copied"
+msgstr "詳細をコピーしました"
+
+#: bioscope/widgets/window.py:756
+msgid "Copy Technical Details"
+msgstr "技術的な詳細をコピー"
+
+#: bioscope/widgets/window.py:759
+msgid "Try Again"
+msgstr "再試行"
+
+#: bioscope/widgets/window.py:816
+msgid "No plugin available for this media type"
+msgstr "このメディア形式に対応するプラグインがありません"
+
+#: bioscope/widgets/window.py:824
+msgid "Unable to install the required plugin"
+msgstr "必要なプラグインをインストールできません"
+
+#: bioscope/widgets/window.py:831
+msgid "Installing…"
+msgstr "インストール中…"
+
+#: bioscope/widgets/window.py:835
+msgid "“{}” codecs are required to play this video"
+msgstr "このビデオの再生には “{}” コーデックが必要です"
+
+#: bioscope/widgets/window.py:838
+msgid "Install Plugin"
+msgstr "プラグインをインストール"
+
+#: bioscope/widgets/window.py:844
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "このビデオの再生に必要な “{}” コーデックが見つかりませんでした"
+
+#: bioscope/widgets/window.py:854
+msgid "Try Anyway"
+msgstr "再試行"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1040
+msgid "translator-credits"
+msgstr ""
+"Kusano Takayuki https://bsky.app/profile/tkusano.jp\n"
+"Japanese Translation Team https://l10n.gnome.org/teams/ja/\n"
+"Makoto Sakaguchi <ycco34vx@gmail.com>\n"
+"小山田 純 <oyamadajun@outlook.jp>"
+
+#: bioscope/widgets/window.py:1095
+msgid "Screenshot captured"
+msgstr "スクリーンショットをキャプチャしました"
+
+#: bioscope/widgets/window.py:1097
+msgid "Show in Files"
+msgstr "「ファイル」で表示"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "言語(_L)"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "字幕(_S)"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "繰り返し(_R)"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "回転"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "再生速度"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "左に回転"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "右に回転"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "再生オプション"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "全般"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "ショートカットを表示"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "ビデオを開く"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "ビデオオプション"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "スクリーンショットを撮る"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "ウィンドウを閉じる"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "終了"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "音量"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "音量を上げる"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "音量を下げる"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "ミュート/ミュート解除"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "表示"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+msgid "Toggle Fullscreen"
+msgstr "全画面表示を切り替え"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "全画面表示を終了"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "再生"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "再生/一時停止"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
+msgid "Go Back 10 Seconds"
+msgstr "10秒戻る"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
+msgid "Go Forward 10 Seconds"
+msgstr "10秒進む"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "音量を調整"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "新しいウィンドウ(_N)"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "開く(_O)…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "「ファイル」で表示(_F)"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "スクリーンショットを撮る(_S)"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "キーボードショートカット(_K)"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "ビデオプレイヤーについて(_A)"
+
+#: bioscope/gtk/window.blp:61
+msgid "Drop Video to Play"
+msgstr "動画ファイルをドロップして再生"
+
+#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+#: bioscope/gtk/window.blp:85
+msgid "Watch Videos"
+msgstr "ビデオを視聴"
+
+#: bioscope/gtk/window.blp:86
+msgid "Drag and drop videos here"
+msgstr "ビデオをここにドラッグ＆ドロップ"
+
+#: bioscope/gtk/window.blp:89
+msgid "Open…"
+msgstr "開く…"
+
+#: bioscope/gtk/window.blp:102
+msgid "Unable to Play Video"
+msgstr "ビデオを再生できません"
+
+#: bioscope/gtk/window.blp:107
+msgid "Missing Plugin"
+msgstr "プラグインが見つかりません"
+
+#: bioscope/gtk/window.blp:269
+msgid "Toggle Duration/Remaining"
+msgstr "総再生時間/残り時間を切り替え"
+
+#: bioscope/gtk/window.blp:324
+msgid "Resume"
+msgstr "再開"
+
+#: bioscope/gtk/window.blp:364
+msgid "Start Again"
+msgstr "最初から再生"
+
+#: bioscope/gtk/window.blp:551
+msgid "Video"
+msgstr "ビデオ"
+
+#: bioscope/gtk/window.blp:561
+msgid "Subtitles"
+msgstr "字幕"
+
+#~ msgid "File"
+#~ msgstr "ファイル"
+
+#~ msgid "Window"
+#~ msgstr "ウィンドウ"
+
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "キーボードショートカット"
+
+#~ msgid "Help"
+#~ msgstr "ヘルプ"

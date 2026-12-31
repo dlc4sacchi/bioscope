@@ -1,0 +1,346 @@
+# Arabic translation for bioscope.
+# Copyright (C) 2025 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# Ahmed Najmawi <iramosu@protonmail.com>,  2025.
+# Ali Galal <engalali9@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2025-05-12 20:31+0000\n"
+"PO-Revision-Date: 2025-05-13 03:09+0300\n"
+"Last-Translator: Ahmed Najmawi <iramosu@protonmail.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural= n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && "
+"n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"X-Generator: Poedit 3.5\n"
+"X-DL-Lang: ar\n"
+"X-DL-Module: bioscope\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3 data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6
+#: bioscope/gtk/window.blp:190
+msgid "Video Player"
+msgstr "مشغل الفيديوهات"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:4
+msgid "Play videos"
+msgstr "شغِّل الفيديوهات"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:10
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "الفيديو;الفيلم;المقطع;المشغل;شوتايم;شو تايم;Bioscope;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/help-overlay.blp:34
+msgid "New Window"
+msgstr "نافذة جديدة"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "شاهد دون صرف انتباهك"
+
+#
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player features "
+"simple playback controls that fade out of your way when you're watching, "
+"fullscreen, adjustable playback speed, multiple language and subtitle tracks, "
+"and screenshots — everything you need for a straightforward viewing experience."
+msgstr ""
+"شغِّل أفلامك المفضلة وملفات الفيديو دون عناء. يُقدِّم مشعل الفيديوهات أزرار تحكم في "
+"التشغيل تختفي أثناء المشاهدة، ووضع ملء الشاشة، وإمكانية تغيير سرعة التشغيل، "
+"ومسارات مُتعدِّدة للُّغات والترجمة، وإمكانية التقاط صور من الفيديوهات — كل ما يجعل "
+"مشاهدتك سلسة."
+
+# وصف صورة
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "يُشغَّل التطبيق فيديو"
+
+#
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "ما يُعرَض في موضع ختم النهاية الزمني"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "مثلًا: مُدَّة الفيديو الإجمالية أو المُدَّة المتبقية"
+
+#: bioscope/main.py:104
+msgid "Playing a video"
+msgstr "يُشغِّل فيديو"
+
+#: bioscope/mpris.py:286 bioscope/window.py:1110
+msgid "Unknown Title"
+msgstr "عنوان مجهول"
+
+#: bioscope/window.py:171 bioscope/gtk/window.blp:299
+msgid "Play"
+msgstr "شغِّل"
+
+#: bioscope/window.py:171
+msgid "Pause"
+msgstr "ألبِث"
+
+#. Translators: The variable is the number of channels in an audio track
+#: bioscope/window.py:353
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "غير معروفة، لا قناة"
+msgstr[1] "غير معروفة، قناة واحدة"
+msgstr[2] "غير معروفة، قناتان"
+msgstr[3] "غير معروفة، {} قنوات"
+msgstr[4] "غير معروفة، {} قناة"
+msgstr[5] "غير معروفة، {} قناة"
+
+#: bioscope/window.py:358
+msgid "Undetermined"
+msgstr "غير معروفة"
+
+#: bioscope/window.py:371
+msgid "No Audio"
+msgstr "لا صوت"
+
+#: bioscope/window.py:376
+msgid "None"
+msgstr "بلا"
+
+#: bioscope/window.py:382
+msgid "Undetermined Language"
+msgstr "لغة غير معروفة"
+
+#: bioscope/window.py:393
+msgid "Add Subtitle File…"
+msgstr "أضِف ملف ترجمة…"
+
+#: bioscope/window.py:788
+msgid "Details copied"
+msgstr "نُسِخت التفاصيل"
+
+#: bioscope/window.py:790
+msgid "Copy Technical Details"
+msgstr "انسخ التفاصيل التقنية"
+
+#: bioscope/window.py:812
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "تعذَّر إيجاد المُرمِّزات «{}» المطلوبة لتشغيل هذا الفيديو"
+
+#: bioscope/window.py:831
+msgid "No plugin available for this media type"
+msgstr "لا ملحق متاح لهذا النوع من الوسائط"
+
+#: bioscope/window.py:837
+msgid "Unable to install the required plugin"
+msgstr "تعذَّر تنصيب الملحق المطلوب"
+
+#: bioscope/window.py:840
+msgid "Install Plugin"
+msgstr "نصِّب الملحق"
+
+#: bioscope/window.py:848
+msgid "Installing…"
+msgstr "تُنصَّب…"
+
+#: bioscope/window.py:856
+msgid "“{}” codecs are required to play this video"
+msgstr "تُتطلَّب المرمِّزات «{}» لتشغيل هذا الفيديو"
+
+#: bioscope/window.py:999
+msgid "Video"
+msgstr "فيديو"
+
+#: bioscope/window.py:1010
+msgid "Subtitles"
+msgstr "الترجمات"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/window.py:1085
+msgid "translator_credits"
+msgstr ""
+"آخِر من عدَّل الترجمة:\n"
+"علي جلال <engalali9@gmail.com>\n"
+"أحمد النجماوي <iramosu@protonmail.com>"
+
+#: bioscope/window.py:1118
+msgid "Screenshot captured"
+msgstr "التُقطت صورة من الفيديو"
+
+#: bioscope/window.py:1120
+msgid "Show in Files"
+msgstr "اعرض في تطبيق الملفات"
+
+#: bioscope/gtk/help-overlay.blp:11
+msgid "General"
+msgstr "عامّ"
+
+#: bioscope/gtk/help-overlay.blp:14
+msgid "Show Shortcuts"
+msgstr "أظهِر الاختصارات"
+
+#: bioscope/gtk/help-overlay.blp:19
+msgid "Open Video"
+msgstr "افتح فيديو"
+
+#: bioscope/gtk/help-overlay.blp:24
+msgid "Video Options"
+msgstr "خيارات الفيديو"
+
+#: bioscope/gtk/help-overlay.blp:29
+msgid "Take Screenshot"
+msgstr "التقط صورة من الفيديو"
+
+#: bioscope/gtk/help-overlay.blp:39
+msgid "Close Window"
+msgstr "أغلِق النافذة"
+
+#: bioscope/gtk/help-overlay.blp:44
+msgid "Quit"
+msgstr "اُخرج"
+
+#: bioscope/gtk/help-overlay.blp:50
+msgid "Volume"
+msgstr "شدَّة الصوت"
+
+#: bioscope/gtk/help-overlay.blp:53
+msgid "Increase Volume"
+msgstr "زد شدَّة الصوت"
+
+#: bioscope/gtk/help-overlay.blp:58
+msgid "Decrease Volume"
+msgstr "قلِّل شدَّة الصوت"
+
+#: bioscope/gtk/help-overlay.blp:63 bioscope/gtk/window.blp:162
+msgid "Mute/Unmute"
+msgstr "اكتم الصوت أو أطلقه"
+
+#: bioscope/gtk/help-overlay.blp:69
+msgid "View"
+msgstr "المنظور"
+
+#: bioscope/gtk/help-overlay.blp:72 bioscope/gtk/window.blp:619
+msgid "Toggle Fullscreen"
+msgstr "من وإلى ملء الشاشة"
+
+#: bioscope/gtk/help-overlay.blp:77
+msgid "Exit Fullscreen"
+msgstr "اُخرج من ملء الشاشة"
+
+#: bioscope/gtk/help-overlay.blp:83
+msgid "Playback"
+msgstr "التشغيل"
+
+#: bioscope/gtk/help-overlay.blp:86
+msgid "Play/Pause"
+msgstr "شغِّل أو ألبِث"
+
+#: bioscope/gtk/help-overlay.blp:91 bioscope/gtk/window.blp:280
+msgid "Go Back 10 Seconds"
+msgstr "أرجع 10 ثوانٍ"
+
+#: bioscope/gtk/help-overlay.blp:96 bioscope/gtk/window.blp:316
+msgid "Go Forward 10 Seconds"
+msgstr "قدِّم 10 ثوانٍ"
+
+#: bioscope/gtk/window.blp:6
+msgid "_Open…"
+msgstr "ا_فتح…"
+
+#: bioscope/gtk/window.blp:11
+msgid "Show in _Files"
+msgstr "اعرض في تطبيق ال_ملفات"
+
+#: bioscope/gtk/window.blp:19
+msgid "Take _Screenshot"
+msgstr "التقط _صورة من الفيديو"
+
+#: bioscope/gtk/window.blp:26
+msgid "_Keyboard Shortcuts"
+msgstr "ا_ختصارات لوحة المفاتيح"
+
+#: bioscope/gtk/window.blp:27
+msgid "_About Video Player"
+msgstr "_عنْ مشغل الفيديوهات"
+
+#: bioscope/gtk/window.blp:39
+msgid "Rotate"
+msgstr "التدوير"
+
+#: bioscope/gtk/window.blp:53
+msgid "_Language"
+msgstr "ال_لغة"
+
+#: bioscope/gtk/window.blp:57
+msgid "_Subtitles"
+msgstr "ال_ترجمات"
+
+#: bioscope/gtk/window.blp:62
+msgid "_Repeat"
+msgstr "الت_كرار"
+
+#: bioscope/gtk/window.blp:82
+msgid "Playback Speed"
+msgstr "سرعة التشغيل"
+
+#: bioscope/gtk/window.blp:128
+msgid "Rotate Left"
+msgstr "أدِر نحو اليسار"
+
+#: bioscope/gtk/window.blp:139
+msgid "Rotate Right"
+msgstr "أدِر نحو اليمين"
+
+#: bioscope/gtk/window.blp:214 bioscope/gtk/window.blp:659
+msgid "Main Menu"
+msgstr "القائمة الرئيسية"
+
+#: bioscope/gtk/window.blp:223
+msgid "Watch Videos"
+msgstr "شاهد الفيديوهات"
+
+#: bioscope/gtk/window.blp:224
+msgid "Drag and drop videos here"
+msgstr "اسحب فيديوهات وأفلتها هنا"
+
+#: bioscope/gtk/window.blp:227
+msgid "Open…"
+msgstr "افتح…"
+
+#: bioscope/gtk/window.blp:240
+msgid "Unable to Play Video"
+msgstr "تعذَّر تشغيل الفيديو"
+
+#: bioscope/gtk/window.blp:245
+msgid "Missing Plugin"
+msgstr "ملحق ناقص"
+
+#: bioscope/gtk/window.blp:355
+msgid "Adjust Volume"
+msgstr "اضبط شدَّة الصوت"
+
+#: bioscope/gtk/window.blp:373
+msgid "Playback Options"
+msgstr "خيارات التشغيل"
+
+#: bioscope/gtk/window.blp:439
+msgid "Toggle Duration/Remaining"
+msgstr "بدِّل بين المُدَّة والمُتبقِّي"
+
+#: bioscope/gtk/window.blp:494
+msgid "Resume"
+msgstr "استئنف"
+
+#: bioscope/gtk/window.blp:534
+msgid "Start Again"
+msgstr "شغِّل من البداية"
+
+#~ msgid "Bioscope"
+#~ msgstr "شوتايم"
+
+#~ msgid "_About Bioscope"
+#~ msgstr "_عنْ شوتايم"

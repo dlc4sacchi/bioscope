@@ -1,0 +1,353 @@
+# Kabyle translation for bioscope.
+# Copyright (C) 2025 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# ButterflyOfFire <butterflyoffire@protonmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2025-09-13 20:25+0000\n"
+"PO-Revision-Date: 2025-09-14 10:15+0100\n"
+"Last-Translator: ButterflyOfFire <butterflyoffire@protonmail.com>\n"
+"Language-Team: Kabyle\n"
+"Language: kab\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n>1;\n"
+"X-DL-Lang: kab\n"
+"X-DL-Module: bioscope\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
+"X-Generator: Gtranslator 48.0\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Imeɣri n uvidyu"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr ""
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr ""
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/application_delegate.py:27
+#: bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Asfaylu amaynut"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr ""
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "Asnas d-yeɣɣaṛen tavidyut"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr ""
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr ""
+
+#: bioscope/application_delegate.py:31 bioscope/gtk/window.blp:74
+msgid "Open…"
+msgstr "Ldi…"
+
+#: bioscope/application_delegate.py:39
+msgid "File"
+msgstr "Afaylu"
+
+#: bioscope/application_delegate.py:47
+msgid "Window"
+msgstr "Asfaylu"
+
+#: bioscope/application_delegate.py:56
+msgid "Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw"
+
+#: bioscope/application_delegate.py:64
+msgid "Help"
+msgstr "Tallalt"
+
+#: bioscope/main.py:103
+msgid "Playing a video"
+msgstr ""
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1044
+msgid "Unknown Title"
+msgstr "Azwel-a d arussin"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:94
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: bioscope/widgets/options.py:99
+msgid "Undetermined"
+msgstr ""
+
+#: bioscope/widgets/options.py:112
+msgid "No Audio"
+msgstr "Ulac ameslaw"
+
+#: bioscope/widgets/options.py:117
+msgid "None"
+msgstr "Ula d yiwen"
+
+#: bioscope/widgets/options.py:123
+msgid "Undetermined Language"
+msgstr ""
+
+#: bioscope/widgets/options.py:134
+msgid "Add Subtitle File…"
+msgstr "Rnu afaylu n iduzwilen…"
+
+#: bioscope/widgets/window.py:182 bioscope/gtk/window.blp:146
+msgid "Play"
+msgstr "Urar"
+
+#: bioscope/widgets/window.py:182
+msgid "Pause"
+msgstr "Serǧu"
+
+#: bioscope/widgets/window.py:757
+msgid "Details copied"
+msgstr ""
+
+#: bioscope/widgets/window.py:759
+msgid "Copy Technical Details"
+msgstr ""
+
+#: bioscope/widgets/window.py:762
+msgid "Try Again"
+msgstr "Ɛreḍ tikkelt-nniḍen"
+
+#: bioscope/widgets/window.py:792
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr ""
+
+#: bioscope/widgets/window.py:810
+msgid "No plugin available for this media type"
+msgstr ""
+
+#: bioscope/widgets/window.py:816
+msgid "Unable to install the required plugin"
+msgstr ""
+
+#: bioscope/widgets/window.py:819
+msgid "Install Plugin"
+msgstr "Sebded azegrir"
+
+#: bioscope/widgets/window.py:827
+msgid "Installing…"
+msgstr "Yessebdad…"
+
+#: bioscope/widgets/window.py:835
+msgid "“{}” codecs are required to play this video"
+msgstr ""
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1013
+msgid "translator_credits"
+msgstr "Athmane MOKRAOUI"
+
+#: bioscope/widgets/window.py:1052
+msgid "Screenshot captured"
+msgstr ""
+
+#: bioscope/widgets/window.py:1054
+msgid "Show in Files"
+msgstr "Sken-it-id deg ifuyla"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "Tut_layt"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "Iduzwilen (_S)"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr ""
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Zzi"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr ""
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Zzi ɣer zelmaḍ"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Zzi ɣer yeffus"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Amatu"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Sken-d inegzumen"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Ldi tavidyut"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Tinefrunin n uvidyu"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Ṭṭef-d agdil"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Mdel asfaylu"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Ffeɣ"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Ableɣ"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Timeẓri"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:434
+msgid "Toggle Fullscreen"
+msgstr "Qluqel ɣer ugdil aččuran"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Ffeɣ seg ugdil aččuran"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr ""
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:127
+msgid "Go Back 10 Seconds"
+msgstr "Ddu ɣer sdat s 10 n tesdidin"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:163
+msgid "Go Forward 10 Seconds"
+msgstr "Ddu ɣer sdat s 10 n tesdidin"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr ""
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "Asfaylu amay_nut"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "Ldi (_O)…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr ""
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "Ṭṭef-d agdil (_S)"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw (_K)"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "Ɣef imeɣṛi n uvidyu"
+
+#: bioscope/gtk/window.blp:61 bioscope/gtk/window.blp:474
+msgid "Main Menu"
+msgstr "Umuɣ agejdan"
+
+#: bioscope/gtk/window.blp:70
+msgid "Watch Videos"
+msgstr ""
+
+#: bioscope/gtk/window.blp:71
+msgid "Drag and drop videos here"
+msgstr "Zuɣer syen sers tividyutin da"
+
+#: bioscope/gtk/window.blp:87
+msgid "Unable to Play Video"
+msgstr ""
+
+#: bioscope/gtk/window.blp:92
+msgid "Missing Plugin"
+msgstr ""
+
+#: bioscope/gtk/window.blp:254
+msgid "Toggle Duration/Remaining"
+msgstr ""
+
+#: bioscope/gtk/window.blp:309
+msgid "Resume"
+msgstr ""
+
+#: bioscope/gtk/window.blp:349
+msgid "Start Again"
+msgstr "Sekker tikelt-nniḍen"
+
+#: bioscope/gtk/window.blp:542
+msgid "Video"
+msgstr "Tavidyut"
+
+#: bioscope/gtk/window.blp:552
+msgid "Subtitles"
+msgstr "Iduzwilen"

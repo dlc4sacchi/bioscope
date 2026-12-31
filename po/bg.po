@@ -1,0 +1,359 @@
+# Bulgarian translation for bioscope.
+# Copyright (C) 2024, 2025 twlvnn kraftwerk <kraft_werk@tutanota.com>
+# Copyright (C) 2025, 2026 Alexander Shopov <ash@kambanaria.org>
+# This file is distributed under the same license as the bioscope package.
+# twlvnn kraftwerk <kraft_werk@tutanota.com>, 2024, 2025.
+# Alexander Shopov <ash@kambanaria.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"PO-Revision-Date: 2026-08-16 13:14+0200\n"
+"Last-Translator: twlvnn kraftwerk <kraft_werk@tutanota.com>\n"
+"Language-Team: Bulgarian <dict-notifications@fsa-bg.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.7\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Видео устройство"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "Изпълнение на видео клипове"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "видео;филм;клип;плеър;шоутайм;video;movie;film;clip;player;bioscope;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Нов прозорец"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "Гледайте без разсейване"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"Гледайте любимите си филми и видео клипове без проблеми. Видео плеърът "
+"разполага с прости бутони за управление на изпълняването, които се скриват "
+"от екрана, когато гледате, режим на цял екран, скорост на изпълнение, "
+"множество езици и субтитри и снимки на кадър - всичко, от което се нуждаете "
+"за лесно и удобно гледане."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
+msgid "The GNOME Project"
+msgstr "Проектът GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "Как програмата изпълнява видео"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "Какво да се показва в позицията за края на видеото"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "Например общата продължителност на видеото или оставащото време"
+
+#: bioscope/main.py:88
+msgid "Playing a video"
+msgstr "Изпълняване на видео"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+msgid "Unknown Title"
+msgstr "Неизвестно заглавие"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:93
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Неясно, {} канал"
+msgstr[1] "Неясно, {} канала"
+
+#: bioscope/widgets/options.py:98
+msgid "Undetermined"
+msgstr "Неясно"
+
+#: bioscope/widgets/options.py:111
+msgid "No Audio"
+msgstr "Без звук"
+
+#: bioscope/widgets/options.py:116
+msgid "None"
+msgstr "Без"
+
+#: bioscope/widgets/options.py:122
+msgid "Undetermined Language"
+msgstr "Неясен език"
+
+#: bioscope/widgets/options.py:133
+msgid "Add Subtitle File…"
+msgstr "Добавяне на файл със субтитри…"
+
+#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+msgid "Play"
+msgstr "Изпълнение"
+
+#: bioscope/widgets/window.py:189
+msgid "Pause"
+msgstr "Пауза"
+
+#: bioscope/widgets/window.py:761
+msgid "Details copied"
+msgstr "Подробностите са копирани"
+
+#: bioscope/widgets/window.py:763
+msgid "Copy Technical Details"
+msgstr "Копиране на техническите подробности"
+
+#: bioscope/widgets/window.py:766
+msgid "Try Again"
+msgstr "Опитайте отново"
+
+#: bioscope/widgets/window.py:823
+msgid "No plugin available for this media type"
+msgstr "Няма налична приставка за този тип медия"
+
+#: bioscope/widgets/window.py:831
+msgid "Unable to install the required plugin"
+msgstr "Нужната приставка не може да бъде инсталирана"
+
+#: bioscope/widgets/window.py:838
+msgid "Installing…"
+msgstr "Инсталиране…"
+
+#: bioscope/widgets/window.py:842
+msgid "“{}” codecs are required to play this video"
+msgstr "„{}“ кодерите са необходими за изпълнението на това видео"
+
+#: bioscope/widgets/window.py:845
+msgid "Install Plugin"
+msgstr "Инсталиране на приставка"
+
+#: bioscope/widgets/window.py:851
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr ""
+"Кодерите „{}“, необходими за изпълнението на това видео, не могат да бъдат "
+"намерени"
+
+#: bioscope/widgets/window.py:861
+msgid "Try Anyway"
+msgstr "Опит въпреки това"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1059
+msgid "translator-credits"
+msgstr ""
+"Twlvnn Kraftwerk &lt;<a "
+"href='mailto:kraft_werk@tutanota.com'>kraft_werk@tutanota.com</a>&gt;\n"
+"\n"
+"\n"
+"Проектът за превод на GNOME има нужда от подкрепа.\n"
+"Научете повече за нас на <a href='https://fsa-bg.org/project/gtp'>уеб сайта</"
+"a> ни.\n"
+"Докладвайте за грешки в превода в <a href='https://fsa-bg.org/project/gtp/"
+"newticket'>съответния раздел</a>."
+
+#: bioscope/widgets/window.py:1114
+msgid "Screenshot captured"
+msgstr "Екранът е заснет"
+
+#: bioscope/widgets/window.py:1116
+msgid "Show in Files"
+msgstr "Показване във „Файлове“"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "_Език"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "_Субтитри"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "_Повтаряне"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Завъртане"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "Скорост на изпълнение"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Завъртане наляво"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Завъртане надясно"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "Опции за изпълнение"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Общи"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Показване на клавишните комбинации"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Отваряне на видео"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Настройки на видеото"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Снимане на кадър"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Затваряне на прозорецa"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Спиране на програмата"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Сила на звука"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "Увеличаване на звука"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "Намаляване на звука"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "Заглушаване/звук"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Изглед"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+msgid "Toggle Fullscreen"
+msgstr "Превключване на цял екран"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Изход от цял екран"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "Изпълнение"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "Изпълнение/пауза"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
+msgid "Go Back 10 Seconds"
+msgstr "Назад 10 секунди"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
+msgid "Go Forward 10 Seconds"
+msgstr "Напред 10 секунди"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "Нагласяне на силата на звука"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "_Нов прозорец"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "_Отваряне…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "Показване във „_Файлове“"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "Снимане на _кадър"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "_Клавишни комбинации"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "_Относно „Видео плеър“"
+
+#: bioscope/gtk/window.blp:61
+msgid "Drop Video to Play"
+msgstr "Довлачете видео за изпълнение"
+
+#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+msgid "Main Menu"
+msgstr "Основно меню"
+
+#: bioscope/gtk/window.blp:85
+msgid "Watch Videos"
+msgstr "Гледайте видео клипове"
+
+#: bioscope/gtk/window.blp:86
+msgid "Drag and drop videos here"
+msgstr "Плъзнете и пуснете видео клипове тук"
+
+#: bioscope/gtk/window.blp:89
+msgid "Open…"
+msgstr "Отваряне…"
+
+#: bioscope/gtk/window.blp:102
+msgid "Unable to Play Video"
+msgstr "Видеото не може да бъде изпълнено"
+
+#: bioscope/gtk/window.blp:107
+msgid "Missing Plugin"
+msgstr "Липсва приставка"
+
+#: bioscope/gtk/window.blp:269
+msgid "Toggle Duration/Remaining"
+msgstr "Превключване на продължителност/остатък"
+
+#: bioscope/gtk/window.blp:324
+msgid "Resume"
+msgstr "Пускане"
+
+#: bioscope/gtk/window.blp:364
+msgid "Start Again"
+msgstr "Пускане наново"
+
+#: bioscope/gtk/window.blp:551
+msgid "Video"
+msgstr "Видео"
+
+#: bioscope/gtk/window.blp:561
+msgid "Subtitles"
+msgstr "Субтитри"

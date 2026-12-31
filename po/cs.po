@@ -1,0 +1,378 @@
+# Czech translation for bioscope.
+# Copyright (C) 2024 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# Daniel Rusek <mail@asciiwolf.com>, 2024.
+# Patrik Sivek <sivekpatrik@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-11-08 13:26+0000\n"
+"PO-Revision-Date: 2026-11-09 13:42+0100\n"
+"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Poedit 3.10\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Přehrávač videí"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "Přehrávejte videa"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "Video;Film;Klip;Přehrávač;Bioscope;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Nové okno"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "Sledujte bez rozptylování"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"Přehrávejte své oblíbené filmy a video soubory bez potíží. Aplikace "
+"Přehrávač videí nabízí jednoduché ovládací prvky přehrávání, které vám při "
+"sledování zmizí z cesty, celou obrazovku, nastavitelnou rychlost přehrávání, "
+"vícejazyčné stopy a titulky, a snímky obrazovky – vše, co potřebujete pro "
+"přímý zážitek ze sledování."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "Aplikace přehrává video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "Co zobrazit na pozici koncového časového razítka"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "Např. celkovou dobu trvání videa nebo zbývající čas"
+
+#: bioscope/main.py:88
+msgid "Playing a video"
+msgstr "Přehrávání videa"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1078
+msgid "Unknown Title"
+msgstr "Neznámý název"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:94
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Neurčeno, {} kanál"
+msgstr[1] "Neurčeno, {} kanály"
+msgstr[2] "Neurčeno, {} kanálů"
+
+#: bioscope/widgets/options.py:99
+msgid "Undetermined"
+msgstr "Neurčeno"
+
+#: bioscope/widgets/options.py:112
+msgid "No Audio"
+msgstr "Žádný zvuk"
+
+#: bioscope/widgets/options.py:117
+msgid "None"
+msgstr "Žádné"
+
+#: bioscope/widgets/options.py:125
+msgid "Undetermined Language"
+msgstr "Neurčený jazyk"
+
+#: bioscope/widgets/options.py:138
+msgid "Add Subtitle File…"
+msgstr "Přidat soubor s titulky…"
+
+#: bioscope/widgets/window.py:188 bioscope/gtk/window.blp:161
+msgid "Play"
+msgstr "Přehrát"
+
+#: bioscope/widgets/window.py:188
+msgid "Pause"
+msgstr "Pozastavit"
+
+#: bioscope/widgets/window.py:765
+msgid "Details copied"
+msgstr "Podrobnosti zkopírovány"
+
+#: bioscope/widgets/window.py:767
+msgid "Copy Technical Details"
+msgstr "Zkopírovat technické podrobnosti"
+
+#: bioscope/widgets/window.py:770
+msgid "Try Again"
+msgstr "Zkusit znovu"
+
+#: bioscope/widgets/window.py:819
+msgid "No plugin available for this media type"
+msgstr "Pro tento typ médií není k dispozici žádný zásuvný modul"
+
+#: bioscope/widgets/window.py:827
+msgid "Unable to install the required plugin"
+msgstr "Nelze nainstalovat požadovaný zásuvný modul"
+
+#: bioscope/widgets/window.py:834
+msgid "Installing…"
+msgstr "Instaluje se…"
+
+#: bioscope/widgets/window.py:838
+#, python-brace-format
+msgid "“{}” codecs are required to play this video"
+msgstr "K přehrání tohoto videa jsou vyžadovány kodeky „{}“"
+
+#: bioscope/widgets/window.py:841
+msgid "Install Plugin"
+msgstr "Nainstalovat zásuvný modul"
+
+#: bioscope/widgets/window.py:847
+#, python-brace-format
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "Nebyly nalezeny kodeky „{}“ potřebné k přehrání tohoto videa"
+
+#: bioscope/widgets/window.py:857
+msgid "Try Anyway"
+msgstr "Přesto zkusit"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1055
+msgid "translator-credits"
+msgstr "Daniel Rusek <mail@asciiwolf.com>"
+
+#: bioscope/widgets/window.py:1112
+msgid "Screenshot captured"
+msgstr "Snímek obrazovky pořízen"
+
+#: bioscope/widgets/window.py:1114
+msgid "Show in Files"
+msgstr "Zobrazit v Souborech"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "Jazy_k"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "_Titulky"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "_Opakovat"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Otočit"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "Rychlost přehrávání"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Otočit doleva"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Otočit doprava"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "Možnosti přehrávání"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Obecné"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Zobrazit zkratky"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Otevřít video"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Možnosti videa"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Pořídit snímek obrazovky"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Zavřít okno"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Ukončit"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Hlasitost"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "Zvýšit hlasitost"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "Snížit hlasitost"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "Ztlumit / zrušit ztlumení"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Zobrazení"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+msgid "Toggle Fullscreen"
+msgstr "Přepnout režim celé obrazovky"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Ukončit režim celé obrazovky"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "Přehrávání"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "Přehrát / pozastavit"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
+msgid "Go Back 10 Seconds"
+msgstr "Přejít zpět o 10 sekund"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
+msgid "Go Forward 10 Seconds"
+msgstr "Přejít vpřed o 10 sekund"
+
+#: bioscope/gtk/shortcuts-dialog.blp:96
+msgid "Decrease Playback Speed"
+msgstr "Snížit rychlost přehrávání"
+
+#: bioscope/gtk/shortcuts-dialog.blp:101
+msgid "Increase Playback Speed"
+msgstr "Zvýšit rychlost přehrávání"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "Upravit hlasitost"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "_Nové okno"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "_Otevřít…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "_Zobrazit v Souborech"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "Pořídit _snímek obrazovky"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "_Klávesové zkratky"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "O _aplikaci Přehrávač videí"
+
+#: bioscope/gtk/window.blp:61
+msgid "Drop Video to Play"
+msgstr "Přetáhněte video pro přehrání"
+
+#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+msgid "Main Menu"
+msgstr "Hlavní nabídka"
+
+#: bioscope/gtk/window.blp:85
+msgid "Watch Videos"
+msgstr "Sledujte videa"
+
+#: bioscope/gtk/window.blp:86
+msgid "Drag and drop videos here"
+msgstr "Sem přetáhněte videa"
+
+#: bioscope/gtk/window.blp:89
+msgid "Open…"
+msgstr "Otevřít…"
+
+#: bioscope/gtk/window.blp:102
+msgid "Unable to Play Video"
+msgstr "Video nelze přehrát"
+
+#: bioscope/gtk/window.blp:107
+msgid "Missing Plugin"
+msgstr "Chybí zásuvný modul"
+
+#: bioscope/gtk/window.blp:269
+msgid "Toggle Duration/Remaining"
+msgstr "Přepnout trvání / zbývající"
+
+#: bioscope/gtk/window.blp:324
+msgid "Resume"
+msgstr "Pokračovat"
+
+#: bioscope/gtk/window.blp:364
+msgid "Start Again"
+msgstr "Spustit znovu"
+
+#: bioscope/gtk/window.blp:551
+msgid "Video"
+msgstr "Video"
+
+#: bioscope/gtk/window.blp:561
+msgid "Subtitles"
+msgstr "Titulky"
+
+#~ msgid "File"
+#~ msgstr "Soubor"
+
+#~ msgid "Window"
+#~ msgstr "Okno"
+
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Klávesové zkratky"
+
+#~ msgid "Help"
+#~ msgstr "Nápověda"
+
+#~ msgid "Bioscope"
+#~ msgstr "Bioscope"
+
+#~ msgid "_About Bioscope"
+#~ msgstr "O _aplikaci Bioscope"

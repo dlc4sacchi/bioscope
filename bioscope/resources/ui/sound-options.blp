@@ -1,0 +1,69 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $SoundOptions: Adw.Bin {
+  child: MenuButton menu_button {
+    valign: center;
+    icon-name: bind $_get_volume_icon(template.mute, template.volume) as <string>;
+    direction: up;
+
+    popover: Popover popover {
+      width-request: 280;
+
+      child: Box {
+        margin-top: 6;
+        margin-bottom: 6;
+        margin-start: 6;
+        margin-end: 12;
+
+        ToggleButton {
+          icon-name: bind $_get_volume_icon(template.mute, template.volume) as <string>;
+          active: bind template.mute;
+          tooltip-text: _("Mute");
+          toggled => $_schedule_mute_change();
+
+          styles [
+            "circular",
+            "flat",
+          ]
+        }
+
+        Scale {
+          hexpand: true;
+
+          adjustment: Adjustment adjustment {
+            step-increment: 0.05;
+            page-increment: 0.2;
+            lower: 0;
+            upper: 1;
+            value: 1;
+            notify::value => $_schedule_volume_change();
+          };
+
+          accessibility {
+            label: _("Volume");
+          }
+        }
+
+        Label {
+          label: bind $_get_volume_text(template.mute, template.volume) as <string>;
+          width-chars: 5;
+          xalign: 1;
+
+          styles [
+            "numeric",
+            "dimmed",
+          ]
+        }
+      };
+    };
+
+    tooltip-text: _("Volume");
+
+    styles [
+      "circular",
+      "highlighted",
+      "overlaid",
+    ]
+  };
+}

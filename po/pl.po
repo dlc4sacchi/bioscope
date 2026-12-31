@@ -1,0 +1,352 @@
+# Polish translation for bioscope.
+# Copyright © 2025 the bioscope authors.
+# This file is distributed under the same license as the bioscope package.
+# Victoria Niedzielska <victorian@gnome.org>, 2025-2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-09-22 14:19+0000\n"
+"PO-Revision-Date: 2026-09-25 19:51+0200\n"
+"Last-Translator: Victoria Niedzielska <victorian@gnome.org>\n"
+"Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Odtwarzacz wideo"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "Odtwarzanie wideo"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "wideo;filmy;film;klip;odtwarzacz;Bioscope;Seans;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Nowe okno"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "Oglądaj bez żadnych przeszkód"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"Oglądaj ulubione filmy i pliki wideo bez żadnych kłopotów. Odtwarzacz wideo "
+"oferuje proste sterowanie odtwarzaniem, które znikają kiedy oglądasz, tryb "
+"pełnoekranowy, dostosowywalną prędkość odtwarzania, ścieżki dźwiękowe "
+"i napisy w wielu językach oraz zrzuty ekranu — wszystko, czego potrzeba do "
+"prostego oglądania."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "Aplikacja odtwarzająca wideo"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "Co wyświetlać w końcowej pozycji znacznika czasu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "Np. całkowity czas trwania wideo albo pozostały czas do końca"
+
+#: bioscope/main.py:88
+msgid "Playing a video"
+msgstr "Odtwarzanie wideo"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+msgid "Unknown Title"
+msgstr "Nieznany tytuł"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:93
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Nieokreślone, {} kanał"
+msgstr[1] "Nieokreślone, {} kanały"
+msgstr[2] "Nieokreślone, {} kanałów"
+
+#: bioscope/widgets/options.py:98
+msgid "Undetermined"
+msgstr "Nieokreślone"
+
+#: bioscope/widgets/options.py:111
+msgid "No Audio"
+msgstr "Nie ma dźwięku"
+
+#: bioscope/widgets/options.py:116
+msgid "None"
+msgstr "Nic"
+
+#: bioscope/widgets/options.py:122
+msgid "Undetermined Language"
+msgstr "Nieokreślony język"
+
+#: bioscope/widgets/options.py:133
+msgid "Add Subtitle File…"
+msgstr "Dodaj plik z napisami…"
+
+#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+msgid "Play"
+msgstr "Odtwórz"
+
+#: bioscope/widgets/window.py:189
+msgid "Pause"
+msgstr "Wstrzymaj"
+
+#: bioscope/widgets/window.py:761
+msgid "Details copied"
+msgstr "Skopiowano informacje"
+
+#: bioscope/widgets/window.py:763
+msgid "Copy Technical Details"
+msgstr "Skopiuj informacje techniczne"
+
+#: bioscope/widgets/window.py:766
+msgid "Try Again"
+msgstr "Spróbuj ponownie"
+
+#: bioscope/widgets/window.py:823
+msgid "No plugin available for this media type"
+msgstr "Nie ma wtyczek dla tego formatu pliku"
+
+#: bioscope/widgets/window.py:831
+msgid "Unable to install the required plugin"
+msgstr "Nie można zainstalować wymaganej wtyczki"
+
+#: bioscope/widgets/window.py:838
+msgid "Installing…"
+msgstr "Instalowanie…"
+
+#: bioscope/widgets/window.py:842
+#, python-brace-format
+msgid "“{}” codecs are required to play this video"
+msgstr "Kodeki „{}” są wymagane do odtworzenia tego wideo"
+
+#: bioscope/widgets/window.py:845
+msgid "Install Plugin"
+msgstr "Zainstaluj wtyczkę"
+
+#: bioscope/widgets/window.py:851
+#, python-brace-format
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "Kodeki „{}” wymagane do odtworzenia tego wideo nie zostały odnalezione"
+
+#: bioscope/widgets/window.py:861
+msgid "Try Anyway"
+msgstr "Spróbuj mimo tego"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1059
+msgid "translator-credits"
+msgstr "Victoria Niedzielska <victorian@gnome.org>, 2025-2026."
+
+#: bioscope/widgets/window.py:1114
+msgid "Screenshot captured"
+msgstr "Wykonano zrzut ekranu"
+
+#: bioscope/widgets/window.py:1116
+msgid "Show in Files"
+msgstr "Wyświetl w Menedżerze plików"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "_Język"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "_Napisy"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "_Powtarzanie"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Obracanie"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "Prędkość odtwarzania"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Obraca w lewo"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Obraca w prawo"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "Opcje odtwarzania"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Ogólne"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Wyświetlenie skrótów klawiszowych"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Otwarcie wideo"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Opcje wideo"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Wykonanie zrzutu ekranu"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Zamknięcie okna"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Zakończenie działania"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Głośność"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "Zwiększenie głośności"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "Zmniejszenie głośności"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "Wyciszenie/włączenie dźwięku"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Widok"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+msgid "Toggle Fullscreen"
+msgstr "Przełączenie trybu pełnoekranowego"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Wyjście z trybu pełnoekranowego"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "Odtwarzanie"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "Odtworzenie/wstrzymanie"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
+msgid "Go Back 10 Seconds"
+msgstr "Przewiń do tyłu o 10 sekund"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
+msgid "Go Forward 10 Seconds"
+msgstr "Przewiń do przodu o 10 sekund"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "Dostosuj głośność"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "_Nowe okno"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "_Otwórz…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "Wyświetl w _Menedżerze plików"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "_Wykonaj zrzut ekranu"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "_Skróty klawiszowe"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "O _aplikacji"
+
+#: bioscope/gtk/window.blp:61
+msgid "Drop Video to Play"
+msgstr "Przeciągnij wideo, aby je odtworzyć"
+
+#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+msgid "Main Menu"
+msgstr "Menu główne"
+
+#: bioscope/gtk/window.blp:85
+msgid "Watch Videos"
+msgstr "Obejrzyj wideo"
+
+#: bioscope/gtk/window.blp:86
+msgid "Drag and drop videos here"
+msgstr "Przeciągnij wideo tutaj"
+
+#: bioscope/gtk/window.blp:89
+msgid "Open…"
+msgstr "Otwórz…"
+
+#: bioscope/gtk/window.blp:102
+msgid "Unable to Play Video"
+msgstr "Nie można odtworzyć wideo"
+
+#: bioscope/gtk/window.blp:107
+msgid "Missing Plugin"
+msgstr "Brakuje wtyczki"
+
+#: bioscope/gtk/window.blp:269
+msgid "Toggle Duration/Remaining"
+msgstr "Przełącz czas trwania/pozostały czas"
+
+#: bioscope/gtk/window.blp:324
+msgid "Resume"
+msgstr "Wznów"
+
+#: bioscope/gtk/window.blp:364
+msgid "Start Again"
+msgstr "Zacznij od początku"
+
+#: bioscope/gtk/window.blp:551
+msgid "Video"
+msgstr "Wideo"
+
+#: bioscope/gtk/window.blp:561
+msgid "Subtitles"
+msgstr "Napisy"

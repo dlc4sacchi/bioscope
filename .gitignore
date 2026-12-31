@@ -1,0 +1,8 @@
+.flatpak-builder
+.DS_Store
+.prettierignore
+target/
+__pycache__/
+.ruff_cache/
+_build*/
+artifacts/

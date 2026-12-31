@@ -1,0 +1,755 @@
+using Gtk 4.0;
+using Adw 1;
+
+menu primary_menu {
+  section {
+    item (_("_New Window"), "app.new-window")
+    item (_("_Open…"), "win.open-video")
+    item (_("Open _Folder…"), "win.open-folder")
+    item (_("Open _URL…"), "win.open-url")
+    item (_("Watch _History"), "win.show-history")
+
+    item {
+      label: _("Add to _Queue…");
+      action: "win.add-to-queue";
+      hidden-when: "action-disabled";
+    }
+  }
+
+  section {
+    item {
+      label: _("Show in Fi_les");
+      action: "win.show-in-files";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Media _Information");
+      action: "win.media-information";
+      hidden-when: "action-disabled";
+    }
+  }
+
+  section {
+    item {
+      label: _("_Picture-in-Picture");
+      action: "win.toggle-pip";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Take _Screenshot");
+      action: "win.screenshot";
+      hidden-when: "action-disabled";
+    }
+  }
+
+  section {
+    item (_("_Keyboard Shortcuts"), "app.shortcuts")
+    item (_("P_references"), "win.preferences")
+    item (_("_About Bioscope"), "win.about")
+  }
+}
+
+template $Window: Adw.ApplicationWindow {
+  default-width: 800;
+  default-height: 500;
+  height-request: 202; // For a 16:9 aspect ratio
+  width-request: 360;
+  title: _("Bioscope");
+  gravity: center;
+
+  content: Adw.ToastOverlay toast_overlay {
+    child: $DragOverlay drag_overlay {
+      styles [
+        "drop-widget",
+      ]
+
+      files-dropped => $_on_files_dropped();
+
+      child: Stack stack {
+        // Hidden pages don't limit how small the window can get
+        hhomogeneous: false;
+        vhomogeneous: false;
+
+        Adw.ToolbarView placeholder_page {
+          [top]
+          Adw.HeaderBar header_bar {
+            show-title: false;
+
+            [end]
+            MenuButton placeholder_primary_menu_button {
+              primary: true;
+              icon-name: "open-menu-symbolic";
+              tooltip-text: _("Main Menu");
+              menu-model: primary_menu;
+            }
+          }
+
+          content: WindowHandle {
+            child: Stack placeholder_stack {
+              Adw.StatusPage open_status_page {
+                description: _("Drag and drop videos here");
+
+                child: Box {
+                  spacing: 6;
+                  halign: center;
+
+                  Button button_open {
+                    label: _("Open");
+                    action-name: "win.open-video";
+
+                    styles [
+                      "pill",
+                      "suggested-action",
+                    ]
+                  }
+
+                  Button {
+                    icon-name: "folder-symbolic";
+                    tooltip-text: _("Open Folder");
+                    action-name: "win.open-folder";
+
+                    styles [
+                      "circular",
+                    ]
+                  }
+
+                  Button {
+                    icon-name: "bioscope-web-symbolic";
+                    tooltip-text: _("Open URL");
+                    action-name: "win.open-url";
+
+                    styles [
+                      "circular",
+                    ]
+                  }
+
+                  Button {
+                    icon-name: "document-open-recent-symbolic";
+                    tooltip-text: _("Watch History");
+                    action-name: "win.show-history";
+
+                    styles [
+                      "circular",
+                    ]
+                  }
+                };
+
+                styles [
+                  "compact",
+                  "start-page",
+                ]
+              }
+
+              Adw.StatusPage error_status_page {
+                icon-name: "dialog-error-symbolic";
+                title: _("Unable to Play Video");
+              }
+
+              Adw.StatusPage missing_plugin_status_page {
+                icon-name: "puzzle-piece";
+                title: _("Missing Plugin");
+              }
+            };
+          };
+        }
+
+        WindowHandle video_page {
+          name: "video-page";
+
+          child: Overlay video_overlay {
+            [overlay]
+            Adw.Bin shade {
+              /* Only for backdrop shading */
+              styles [
+                "shade",
+              ]
+            }
+
+            [overlay]
+            Adw.Clamp toolbar_clamp {
+              maximum-size: 1920;
+              tightening-threshold: 1920;
+              vexpand: true;
+              valign: fill;
+
+              child: Box toolbar_box {
+                orientation: vertical;
+                vexpand: true;
+                valign: fill;
+                margin-start: 12;
+                margin-end: 12;
+                margin-bottom: 12;
+
+                Box controls_box {
+                  styles [
+                    "overlaid-group",
+                  ]
+
+                  hexpand: true;
+                  vexpand: true;
+                  halign: center;
+                  valign: center;
+                  margin-top: 48;
+
+                  Button previous_button {
+                    valign: center;
+                    margin-end: 6;
+                    visible: false;
+                    icon-name: "media-skip-backward-symbolic";
+                    tooltip-text: _("Previous Video");
+                    has-tooltip: bind previous_button.sensitive;
+                    action-name: "win.previous-video";
+
+                    styles [
+                      "circular",
+                      "highlighted",
+                      "overlaid",
+                    ]
+                  }
+
+                  Button backwards_button {
+                    name: "backwards-button";
+                    valign: center;
+                    icon-name: "skip-backwards-10";
+                    action-name: "win.backwards";
+
+                    styles [
+                      "circular",
+                      "highlighted",
+                      "overlaid",
+                    ]
+                  }
+
+                  Button play_button {
+                    name: "play-button";
+                    margin-start: 12;
+                    margin-end: 12;
+                    valign: center;
+                    icon-name: bind $_get_play_icon(template.playback_state as <$PlaybackState>.state) as <string>;
+                    action-name: "win.toggle-playback";
+
+                    accessibility {
+                      label: _("Play");
+                    }
+
+                    styles [
+                      "circular",
+                      "highlighted",
+                      "overlaid",
+                    ]
+                  }
+
+                  Button forwards_button {
+                    name: "forwards-button";
+                    valign: center;
+                    icon-name: "skip-forward-10";
+                    action-name: "win.forwards";
+
+                    styles [
+                      "circular",
+                      "highlighted",
+                      "overlaid",
+                    ]
+                  }
+
+                  Button next_button {
+                    valign: center;
+                    margin-start: 6;
+                    visible: false;
+                    icon-name: "media-skip-forward-symbolic";
+                    tooltip-text: _("Next Video");
+                    has-tooltip: bind next_button.sensitive;
+                    action-name: "win.next-video";
+
+                    styles [
+                      "circular",
+                      "highlighted",
+                      "overlaid",
+                    ]
+                  }
+                }
+
+                Box bottom_overlay_box {
+                  styles [
+                    "overlaid-group",
+                  ]
+
+                  orientation: vertical;
+
+                  Box title_row {
+                    name: "bottom-overlay-box";
+                    vexpand: bind controls_box.can-target inverted;
+                    valign: end;
+
+                    Label title_label {
+                      hexpand: true;
+                      halign: start;
+                      margin-start: 12;
+                      margin-end: 12;
+                      ellipsize: end;
+
+                      styles [
+                        "title-4",
+                        "overlaid",
+                      ]
+                    }
+
+                    MenuButton queue_button {
+                      icon-name: "view-list-symbolic";
+                      tooltip-text: _("Queue");
+                      visible: false;
+
+                      styles [
+                        "circular",
+                        "highlighted",
+                        "overlaid",
+                      ]
+                    }
+
+                    $SoundOptions sound_options {
+                      mute: bind template.playback_state as <$PlaybackState>.mute;
+                      volume: bind template.playback_state as <$PlaybackState>.volume;
+                      schedule-volume-change => $_schedule_volume_change();
+                      schedule-mute-change => $_schedule_mute_change();
+                    }
+
+                    $Options options {
+                      rate: bind template.playback_state as <$PlaybackState>.rate;
+                      rate-selected => $_on_rate_selected();
+                    }
+                  }
+
+                  $SeekBar seek_overlay {
+                    child: Scale seek_scale {
+                      hexpand: true;
+                      valign: end;
+
+                      adjustment: Adjustment {
+                        lower: 0;
+                        upper: 500; // ×500 so that seeking isn't too rough
+                        value: 0;
+                        step-increment: 5;
+                        page-increment: 25;
+                      };
+
+                      accessibility {
+                        labelled-by: title_label;
+                      }
+
+                      styles [
+                        "highlighted",
+                        "overlaid",
+                      ]
+                    };
+                  }
+
+                  Box timestamp_box {
+                    valign: end;
+                    margin-bottom: 3;
+
+                    Label position_label {
+                      hexpand: true;
+                      halign: start;
+                      label: "0:00";
+                      margin-start: 12;
+                      margin-end: 3;
+
+                      styles [
+                        "caption-heading",
+                        "numeric",
+                        "timestamp",
+                        "overlaid",
+                      ]
+                    }
+
+                    Label chapter_label {
+                      ellipsize: end;
+
+                      styles [
+                        "caption-heading",
+                        "timestamp",
+                        "overlaid",
+                      ]
+                    }
+
+                    Button end_timestamp_button {
+                      hexpand: true;
+                      name: "end-timestamp-button";
+                      halign: end;
+                      label: "0:00";
+                      margin-start: 3;
+                      tooltip-text: _("Toggle Duration/Remaining");
+                      clicked => $_cycle_end_timestamp_type();
+
+                      styles [
+                        "caption-heading",
+                        "numeric",
+                        "timestamp",
+                        "highlighted",
+                        "overlaid",
+                      ]
+                    }
+                  }
+                }
+              };
+            }
+
+            [overlay]
+            Adw.BreakpointBin resume_bin {
+              opacity: 0;
+              can-target: false;
+              width-request: 1;
+              height-request: 1;
+
+              child: Box resume_actions {
+                halign: center;
+                valign: center;
+                margin-bottom: 24;
+                spacing: 12;
+
+                styles [
+                  "overlaid-group",
+                ]
+
+                Button resume_button {
+                  child: Box resume_box {
+                    margin-top: 9;
+                    margin-bottom: 9;
+                    margin-start: 18;
+                    margin-end: 18;
+                    valign: center;
+                    spacing: 12;
+
+                    Image resume_icon {
+                      icon-name: "media-playback-start-symbolic";
+
+                      styles [
+                        "overlaid",
+                      ]
+                    }
+
+                    Label resume_label {
+                      label: _("Resume");
+
+                      styles [
+                        "overlaid",
+                      ]
+                    }
+                  };
+
+                  clicked => $_resume();
+
+                  accessibility {
+                    labelled-by: resume_label;
+                  }
+
+                  styles [
+                    "highlighted",
+                    "overlaid",
+                  ]
+                }
+
+                Button start_again_button {
+                  child: Box start_again_box {
+                    margin-top: 9;
+                    margin-bottom: 9;
+                    margin-start: 18;
+                    margin-end: 18;
+                    valign: center;
+                    spacing: 12;
+
+                    Image start_again_icon {
+                      icon-name: "arrow-circular-top-right";
+
+                      styles [
+                        "overlaid",
+                      ]
+                    }
+
+                    Label start_again_label {
+                      label: _("Start Again");
+
+                      styles [
+                        "overlaid",
+                      ]
+                    }
+                  };
+
+                  clicked => $_start_again();
+
+                  accessibility {
+                    labelled-by: start_again_label;
+                  }
+
+                  styles [
+                    "highlighted",
+                    "overlaid",
+                  ]
+                }
+              };
+
+              Adw.Breakpoint {
+                condition ("min-height: 161px and max-height: 225px")
+
+                setters {
+                  resume_actions.margin-bottom: 44;
+                  resume_box.margin-top: 3;
+                  resume_box.margin-bottom: 3;
+                  start_again_box.margin-top: 3;
+                  start_again_box.margin-bottom: 3;
+                }
+              }
+
+              Adw.Breakpoint {
+                condition ("max-width: 330px or max-height: 160px")
+
+                setters {
+                  resume_actions.spacing: 4;
+                  resume_box.margin-start: 6;
+                  resume_box.margin-end: 6;
+                  start_again_box.margin-start: 6;
+                  start_again_box.margin-end: 6;
+                  resume_button.tooltip-text: _("Resume");
+                  start_again_button.tooltip-text: _("Start Again");
+                  resume_label.visible: false;
+                  start_again_label.visible: false;
+                }
+              }
+
+              Adw.Breakpoint {
+                condition ("min-width: 331px and min-height: 330px")
+
+                setters {
+                  resume_button.width-request: 126;
+                  resume_button.height-request: 120;
+                  resume_box.orientation: vertical;
+                  resume_box.margin-start: 0;
+                  resume_box.margin-end: 0;
+                  resume_icon.icon-size: large;
+                  start_again_button.width-request: 126;
+                  start_again_button.height-request: 120;
+                  start_again_box.orientation: vertical;
+                  start_again_box.margin-start: 0;
+                  start_again_box.margin-end: 0;
+                  start_again_icon.icon-size: large;
+                }
+              }
+            }
+
+            [overlay]
+            WindowHandle header_handle_start {
+              valign: start;
+              halign: start;
+
+              child: Box header_start {
+                styles [
+                  "overlaid-group",
+                ]
+
+                margin-top: 6;
+                margin-bottom: 3;
+                margin-start: 6;
+                margin-end: 3;
+                spacing: 6;
+
+                WindowControls window_controls_start {
+                  halign: start;
+                  valign: start;
+                  visible: bind window_controls_start.empty inverted;
+                  side: start;
+
+                  styles [
+                    "overlaid",
+                  ]
+                }
+
+                Button fullscreen_button {
+                  icon-name: bind $_get_fullscreen_icon(template.fullscreened) as <string>;
+                  tooltip-text: _("Toggle Fullscreen");
+                  action-name: "win.toggle-fullscreen";
+
+                  styles [
+                    "circular",
+                    "highlighted",
+                    "overlaid",
+                  ]
+                }
+
+                Button pip_button {
+                  icon-name: "picture-in-picture-symbolic";
+                  action-name: "win.toggle-pip";
+
+                  styles [
+                    "circular",
+                    "highlighted",
+                    "overlaid",
+                  ]
+                }
+              };
+            }
+
+            [overlay]
+            WindowHandle header_handle_end {
+              valign: start;
+              halign: end;
+
+              child: Box header_end {
+                styles [
+                  "overlaid-group",
+                ]
+
+                margin-top: 6;
+                margin-bottom: 3;
+                margin-end: 6;
+                margin-start: 3;
+                spacing: 6;
+
+                Adw.Spinner spinner {
+                  width-request: 18;
+                  height-request: 18;
+                  margin-end: 9;
+                  opacity: 0;
+                  can-target: false;
+
+                  styles [
+                    "overlaid",
+                  ]
+                }
+
+                MenuButton video_primary_menu_button {
+                  hexpand: true;
+                  primary: true;
+                  icon-name: "open-menu-symbolic";
+                  tooltip-text: _("Main Menu");
+                  menu-model: primary_menu;
+
+                  styles [
+                    "circular",
+                    "highlighted",
+                    "overlaid",
+                  ]
+                }
+
+                WindowControls window_controls_end {
+                  halign: end;
+                  valign: start;
+                  visible: bind window_controls_end.empty inverted;
+                  side: end;
+
+                  styles [
+                    "overlaid",
+                  ]
+                }
+              };
+            }
+
+            [overlay]
+            Button skip_button {
+              // Between the buttons at the top while the window is small
+              halign: center;
+              valign: start;
+              margin-top: 6;
+              visible: false;
+              action-name: "win.skip-chapter";
+
+              styles [
+                "osd",
+              ]
+            }
+
+            child: GraphicsOffload picture_offload {
+              child: GLArea picture {
+                hexpand: true;
+                vexpand: true;
+              };
+            };
+
+            GestureClick {
+              button: 1;
+              released => $_on_primary_click_released();
+            }
+
+            GestureClick {
+              button: 3;
+              pressed => $_on_secondary_click_pressed();
+            }
+
+            EventControllerMotion overlay_motion {
+              motion => $_on_motion();
+            }
+          };
+        }
+      };
+    };
+  };
+
+  Adw.Breakpoint {
+    condition ("min-width: 550px")
+
+    setters {
+      toolbar_box.margin-bottom: 24;
+      toolbar_box.margin-start: 24;
+      toolbar_box.margin-end: 24;
+      skip_button.halign: end;
+      skip_button.valign: end;
+      skip_button.margin-end: 24;
+      skip_button.margin-bottom: 116;
+    }
+  }
+}
+
+FileDialog open_video_dialog {
+  default-filter: FileFilter {
+    name: _("Video");
+
+    mime-types [
+      "video/*",
+    ]
+  };
+}
+
+FileDialog add_to_queue_dialog {
+  title: _("Add to Queue");
+
+  default-filter: FileFilter {
+    name: _("Video");
+
+    mime-types [
+      "video/*",
+    ]
+  };
+}
+
+FileDialog choose_subtitles_dialog {
+  default-filter: FileFilter {
+    name: _("Subtitles");
+
+    mime-types [
+      "application/x-subrip",
+      "text/x-ssa",
+      "text/vtt",
+    ]
+
+    suffixes [
+      "srt",
+      "ssa",
+      "ass",
+      "vtt",
+      "sub",
+    ]
+  };
+}
+
+FileDialog choose_audio_dialog {
+  title: _("Add Audio File");
+
+  default-filter: FileFilter {
+    name: _("Audio");
+
+    mime-types [
+      "audio/*",
+    ]
+  };
+}

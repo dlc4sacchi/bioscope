@@ -1,0 +1,352 @@
+# Catalan (Valencian) translation for bioscope.
+# Copyright (C) 2026 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope gnome-50\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-11-21 17:44+0000\n"
+"PO-Revision-Date: 2026-12-04 17:45+0000\n"
+"Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
+"Language-Team: Catalan (Valencian) <Catalan>\n"
+"Language: ca@valencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Minairó 1.17.0\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Reproductor de vídeo"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "Reproduïu vídeos"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "Vídeo;Pel·lícula;Clip;Reproductor;Bioscope;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Finestra nova"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "Mireu vídeos sense distraccions"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"Reproduïu les vostres pel·lícules i fitxers de vídeo preferits sense "
+"complicacions. El Reproductor de vídeo compta amb controls de reproducció "
+"senzills que s'amaguen quan reproduïu vídeos, mode de pantalla completa, "
+"velocitat de reproducció ajustable, captures de pantalla i múltiples pistes "
+"d'idioma i subtítols: tot el que necessiteu per a una experiència de "
+"visualització senzilla."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
+msgid "The GNOME Project"
+msgstr "El projecte GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "L'aplicació reproduint un vídeo"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "Què s'ha de mostrar a la posició de la marca horària final"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "Per exemple, la durada total del vídeo o la quantitat de temps restant"
+
+#: bioscope/main.py:91
+msgid "Playing a video"
+msgstr "S'està reproduint un vídeo"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1157
+msgid "Unknown Title"
+msgstr "Títol desconegut"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:82
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Sense determinar, {} canal"
+msgstr[1] "Sense determinar, {} canals"
+
+#: bioscope/widgets/options.py:87
+msgid "Undetermined"
+msgstr "Sense determinar"
+
+#: bioscope/widgets/options.py:100
+msgid "No Audio"
+msgstr "Sense àudio"
+
+#: bioscope/widgets/options.py:105
+msgid "None"
+msgstr "Cap"
+
+#: bioscope/widgets/options.py:113
+msgid "Undetermined Language"
+msgstr "Llengua sense determinar"
+
+#: bioscope/widgets/options.py:126
+msgid "Add Subtitle File…"
+msgstr "Afig un fitxer de subtítols…"
+
+#: bioscope/widgets/window.py:194 bioscope/gtk/window.blp:159
+msgid "Play"
+msgstr "Reprodueix"
+
+#: bioscope/widgets/window.py:194
+msgid "Pause"
+msgstr "Pausa"
+
+#: bioscope/widgets/window.py:828
+msgid "Details copied"
+msgstr "S'han copiat els detalls"
+
+#: bioscope/widgets/window.py:830
+msgid "Copy Technical Details"
+msgstr "Copia els detalls tècnics"
+
+#: bioscope/widgets/window.py:833
+msgid "Try Again"
+msgstr "Torna-ho a provar"
+
+#: bioscope/widgets/window.py:882
+msgid "No plugin available for this media type"
+msgstr "No hi ha cap connector disponible per a este tipus de suport"
+
+#: bioscope/widgets/window.py:890
+msgid "Unable to install the required plugin"
+msgstr "No s'ha pogut instal·lar el connector requerit"
+
+#: bioscope/widgets/window.py:897
+msgid "Installing…"
+msgstr "S'està instal·lant…"
+
+#: bioscope/widgets/window.py:901
+#, python-brace-format
+msgid "“{}” codecs are required to play this video"
+msgstr "Es requereixen els còdecs «{}» per a reproduir este vídeo"
+
+#: bioscope/widgets/window.py:904
+msgid "Install Plugin"
+msgstr "Instal·la el connector"
+
+#: bioscope/widgets/window.py:910
+#, python-brace-format
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "No s'han trobat els còdecs «{}» necessaris per a reproduir este vídeo"
+
+#: bioscope/widgets/window.py:920
+msgid "Try Anyway"
+msgstr "Intenta-ho de totes maneres"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1134
+msgid "translator-credits"
+msgstr ""
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>"
+
+#: bioscope/widgets/window.py:1191
+msgid "Screenshot captured"
+msgstr "S'ha fet la captura de pantalla"
+
+#: bioscope/widgets/window.py:1193
+msgid "Show in Files"
+msgstr "Mostra al Fitxers"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "_Llengua"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "_Subtítols"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "_Repeteix"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Gira"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "Velocitat de reproducció"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Gira a l'esquerra"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Gira cap a la dreta"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "Paràmetres de reproducció"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "General"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Mostra les dreceres"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Obri un vídeo"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Opcions de vídeo"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Fes una captura de pantalla"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Tanca la finestra"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Ix"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "Apuja el volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "Abaixa el volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "Silencia/deixa de silenciar"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Vista"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:445
+msgid "Toggle Fullscreen"
+msgstr "Commuta a pantalla completa"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Ix de la pantalla completa"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "Reproducció"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "Reprodueix/Pausa"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:140
+msgid "Go Back 10 Seconds"
+msgstr "Ves arrere 10 segons"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:176
+msgid "Go Forward 10 Seconds"
+msgstr "Ves avant 10 segons"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "Ajusta el volum"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "Finestra _nova"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "_Obri…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "Mostra al _Fitxers"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "_Fes una captura de pantalla"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "_Dreceres de teclat"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "Quant _al Reproductor de vídeo"
+
+#: bioscope/gtk/window.blp:59
+msgid "Drop Video to Play"
+msgstr "Deixeu anar un vídeo per reproduir-lo"
+
+#: bioscope/gtk/window.blp:74 bioscope/gtk/window.blp:485
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: bioscope/gtk/window.blp:83
+msgid "Watch Videos"
+msgstr "Mireu vídeos"
+
+#: bioscope/gtk/window.blp:84
+msgid "Drag and drop videos here"
+msgstr "Arrossegueu i deixeu anar vídeos ací"
+
+#: bioscope/gtk/window.blp:87
+msgid "Open…"
+msgstr "Obri…"
+
+#: bioscope/gtk/window.blp:100
+msgid "Unable to Play Video"
+msgstr "No s'ha pogut reproduir el vídeo"
+
+#: bioscope/gtk/window.blp:105
+msgid "Missing Plugin"
+msgstr "Falta el connector"
+
+#: bioscope/gtk/window.blp:265
+msgid "Toggle Duration/Remaining"
+msgstr "Commuta la durada/restant"
+
+#: bioscope/gtk/window.blp:320
+msgid "Resume"
+msgstr "Reprén"
+
+#: bioscope/gtk/window.blp:360
+msgid "Start Again"
+msgstr "Torna a començar"
+
+#: bioscope/gtk/window.blp:547
+msgid "Video"
+msgstr "Vídeo"
+
+#: bioscope/gtk/window.blp:557
+msgid "Subtitles"
+msgstr "Subtítols"

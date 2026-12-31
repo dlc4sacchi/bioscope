@@ -1,0 +1,295 @@
+#video-page {
+  --accent-color: white;
+  --accent-bg-color: white;
+}
+
+#video-page popover {
+  --accent-color: var(--window-fg-color);
+  --accent-bg-color: var(--window-fg-color);
+}
+
+button.highlighted:hover,
+menubutton.highlighted > button:hover,
+windowcontrols.overlaid > button:hover > image {
+  background-color: alpha(white, 0.15);
+}
+
+button.highlighted,
+menubutton.highlighted > button,
+windowcontrols.overlaid > button > image {
+  background-color: transparent;
+}
+
+scale.highlighted slider:hover {
+  transform: scale(1.2);
+}
+
+button.highlighted:active > *,
+menubutton.highlighted > button:active > *,
+windowcontrols.overlaid > button:active > image {
+  transform: scale(0.8);
+}
+
+scale.highlighted slider:active {
+  transform: scale(0.9);
+}
+
+#play-button:active > image {
+  transform: scale(0.5);
+}
+
+button.highlighted > *,
+menubutton.highlighted > button > *,
+windowcontrols.overlaid > button > image,
+#play-button > image,
+scale.highlighted slider {
+  transition: transform 0.2s;
+}
+
+image.overlaid,
+label.overlaid,
+button.overlaid > image,
+button.overlaid > label,
+menubutton.overlaid > button > box > image,
+menubutton.overlaid > button > box > arrow,
+menubutton.overlaid > button > box > label,
+windowcontrols.overlaid > button > image,
+scale.overlaid {
+  color: white;
+}
+
+/* Blurs are expensive: draw a single shadow per group of controls and
+ * non-blurred shadows on individual widgets for crispy edges. */
+.overlaid-group {
+  filter: drop-shadow(0 0 4px alpha(black, 0.4));
+}
+.overlaid-group image,
+.overlaid-group arrow {
+  -gtk-icon-shadow: 0 1px 0 alpha(black, 0.4);
+}
+.overlaid-group label {
+  text-shadow: 0 1px 0 alpha(black, 0.4);
+}
+
+scale.overlaid trough highlight,
+scale.overlaid slider {
+  background-color: white;
+  filter: initial;
+}
+
+.shade {
+  background-image: linear-gradient(
+    alpha(black, 0.3) 0%,
+    alpha(black, 0.2) 10%,
+    alpha(black, 0.15) 20%,
+    alpha(black, 0.1) 30%,
+    alpha(black, 0.1) 65%,
+    alpha(black, 0.15) 75%,
+    alpha(black, 0.25) 85%,
+    alpha(black, 0.4) 100%
+  );
+}
+
+.timestamp {
+  margin-top: -6px;
+}
+
+#play-button image {
+  -gtk-icon-size: 32px;
+  padding: 12px;
+}
+
+.pip #play-button image {
+  -gtk-icon-size: 24px;
+  padding: 6px;
+}
+
+#bottom-overlay-box {
+  margin-bottom: -6px;
+}
+
+#end-timestamp-button {
+  padding: 0 12px;
+}
+
+/* Stills in lists and above the seek bar */
+.thumbnail {
+  border-radius: 6px;
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+.thumbnail > .osd {
+  border-radius: 0;
+}
+
+/* The header bar and list bring their own padding */
+.queue-panel > contents {
+  padding: 0;
+}
+
+/* Opaque, so that nothing shows through */
+.seek-preview .frame {
+  background-color: black;
+  border-radius: 12px;
+  margin: 6px;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 25%),
+    0 1px 6px 1px rgb(0 0 0 / 50%);
+}
+
+.seek-preview label {
+  background-color: var(--popover-bg-color);
+  color: var(--popover-fg-color);
+  border-radius: 12px;
+  padding: 6px 10px;
+  margin: 0 6px 6px;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 10%),
+    0 1px 4px rgb(0 0 0 / 35%);
+}
+
+#bottom-overlay-box > * {
+  transition: opacity 150ms;
+}
+
+#bottom-overlay-box > .covered {
+  opacity: 0;
+}
+
+/* As tall as the pill next to them */
+.start-page button.circular {
+  min-width: 42px;
+  min-height: 42px;
+}
+
+/* The same space on all sides of the still */
+.video-row > .header {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.video-row .thumbnail {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* The value between two buttons, only a button when there is something to reset */
+/* Numbers between the other items of a menu, without the frame they have in a form */
+popover.menu spinbutton {
+  background: none;
+  box-shadow: none;
+  outline: none;
+  min-height: 32px;
+}
+
+popover.menu spinbutton > text {
+  caret-color: transparent;
+  font-feature-settings: "tnum";
+  margin: 0;
+  padding: 0 6px 0 0;
+  border-radius: 6px;
+}
+
+popover.menu spinbutton > text > selection {
+  background: none;
+  color: inherit;
+}
+
+popover.menu spinbutton > text:focus-visible {
+  background-color: alpha(currentColor, 0.1);
+}
+
+popover.menu spinbutton > button {
+  border: none;
+  border-radius: 9999px;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+}
+
+/* Feedback for keys and gestures. Looks like the controls, but has no shade behind it. */
+.feedback {
+  filter: drop-shadow(0 0 1px alpha(black, 0.6)) drop-shadow(0 0 8px alpha(black, 0.6));
+}
+
+.feedback image {
+  -gtk-icon-shadow: 0 1px 1px alpha(black, 0.5);
+}
+
+.feedback label {
+  text-shadow: 0 1px 1px alpha(black, 0.5);
+}
+
+.feedback progressbar > trough,
+.feedback progressbar > trough > progress {
+  min-width: 5px;
+  background-color: white;
+}
+
+.feedback progressbar > trough {
+  min-height: 24px;
+  background-color: alpha(white, 0.4);
+}
+
+/* Keep messages clear of the seek bar */
+.over-video toast {
+  margin-bottom: 104px;
+}
+
+.queue-panel toast {
+  margin-bottom: 0;
+}
+
+/* Drag overlay, from Loupe */
+/* https://gitlab.gnome.org/GNOME/loupe/-/blob/b59a69b2cce84aff2d43221d7b8771d2104e9e7e/data/resources/style.css#L44 */
+.bioscope-dragging-area-highlight {
+  color: var(--accent-color);
+  background-color: color-mix(in srgb, var(--accent-bg-color) 8%, transparent);
+  /* Same color for border as for icon and label */
+  /* Probably due to a GTK bug, this currently does not give the exact same color */
+  border: 2px dashed color-mix(in srgb, currentColor var(--dim-opacity), transparent);
+  border-radius: 2px;
+  margin: 12px;
+}
+
+.active > .bioscope-dragging-area-highlight {
+  background-color: color-mix(in srgb, var(--accent-bg-color) 30%, transparent);
+  border-style: solid;
+}
+
+.bioscope-dragging-area-highlight label {
+  opacity: var(--dim-opacity);
+}
+
+.drop-widget {
+  box-shadow: none;
+}
+
+@media (prefers-contrast: more) {
+  windowcontrols.overlaid > button > image,
+  windowcontrols.overlaid > button,
+  windowcontrols.overlaid > button:hover,
+  .overlaid button,
+  button.overlaid {
+    box-shadow: initial;
+  }
+
+  windowcontrols.overlaid > button:hover > image,
+  .overlaid button:hover,
+  button.overlaid:hover {
+    box-shadow: 0 0 0 1px white;
+  }
+
+  .shade {
+    background-image: linear-gradient(
+      alpha(black, 0.5) 0%,
+      alpha(black, 0.4) 10%,
+      alpha(black, 0.35) 20%,
+      alpha(black, 0.3) 30%,
+      alpha(black, 0.3) 65%,
+      alpha(black, 0.35) 75%,
+      alpha(black, 0.45) 85%,
+      alpha(black, 0.6) 100%
+    );
+  }
+}

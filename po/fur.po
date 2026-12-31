@@ -1,0 +1,354 @@
+# Friulian translation for bioscope.
+# Copyright (C) 2025 bioscope's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bioscope package.
+# Fabio Tomat <f.t.public@gmail.com>,  2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2025-10-14 03:02+0000\n"
+"PO-Revision-Date: 2025-10-26 12:07+0000\n"
+"Last-Translator: Fabio Tomat <f.t.public@gmail.com>\n"
+"Language-Team: Friulian <f.t.public@gmail.com>\n"
+"Language: fur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Editor: HaiPO 2.2 beta\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "Riprodutôr video"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "Riprodûs videos"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr "Video;Film;Cine;Videoclip;Riprodutôr;Bioscope;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/application_delegate.py:27
+#: bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "Gnûf barcon"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "Cjale cence distrazions"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward"
+" viewing experience."
+msgstr ""
+"Riprodûs i tiei films preferîts e i files video cence fastidis. Il "
+"riprodutôr video al à  sempliçs controi di riproduzion che si platin intant "
+"de vision, al va a plen visôr, ti permet di regolâ la velocitât di "
+"riproduzion, al gjestìs plui liniis pai sottitui e pes lenghis e ti permet "
+"di tirâ sù videadis — dut ce che ti covente par vê une esperience visive "
+"semplice."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "La aplicazion che e riprodûs un video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "Ce mostrâ te posizion de marcadure temporâl finâl"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "Par esempli: la durade totâl dal video o trop timp che al reste"
+
+#: bioscope/application_delegate.py:31 bioscope/gtk/window.blp:75
+msgid "Open…"
+msgstr "Vierç…"
+
+#: bioscope/application_delegate.py:39
+msgid "File"
+msgstr "File"
+
+#: bioscope/application_delegate.py:47
+msgid "Window"
+msgstr "Barcon"
+
+#: bioscope/application_delegate.py:56
+msgid "Keyboard Shortcuts"
+msgstr "Scurtis di tastiere"
+
+#: bioscope/application_delegate.py:64
+msgid "Help"
+msgstr "Jutori"
+
+#: bioscope/main.py:103
+msgid "Playing a video"
+msgstr "Daûr a riprodusi un video"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1044
+msgid "Unknown Title"
+msgstr "Titul no cognossût"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:94
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Indeterminât, {} canâl"
+msgstr[1] "Indeterminât, {} canâi"
+
+#: bioscope/widgets/options.py:99
+msgid "Undetermined"
+msgstr "Indeterminât"
+
+#: bioscope/widgets/options.py:112
+msgid "No Audio"
+msgstr "Cence audio"
+
+#: bioscope/widgets/options.py:117
+msgid "None"
+msgstr ""
+
+#: bioscope/widgets/options.py:123
+msgid "Undetermined Language"
+msgstr "Lenghe no determinade"
+
+#: bioscope/widgets/options.py:134
+msgid "Add Subtitle File…"
+msgstr "Zonte file pai sottitui…"
+
+#: bioscope/widgets/window.py:182 bioscope/gtk/window.blp:147
+msgid "Play"
+msgstr "Riprodûs"
+
+#: bioscope/widgets/window.py:182
+msgid "Pause"
+msgstr "Pause"
+
+#: bioscope/widgets/window.py:757
+msgid "Details copied"
+msgstr "Detais copiâts"
+
+#: bioscope/widgets/window.py:759
+msgid "Copy Technical Details"
+msgstr "Copie detais tecnics"
+
+#: bioscope/widgets/window.py:762
+msgid "Try Again"
+msgstr "Torne prove"
+
+#: bioscope/widgets/window.py:792
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr ""
+
+#: bioscope/widgets/window.py:810
+msgid "No plugin available for this media type"
+msgstr "Nissun plugin disponibil par chest gjenar di contignût multimediâl"
+
+#: bioscope/widgets/window.py:816
+msgid "Unable to install the required plugin"
+msgstr "Impussibil instalâ il plugin necessari"
+
+#: bioscope/widgets/window.py:819
+msgid "Install Plugin"
+msgstr "Instale plugin"
+
+#: bioscope/widgets/window.py:827
+msgid "Installing…"
+msgstr "Daûr a instalâ…"
+
+#: bioscope/widgets/window.py:835
+msgid "“{}” codecs are required to play this video"
+msgstr ""
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/window.py:1013
+msgid "translator_credits"
+msgstr "Fabio Tomat <f.t.publig@gmail.com>"
+
+#: bioscope/widgets/window.py:1052
+msgid "Screenshot captured"
+msgstr "Videade caturade"
+
+#: bioscope/widgets/window.py:1054
+msgid "Show in Files"
+msgstr "Mostre in Files"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "_Lenghe"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "_Sottitui"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "_Ripet"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "Volte"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "Velocitât di riproduzion"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "Volte a çampe"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "Volte a diestre"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "Opzions di riproduzion"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Gjenerâl"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "Mostre scurtis"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "Vierç video"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "Opzions video"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "Cature Videade"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "Siere barcon"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "Jes"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "Volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "Alce volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "Sbasse volum"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "Cidine/ative sun"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "Visualize"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:435
+msgid "Toggle Fullscreen"
+msgstr "Comute plen visôr"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "Jes dal plen visôr"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "Riproduzion"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "Riprodûs/met in pause"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:128
+msgid "Go Back 10 Seconds"
+msgstr "Torne indaûr di 10 seconts"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:164
+msgid "Go Forward 10 Seconds"
+msgstr "Va indevant di 10 seconts"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "Juste il volum"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "G_nûf barcon"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "_Vierç…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "Mostre in _Files"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "Cature _Videade"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "Scurtis di _tastiere"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "_Informazions su riprodutôr video"
+
+#: bioscope/gtk/window.blp:62 bioscope/gtk/window.blp:475
+msgid "Main Menu"
+msgstr "Menù principâl"
+
+#: bioscope/gtk/window.blp:71
+msgid "Watch Videos"
+msgstr "Cjale videos"
+
+#: bioscope/gtk/window.blp:72
+msgid "Drag and drop videos here"
+msgstr "Strissine e mole i videos achì"
+
+#: bioscope/gtk/window.blp:88
+msgid "Unable to Play Video"
+msgstr "Impussibil riprodusi il video"
+
+#: bioscope/gtk/window.blp:93
+msgid "Missing Plugin"
+msgstr "Al mancje il plugin"
+
+#: bioscope/gtk/window.blp:255
+msgid "Toggle Duration/Remaining"
+msgstr "Comute durade/timp che al reste"
+
+#: bioscope/gtk/window.blp:310
+msgid "Resume"
+msgstr "Ripie"
+
+#: bioscope/gtk/window.blp:350
+msgid "Start Again"
+msgstr "Torne scomence"
+
+#: bioscope/gtk/window.blp:543
+msgid "Video"
+msgstr "Video"
+
+#: bioscope/gtk/window.blp:553
+msgid "Subtitles"
+msgstr "Sottitui"

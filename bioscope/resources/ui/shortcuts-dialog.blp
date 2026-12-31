@@ -1,0 +1,307 @@
+using Gtk 4.0;
+using Adw 1;
+
+Adw.ShortcutsDialog shortcuts_dialog {
+  Adw.ShortcutsSection {
+    title: _("General");
+
+    Adw.ShortcutsItem {
+      title: _("Preferences");
+      action-name: "win.preferences";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Show Shortcuts");
+      action-name: "app.shortcuts";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Open Video");
+      action-name: "win.open-video";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Open Folder");
+      action-name: "win.open-folder";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Open URL");
+      action-name: "win.open-url";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Watch History");
+      action-name: "win.show-history";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Media Information");
+      action-name: "win.media-information";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Playback Options");
+      accelerator: "<shift>F10";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Take Screenshot");
+      action-name: "win.screenshot";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("New Window");
+      action-name: "app.new-window";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Close Window");
+      action-name: "win.close-window";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Quit");
+      action-name: "app.quit";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Volume");
+
+    Adw.ShortcutsItem {
+      title: _("Increase Volume");
+      action-name: "win.increase-volume";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Decrease Volume");
+      action-name: "win.decrease-volume";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Mute/Unmute");
+      action-name: "win.toggle-mute";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("View");
+
+    Adw.ShortcutsItem {
+      title: _("Toggle Fullscreen");
+      action-name: "win.toggle-fullscreen";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Exit Fullscreen");
+      accelerator: "Escape";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Playback");
+
+    Adw.ShortcutsItem {
+      title: _("Picture-in-Picture");
+      action-name: "win.toggle-pip";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Play/Pause");
+      action-name: "win.toggle-playback";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Seek Back");
+      action-name: "win.backwards";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Seek Forward");
+      action-name: "win.forwards";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Decrease Playback Speed");
+      action-name: "win.decrease-rate";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Increase Playback Speed");
+      action-name: "win.increase-rate";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Previous Frame");
+      action-name: "win.previous-frame";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Next Frame");
+      action-name: "win.next-frame";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Loop a Part");
+      action-name: "win.loop-part";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Skip Intro or Credits");
+      action-name: "win.skip-chapter";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Previous Chapter");
+      action-name: "win.previous-chapter";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Next Chapter");
+      action-name: "win.next-chapter";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Queue");
+
+    Adw.ShortcutsItem {
+      title: _("Show Queue");
+      action-name: "win.show-queue";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Add to Queue");
+      action-name: "win.add-to-queue";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Previous Video");
+      action-name: "win.previous-video";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Next Video");
+      action-name: "win.next-video";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Undo Last Queue Change");
+      action-name: "win.undo-queue";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Move Video Up or Down");
+      accelerator: "<alt>Up <alt>Down";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Remove Video");
+      accelerator: "Delete";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Audio and Subtitles");
+
+    Adw.ShortcutsItem {
+      title: _("Next Audio Track");
+      action-name: "win.next-audio";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Previous Audio Track");
+      action-name: "win.previous-audio";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Show or Hide Subtitles");
+      action-name: "win.toggle-subtitles";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Show Subtitles Earlier");
+      action-name: "win.subtitles-earlier";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Show Subtitles Later");
+      action-name: "win.subtitles-later";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Next Subtitles");
+      action-name: "win.next-subtitles";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Previous Subtitles");
+      action-name: "win.previous-subtitles";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Next Second Subtitles");
+      action-name: "win.next-second-subtitles";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Picture");
+
+    Adw.ShortcutsItem {
+      title: _("Zoom In");
+      action-name: "win.zoom-in";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Zoom Out");
+      action-name: "win.zoom-out";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Reset Zoom");
+      action-name: "win.reset-zoom";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Less Contrast");
+      action-name: "win.less-contrast";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("More Contrast");
+      action-name: "win.more-contrast";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Darker");
+      action-name: "win.less-brightness";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Brighter");
+      action-name: "win.more-brightness";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Less Gamma");
+      action-name: "win.less-gamma";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("More Gamma");
+      action-name: "win.more-gamma";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Less Saturation");
+      action-name: "win.less-saturation";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("More Saturation");
+      action-name: "win.more-saturation";
+    }
+  }
+}

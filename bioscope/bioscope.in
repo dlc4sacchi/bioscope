@@ -1,0 +1,48 @@
+#!@PYTHON@
+
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: Copyright 2024-2025 kramo
+
+import gettext
+import locale
+import os
+import signal
+import sys
+from pathlib import Path
+from platform import system
+
+pkgdatadir = "@pkgdatadir@"
+localedir = "@localedir@"
+
+sys.path.insert(0, "@pythondir@")
+os.environ.setdefault("BIOSCOPE_PLAYER_CORE", "@player_core@")
+signal.signal(signal.SIGINT, signal.SIG_DFL)
+
+# libmpv draws with OpenGL. With Vulkan every frame would have to cross over.
+os.environ.setdefault("GSK_RENDERER", "gl")
+
+if system() == "Linux":
+    locale.bindtextdomain("@BIN_NAME@", localedir)
+    locale.textdomain("@BIN_NAME@")
+    gettext.install("@BIN_NAME@", localedir)
+else:
+    gettext.install("@BIN_NAME@")
+
+if __name__ == "__main__":
+    import gi
+
+    gi.require_version("Gtk", "4.0")
+
+    from gi.repository import Gio, GLib, Gtk
+
+    GLib.set_prgname("@BIN_NAME@")
+    GLib.set_application_name(_("Bioscope"))
+    Gtk.Window.set_default_icon_name("@APP_ID@")
+
+    Gio.resources_register(
+        Gio.Resource.load(str(Path(pkgdatadir, "bioscope.gresource")))
+    )
+
+    from bioscope import main
+
+    sys.exit(main.main())

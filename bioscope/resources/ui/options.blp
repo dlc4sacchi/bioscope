@@ -1,0 +1,30 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $Options: Adw.Bin {
+  child: MenuButton menu_button {
+    halign: end;
+    valign: center;
+    icon-name: "settings";
+    direction: up;
+    tooltip-text: _("Playback Options");
+
+    // Filled in every time it opens
+    popover: PopoverMenu popover {};
+
+    ShortcutController {
+      scope: managed;
+
+      Shortcut {
+        trigger: "<shift>F10";
+        action: "activate";
+      }
+    }
+
+    styles [
+      "circular",
+      "highlighted",
+      "overlaid",
+    ]
+  };
+}

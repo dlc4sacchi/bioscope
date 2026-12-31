@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<schemalist gettext-domain="@BIN_NAME@">
+	<schema id="@APP_ID@" path="@PREFIX@/">
+	</schema>
+	<enum id="@APP_ID@.end-timestamp-types">
+		<value nick="Duration" value="0" />
+		<value nick="Remaining" value="1" />
+	</enum>
+	<schema id="@APP_ID@.State" path="@PREFIX@/State/">
+		<key name="end-timestamp-type" enum="@APP_ID@.end-timestamp-types">
+			<default>"Duration"</default>
+			<summary>What to show in the end timestamp position</summary>
+			<description>E.g. total duration of the video or the amount of time remaining</description>
+		</key>
+		<key name="is-maximized" type="b">
+			<default>false</default>
+		</key>
+		<key name="profile" type="s">
+			<default>'Simple'</default>
+			<summary>Visible playback controls profile</summary>
+			<description>Simple, Medium, or Advanced</description>
+		</key>
+		<key name="resume" type="s">
+			<choices>
+				<choice value="ask"/>
+				<choice value="always"/>
+				<choice value="never"/>
+			</choices>
+			<default>'ask'</default>
+			<summary>What to do with videos that were watched before</summary>
+			<description>Ask whether to continue from the last position, always do, or start over</description>
+		</key>
+		<key name="remember-recent" type="b">
+			<default>true</default>
+			<summary>Add local videos to the recent files</summary>
+		</key>
+		<key name="queue-folder" type="b">
+			<default>true</default>
+			<summary>Queue the other videos in the folder</summary>
+			<description>When a single video is opened</description>
+		</key>
+		<key name="screenshot-subtitles" type="b">
+			<default>false</default>
+			<summary>Show the subtitles in screenshots</summary>
+		</key>
+		<key name="volume" type="d">
+			<range min="0.0" max="1.0"/>
+			<default>1.0</default>
+			<summary>Volume from 0 to 1</summary>
+		</key>
+		<key name="lock-shape" type="b">
+			<default>false</default>
+			<summary>Keep the window in the shape of the video</summary>
+			<description>Needs a GNOME extension that keeps windows in the shape they ask for</description>
+		</key>
+		<key name="pip-button" type="b">
+			<default>true</default>
+			<summary>Show the picture-in-picture button</summary>
+		</key>
+		<key name="pip-seek-bar" type="b">
+			<default>true</default>
+			<summary>Show the seek bar in picture-in-picture</summary>
+		</key>
+		<key name="pip-width" type="i">
+			<range min="240" max="1200"/>
+			<default>420</default>
+			<summary>Width of a 16:9 video in picture-in-picture</summary>
+			<description>Videos in other shapes cover the same area</description>
+		</key>
+		<key name="seek-buttons" type="s">
+			<default>'auto'</default>
+			<summary>When to show the seek buttons over the video</summary>
+			<description>auto hides them when there is a queue, always, or never</description>
+		</key>
+		<key name="seek-step" type="i">
+			<range min="1" max="300"/>
+			<default>10</default>
+			<summary>Seconds the seek buttons and arrow keys move by</summary>
+		</key>
+		<key name="queue-buttons" type="b">
+			<default>true</default>
+			<summary>Show previous and next buttons when there is a queue</summary>
+		</key>
+		<key name="skip-button" type="b">
+			<default>true</default>
+			<summary>Offer to skip the intro and credits of episodes</summary>
+		</key>
+		<key name="chapter-marks" type="b">
+			<default>true</default>
+			<summary>Mark chapters on the seek bar</summary>
+		</key>
+		<key name="seek-previews" type="b">
+			<default>true</default>
+			<summary>Show frames above the seek bar</summary>
+		</key>
+		<key name="scroll-gestures" type="b">
+			<default>true</default>
+			<summary>Seek and change the volume and brightness by scrolling on the video</summary>
+		</key>
+		<key name="show-subtitles" type="b">
+			<default>true</default>
+			<summary>Turn on subtitles when a video has them</summary>
+		</key>
+		<key name="subtitle-languages" type="s">
+			<default>''</default>
+			<summary>Preferred subtitle languages</summary>
+		</key>
+		<key name="subtitle-style" type="s">
+			<default>'keep'</default>
+			<summary>keep, force or strip the styling embedded in subtitles</summary>
+		</key>
+		<key name="subtitle-font" type="s">
+			<default>''</default>
+			<summary>Subtitle font family, or empty for the default</summary>
+		</key>
+		<key name="subtitle-scale" type="d">
+			<range min="0.5" max="3.0"/>
+			<default>1.0</default>
+			<summary>Subtitle size</summary>
+		</key>
+		<key name="subtitle-color" type="s">
+			<default>'#FFFFFF'</default>
+			<summary>Subtitle color</summary>
+		</key>
+		<key name="subtitle-bold" type="b">
+			<default>false</default>
+			<summary>Bold subtitles</summary>
+		</key>
+		<key name="subtitle-italic" type="b">
+			<default>false</default>
+			<summary>Italic subtitles</summary>
+		</key>
+		<key name="subtitle-spacing" type="d">
+			<range min="0" max="10"/>
+			<default>0</default>
+			<summary>Space between the letters of subtitles</summary>
+		</key>
+		<key name="subtitle-outline" type="d">
+			<range min="0" max="10"/>
+			<default>1.5</default>
+			<summary>Width of the border around the letters of subtitles</summary>
+		</key>
+		<key name="subtitle-outline-color" type="s">
+			<default>'#000000'</default>
+			<summary>Color of the border around the letters of subtitles</summary>
+		</key>
+		<key name="subtitle-shadow" type="d">
+			<range min="0" max="10"/>
+			<default>0</default>
+			<summary>Distance of the shadow of subtitles</summary>
+		</key>
+		<key name="subtitle-shadow-color" type="s">
+			<default>'#B3000000'</default>
+			<summary>Color of the shadow of subtitles, opacity first</summary>
+		</key>
+		<key name="subtitle-background" type="b">
+			<default>false</default>
+			<summary>Draw a dark box behind subtitles</summary>
+		</key>
+		<key name="subtitle-background-color" type="s">
+			<default>'#B3000000'</default>
+			<summary>Color behind subtitles, opacity first</summary>
+		</key>
+		<key name="new-windows" type="b">
+			<default>true</default>
+			<summary>Open files in a new window when a video is playing</summary>
+		</key>
+		<key name="remember-changes" type="b">
+			<default>false</default>
+			<summary>Bring back crop, colors and delays with each video</summary>
+		</key>
+		<key name="reopen-queue" type="b">
+			<default>false</default>
+			<summary>Open the videos of the last session on start</summary>
+		</key>
+		<key name="primary-click" type="s">
+			<default>'none'</default>
+			<summary>What a click on the video does: none or play-pause</summary>
+		</key>
+		<key name="secondary-click" type="s">
+			<default>'menu'</default>
+			<summary>What a right click on the video does: menu, play-pause or none</summary>
+		</key>
+		<key name="web-quality" type="s">
+			<default>'screen'</default>
+			<summary>Largest height of web videos, or screen or best</summary>
+		</key>
+		<key name="audio-languages" type="s">
+			<default>''</default>
+			<summary>Preferred audio languages</summary>
+		</key>
+		<key name="even-loudness" type="b">
+			<default>false</default>
+			<summary>Reduce the difference between quiet and loud parts</summary>
+		</key>
+		<key name="hardware-decoding" type="b">
+			<default>true</default>
+			<summary>Decode video on the graphics card</summary>
+		</key>
+	</schema>
+</schemalist>

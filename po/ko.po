@@ -1,0 +1,359 @@
+# Korean translation for bioscope.
+# Copyright (C) 2024 bioscope's all contributors.
+# This file is distributed under the same license as the bioscope package.
+# Seong-ho Cho <shcho@gnome.org>,  2024-2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bioscope main\n"
+"Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
+"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"PO-Revision-Date: 2026-08-23 16:15+0900\n"
+"Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
+"Language-Team: GNOME Korea <gnome-kr@googlegroups.com>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.7\n"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
+msgid "Video Player"
+msgstr "동영상 재생 앱"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+msgid "Play videos"
+msgstr "동영상을 재생합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+msgid "Video;Movie;Film;Clip;Player;Bioscope;"
+msgstr ""
+"Video;동영상;영상;Movie;무비;영화;Film;필름;Clip;클립;Player;플레이어;재생"
+"기;Bioscope;쇼타임;"
+
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
+msgid "New Window"
+msgstr "새 창"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
+msgid "Watch without distraction"
+msgstr "방해 요소 없이 시청합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+msgid ""
+"Play your favorite movies and video files without hassle. Video Player "
+"features simple playback controls that fade out of your way when you're "
+"watching, fullscreen, adjustable playback speed, multiple language and "
+"subtitle tracks, and screenshots — everything you need for a straightforward "
+"viewing experience."
+msgstr ""
+"좋아하는 영화나 동영상 파일을 어떤 귀찮은 요소 없이 재생합니다. 동영상 재생기"
+"는 시청하는 동안 사라짐 효과, 전체 화면, 재생 속도 조절, 다중 언어 자막 트"
+"랙, 그리고 스크린샷 등을 제어할 수 있는 간단한 재생 제어 기능을 갖추고 있습니"
+"다. 시청 경험에 직결되는 필요한, 간단한 모든 요소를 갖추었습니다."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
+msgid "The GNOME Project"
+msgstr "그놈 프로젝트"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
+msgid "The app playing a video"
+msgstr "동영상을 재생하는 앱"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+msgid "What to show in the end timestamp position"
+msgstr "타임스탬프 위치 마지막에 표시할 내용"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "예: 동영상의 총 재생 길이 또는 남은 시간"
+
+#: bioscope/main.py:88
+msgid "Playing a video"
+msgstr "동영상 재생 중"
+
+#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+msgid "Unknown Title"
+msgstr "제목 알 수 없음"
+
+#. Translators: The variable is the number of channels
+#. in an audio track
+#: bioscope/widgets/options.py:93
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "분명하지 않음, 채널 {}개"
+
+#: bioscope/widgets/options.py:98
+msgid "Undetermined"
+msgstr "분명하지 않음"
+
+#: bioscope/widgets/options.py:111
+msgid "No Audio"
+msgstr "소리 없음"
+
+#: bioscope/widgets/options.py:116
+msgid "None"
+msgstr "없음"
+
+#: bioscope/widgets/options.py:122
+msgid "Undetermined Language"
+msgstr "분명하지 않은 언어"
+
+#: bioscope/widgets/options.py:133
+msgid "Add Subtitle File…"
+msgstr "자막 파일 추가…"
+
+#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+msgid "Play"
+msgstr "재생"
+
+#: bioscope/widgets/window.py:189
+msgid "Pause"
+msgstr "일시 정지"
+
+#: bioscope/widgets/window.py:761
+msgid "Details copied"
+msgstr "세부 정보를 복사했습니다"
+
+#: bioscope/widgets/window.py:763
+msgid "Copy Technical Details"
+msgstr "복제 기술 세부 정보"
+
+#: bioscope/widgets/window.py:766
+msgid "Try Again"
+msgstr "다시 시도"
+
+#: bioscope/widgets/window.py:823
+msgid "No plugin available for this media type"
+msgstr "이 미디어 형식에 맞는 플러그인이 없습니다"
+
+#: bioscope/widgets/window.py:831
+msgid "Unable to install the required plugin"
+msgstr "필요한 플러그인을 설치할 수 없습니다"
+
+#: bioscope/widgets/window.py:838
+msgid "Installing…"
+msgstr "설치중…"
+
+#: bioscope/widgets/window.py:842
+msgid "“{}” codecs are required to play this video"
+msgstr "이 영상을 재생하려면 “{}” 코덱이 필요합니다"
+
+#: bioscope/widgets/window.py:845
+msgid "Install Plugin"
+msgstr "플러그인 설치"
+
+#: bioscope/widgets/window.py:851
+msgid "The “{}” codecs required to play this video could not be found"
+msgstr "이 동영상을 재생할 “{}” 코덱이 없습니다"
+
+#: bioscope/widgets/window.py:861
+msgid "Try Anyway"
+msgstr "어쨌든 시도"
+
+#. Translators: Replace this with your name for it to show up in the about dialog
+#: bioscope/widgets/window.py:1059
+msgid "translator-credits"
+msgstr "조성호 <shcho@gnome.org>, 2024-2026"
+
+#: bioscope/widgets/window.py:1114
+msgid "Screenshot captured"
+msgstr "스크린샷을 찍었습니다"
+
+#: bioscope/widgets/window.py:1116
+msgid "Show in Files"
+msgstr "파일에서 보기"
+
+#: bioscope/gtk/options.blp:17
+msgid "_Language"
+msgstr "언어(_L)"
+
+#: bioscope/gtk/options.blp:21
+msgid "_Subtitles"
+msgstr "자막(_S)"
+
+#: bioscope/gtk/options.blp:26
+msgid "_Repeat"
+msgstr "반복재생(_R)"
+
+#: bioscope/gtk/options.blp:30
+msgid "Rotate"
+msgstr "회전"
+
+#: bioscope/gtk/options.blp:61
+msgid "Playback Speed"
+msgstr "재생 속도"
+
+#: bioscope/gtk/options.blp:107
+msgid "Rotate Left"
+msgstr "좌로 회전"
+
+#: bioscope/gtk/options.blp:118
+msgid "Rotate Right"
+msgstr "우로 회전"
+
+#: bioscope/gtk/options.blp:128
+msgid "Playback Options"
+msgstr "재생 옵션"
+
+#: bioscope/gtk/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "일반"
+
+#: bioscope/gtk/shortcuts-dialog.blp:9
+msgid "Show Shortcuts"
+msgstr "바로 가기 키 표시"
+
+#: bioscope/gtk/shortcuts-dialog.blp:14
+msgid "Open Video"
+msgstr "동영상 열기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:19
+msgid "Video Options"
+msgstr "동영상 옵션"
+
+#: bioscope/gtk/shortcuts-dialog.blp:24
+msgid "Take Screenshot"
+msgstr "스크린샷 찍기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:34
+msgid "Close Window"
+msgstr "창 닫기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:39
+msgid "Quit"
+msgstr "끝내기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:45
+msgid "Volume"
+msgstr "음량"
+
+#: bioscope/gtk/shortcuts-dialog.blp:48
+msgid "Increase Volume"
+msgstr "음량 증가"
+
+#: bioscope/gtk/shortcuts-dialog.blp:53
+msgid "Decrease Volume"
+msgstr "음량 감소"
+
+#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+msgid "Mute/Unmute"
+msgstr "음소거/해제"
+
+#: bioscope/gtk/shortcuts-dialog.blp:64
+msgid "View"
+msgstr "보기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+msgid "Toggle Fullscreen"
+msgstr "전체 화면 전환"
+
+#: bioscope/gtk/shortcuts-dialog.blp:72
+msgid "Exit Fullscreen"
+msgstr "전체 화면 나가기"
+
+#: bioscope/gtk/shortcuts-dialog.blp:78
+msgid "Playback"
+msgstr "재생"
+
+#: bioscope/gtk/shortcuts-dialog.blp:81
+msgid "Play/Pause"
+msgstr "재생/일시정지"
+
+#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
+msgid "Go Back 10 Seconds"
+msgstr "10초 뒤로"
+
+#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
+msgid "Go Forward 10 Seconds"
+msgstr "10초 앞으로"
+
+#: bioscope/gtk/sound-options.blp:48
+msgid "Adjust Volume"
+msgstr "음량 조절"
+
+#: bioscope/gtk/window.blp:6
+msgid "_New Window"
+msgstr "새 창(_N)"
+
+#: bioscope/gtk/window.blp:7
+msgid "_Open…"
+msgstr "열기(_O)…"
+
+#: bioscope/gtk/window.blp:12
+msgid "Show in _Files"
+msgstr "파일에서 보기(_F)"
+
+#: bioscope/gtk/window.blp:20
+msgid "Take _Screenshot"
+msgstr "스크린샷 찍기(_S)"
+
+#: bioscope/gtk/window.blp:27
+msgid "_Keyboard Shortcuts"
+msgstr "키보드 바로 가기 키(_K)"
+
+#: bioscope/gtk/window.blp:28
+msgid "_About Video Player"
+msgstr "동영상 재생기 정보(_A)"
+
+#: bioscope/gtk/window.blp:61
+msgid "Drop Video to Play"
+msgstr "재생하려면 영상 파일을 끌어다 놓으십시오"
+
+#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+msgid "Main Menu"
+msgstr "주 메뉴"
+
+#: bioscope/gtk/window.blp:85
+msgid "Watch Videos"
+msgstr "시청한 영상"
+
+#: bioscope/gtk/window.blp:86
+msgid "Drag and drop videos here"
+msgstr "동영상을 이곳에 끌어다 놓으십시오"
+
+#: bioscope/gtk/window.blp:89
+msgid "Open…"
+msgstr "열기…"
+
+#: bioscope/gtk/window.blp:102
+msgid "Unable to Play Video"
+msgstr "동영상을 재생할 수 없습니다"
+
+#: bioscope/gtk/window.blp:107
+msgid "Missing Plugin"
+msgstr "플러그인 빠짐"
+
+#: bioscope/gtk/window.blp:269
+msgid "Toggle Duration/Remaining"
+msgstr "길이/남은시간 표시 전환"
+
+#: bioscope/gtk/window.blp:324
+msgid "Resume"
+msgstr "재개"
+
+#: bioscope/gtk/window.blp:364
+msgid "Start Again"
+msgstr "다시 시작"
+
+#: bioscope/gtk/window.blp:551
+msgid "Video"
+msgstr "동영상"
+
+#: bioscope/gtk/window.blp:561
+msgid "Subtitles"
+msgstr "자막"
+
+#~ msgid "File"
+#~ msgstr "파일"
+
+#~ msgid "Window"
+#~ msgstr "창"
+
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "키보드 바로 가기 키"
+
+#~ msgid "Help"
+#~ msgstr "도움말"
