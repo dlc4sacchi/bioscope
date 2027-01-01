@@ -1,21 +1,24 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The videos last played in Bioscope, with where they were left."""
 
+import contextlib
 import os
+from collections.abc import Iterator
 from itertools import islice
 from threading import Event
 from typing import Any
 
-from gi.repository import Adw, Gio, GLib, GObject, Gtk
+from gi.repository import Adw, Gio, GLib, Gtk
 
 from bioscope import logger, state_settings
 from bioscope.media_probe import MediaProbe
 from bioscope.play_queue import QueueEntry
 from bioscope.titles import clean_title
+from bioscope.util.background import BackgroundTask
+from bioscope.util.signals import signal
 from bioscope.util.weak import weak
 from bioscope.utils import (
     get_file_hash_identifier,
-    in_background,
     nanoseconds_to_timestamp,
     read_state,
 )
@@ -26,20 +29,14 @@ MAX_VIDEOS = 60
 MINUTE = 60_000_000_000
 
 
-def remember_video(gfile: Gio.File, title: str) -> None:
-    """Add a video to the recent files, unless that is turned off."""
-    if not state_settings.get_boolean("remember-recent"):
-        return
-    manager = Gtk.RecentManager.get_default()
-    if gfile.is_native():
-        manager.add_item(gfile.get_uri())
-        return
-    data = Gtk.RecentData()
-    data.display_name = title
-    data.mime_type = "video/x-generic"
-    data.app_name = GLib.get_application_name()
-    data.app_exec = f"{GLib.get_prgname()} %u"
-    manager.add_full(gfile.get_uri(), data)
+def remember_video(gfile: Gio.File) -> None:
+    """Only native files belong in GTK's shared desktop history.
+
+    Even a URL without a query string can contain a private path. Keep web
+    titles and addresses out of the system-wide list of recent documents.
+    """
+    if gfile.is_native() and state_settings.get_boolean("remember-recent"):
+        Gtk.RecentManager.get_default().add_item(gfile.get_uri())
 
 
 def saved_positions() -> dict[str, int]:
@@ -53,7 +50,7 @@ def _load_history(uris: list[str], cancelled: Event) -> list[tuple[str, int]]:
     except Exception:
         logger.exception("Cannot read playback positions")
         positions = {}
-    results = []
+    results: list[tuple[str, int]] = []
     for uri in uris:
         if cancelled.is_set() or len(results) >= MAX_VIDEOS:
             break
@@ -67,7 +64,7 @@ def _load_history(uris: list[str], cancelled: Event) -> list[tuple[str, int]]:
                 source = QueueEntry(file).playback_uri if os.path.islink(path) else uri
                 position = positions.get(get_file_hash_identifier(source), 0)
         except Exception:
-            logger.exception("Cannot read history entry %s", uri)
+            logger.exception("Cannot read history entry")
         results.append((uri, position))
     return results
 
@@ -75,12 +72,17 @@ def _load_history(uris: list[str], cancelled: Event) -> list[tuple[str, int]]:
 def _day_name(day: GLib.DateTime) -> str:
     local = day.to_local()
     now = GLib.DateTime.new_now_local()
+    if local is None or now is None:
+        return day.format("%x") or ""
     if local.format("%F") == now.format("%F"):
         return _("Today")
-    if local.format("%F") == now.add_days(-1).format("%F"):
+    yesterday = now.add_days(-1)
+    if yesterday and local.format("%F") == yesterday.format("%F"):
         return _("Yesterday")
     # Translators: Day and month, such as “24 December”
-    return local.format(_("%-d %B") if local.get_year() == now.get_year() else "%x")
+    return (
+        local.format(_("%-d %B") if local.get_year() == now.get_year() else "%x") or ""
+    )
 
 
 class WatchHistory(Adw.Dialog):
@@ -88,7 +90,7 @@ class WatchHistory(Adw.Dialog):
 
     __gtype_name__ = "WatchHistory"
 
-    opened = GObject.Signal(name="opened", arg_types=(object,))
+    opened = signal("opened", object)
 
     def __init__(self) -> None:
         super().__init__(
@@ -124,12 +126,14 @@ class WatchHistory(Adw.Dialog):
         view.add_top_bar(header)
         self.set_child(view)
         self.connect("closed", WatchHistory._stop)
+        self._history = BackgroundTask()
         self._cancelled = Event()
         self._source = 0
         self._fill()
         self.set_focus(scroller)
 
     def _stop(self) -> None:
+        self._history.cancel()
         self._cancelled.set()
         self._probe.stop()
         if self._source:
@@ -143,8 +147,10 @@ class WatchHistory(Adw.Dialog):
             self._page.remove(group)
         self._groups.clear()
         self._clear.set_sensitive(False)
-        self._awaiting = {}
-        self._items = {}
+        self._awaiting: dict[
+            Adw.ActionRow, tuple[str, int, Thumbnail, Gtk.ProgressBar]
+        ] = {}
+        self._items: dict[str, Gtk.RecentInfo] = {}
         self._last_day = None
         self._source = GLib.idle_add(weak(self._collect))
         self._records = None
@@ -153,25 +159,26 @@ class WatchHistory(Adw.Dialog):
         # GtkRecentManager belongs to the main thread. Yield between batches.
         if self._records is None:
             self._records = iter(Gtk.RecentManager.get_default().get_items())
-            self._dates = {}
+            self._dates: dict[str, int] = {}
         name = GLib.get_application_name()
         batch = list(islice(self._records, 64))
         for item in batch:
-            if item.has_application(name):
+            if name and item.has_application(name):
                 uri = item.get_uri()
                 self._items[uri] = item
                 self._dates[uri] = item.get_modified().to_unix()
         if batch:
             return True
-        uris = sorted(self._items, key=self._dates.get, reverse=True)
+        uris = sorted(self._items, key=self._dates.__getitem__, reverse=True)
         self._dates.clear()
         self._source = 0
         cancelled = self._cancelled
         append = weak(self._append)
-        in_background(
-            lambda: _load_history(uris, cancelled),
-            lambda results: GLib.idle_add(append, cancelled, iter(results)),
-        )
+
+        def schedule_append(results: list[tuple[str, int]]) -> None:
+            GLib.idle_add(append, cancelled, iter(results))
+
+        self._history.start(lambda stop: _load_history(uris, stop), schedule_append)
         return False
 
     def _check_rows(self, *_args: Any) -> None:
@@ -189,7 +196,7 @@ class WatchHistory(Adw.Dialog):
             ):
                 self._load_details(row, *self._awaiting.pop(row))
 
-    def _append(self, cancelled, results) -> bool:
+    def _append(self, cancelled: Event, results: Iterator[tuple[str, int]]) -> bool:
         if cancelled.is_set():
             return False
         batch = list(islice(results, 8))
@@ -242,15 +249,13 @@ class WatchHistory(Adw.Dialog):
         if path:
             self._awaiting[row] = (path, position, thumbnail, progress)
         else:
-            try:
+            with contextlib.suppress(GLib.Error):
                 row.set_subtitle(
                     GLib.Uri.parse(
                         item.get_uri(), GLib.UriFlags.PARSE_RELAXED
                     ).get_host()
                     or ""
                 )
-            except GLib.Error:
-                pass
         return row
 
     def _load_details(

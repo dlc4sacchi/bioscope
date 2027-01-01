@@ -10,6 +10,7 @@ from typing import Any
 
 from gi.repository import GLib, GObject
 
+from bioscope.util.signals import signal
 from bioscope.util.source import SourceId
 from bioscope.utils import media_name
 from bioscope.video_output import MPV_ERRORS, SECOND, VideoOutput
@@ -74,19 +75,19 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     __gtype_name__ = "MpvPlayer"
 
-    state_changed = GObject.Signal(name="state-changed", arg_types=(object,))
-    duration_changed = GObject.Signal(name="duration-changed", arg_types=(object,))
-    position_updated = GObject.Signal(name="position-updated", arg_types=(object,))
-    seek_failed = GObject.Signal(name="seek-failed", arg_types=(int,))
-    seek_done = GObject.Signal(name="seek-done", arg_types=(int, object))
-    media_info_updated = GObject.Signal(name="media-info-updated", arg_types=(object,))
-    chapters_updated = GObject.Signal(name="chapters-updated", arg_types=(object,))
-    volume_changed = GObject.Signal(name="volume-changed", arg_types=(object,))
-    end_of_stream = GObject.Signal(name="end-of-stream")
-    missing_codec = GObject.Signal(name="missing-codec", arg_types=(str, bool))
-    load_failed = GObject.Signal(name="load-failed")
-    error = GObject.Signal(name="error", arg_types=(object,))
-    video_size_changed = GObject.Signal(name="video-size-changed", arg_types=(int, int))
+    state_changed = signal("state-changed", object)
+    duration_changed = signal("duration-changed", object)
+    position_updated = signal("position-updated", object)
+    seek_failed = signal("seek-failed", int)
+    seek_done = signal("seek-done", int, object)
+    media_info_updated = signal("media-info-updated", object)
+    chapters_updated = signal("chapters-updated", object)
+    volume_changed = signal("volume-changed", object)
+    end_of_stream = signal("end-of-stream")
+    missing_codec = signal("missing-codec", str, bool)
+    load_failed = signal("load-failed")
+    error = signal("error", object)
+    video_size_changed = signal("video-size-changed", int, int)
 
     uri = GObject.Property(type=str, default="")
     rate = GObject.Property(type=float, default=1.0)
@@ -141,8 +142,11 @@ class MpvPlayer(VideoOutput, GObject.Object):
         self._title = ""
         self._duration: int | None = None
         self._chapters: tuple[Chapter, ...] = ()
-        self.dwidth = self.dheight = self.rotation = 0
-        self.width = self.height = 0
+        self.width: int = 0
+        self.height: int = 0
+        self.dwidth: int = 0
+        self.dheight: int = 0
+        self.rotation: int = 0
 
     def _on_uri_changed(self, *_args: Any) -> None:
         self._reset_media()
@@ -252,8 +256,12 @@ class MpvPlayer(VideoOutput, GObject.Object):
 
     def get_tracks(self) -> tuple[tuple[Track, ...], tuple[Track, ...]]:
         """Get the audio and subtitle tracks of the current file."""
-        audio, subtitles = [], []
-        for track in self._mpv.track_list or ():
+        audio: list[Track] = []
+        subtitles: list[Track] = []
+        tracks = self._mpv.track_list
+        if not isinstance(tracks, (list, tuple)):
+            return (), ()
+        for track in tracks:
             if track["type"] not in ("audio", "sub"):
                 continue
             entry = Track(
@@ -408,6 +416,8 @@ class MpvPlayer(VideoOutput, GObject.Object):
                     self.chapters_updated.emit(self._chapters)
             case "video-params" if value:
                 self._update_size(value)
+            case _:
+                return
         if name in self._metadata_pending:
             self._metadata_pending.remove(name)
             if not self._metadata_pending:

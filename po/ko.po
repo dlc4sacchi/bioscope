@@ -2,12 +2,13 @@
 # Copyright (C) 2024 bioscope's all contributors.
 # This file is distributed under the same license as the bioscope package.
 # Seong-ho Cho <shcho@gnome.org>,  2024-2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-08-23 16:15+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: GNOME Korea <gnome-kr@googlegroups.com>\n"
@@ -18,339 +19,1856 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.7\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "동영상 재생 앱"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "동영상을 재생합니다"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr ""
-"Video;동영상;영상;Movie;무비;영화;Film;필름;Clip;클립;Player;플레이어;재생"
-"기;Bioscope;쇼타임;"
+"Video;동영상;영상;Movie;무비;영화;Film;필름;Clip;클립;Player;플레이어;재생기;Bioscope;쇼타임;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "새 창"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "간편한 동영상 감상"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "방해 요소 없이 시청합니다"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"좋아하는 영화나 동영상 파일을 어떤 귀찮은 요소 없이 재생합니다. 동영상 재생기"
-"는 시청하는 동안 사라짐 효과, 전체 화면, 재생 속도 조절, 다중 언어 자막 트"
-"랙, 그리고 스크린샷 등을 제어할 수 있는 간단한 재생 제어 기능을 갖추고 있습니"
-"다. 시청 경험에 직결되는 필요한, 간단한 모든 요소를 갖추었습니다."
+"Bioscope — 재생 컨트롤은 비디오를 볼 때 자동으로 숨어 있습니다. 진행 표시줄을 통해 포인터를 이동하여 비디오 프레임과 장을 "
+"미리 볼 수 있습니다. 전체 에피소드 폴더를 재생 목록에 추가하고 당신이 멈췄던 곳에서 영화를 계속 시청하십시오."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "그놈 프로젝트"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"작업하는 동안 작은 창에서 비디오를 볼 수 있습니다. 한 번에 두 언어로 자막을 표시하거나 비디오에 링크를 붙여넣으십시오. 원본 파일을 "
+"변경하지 않고 밝기, 회전 및 동기화를 조정할 수 있습니다."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "동영상을 재생하는 앱"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr "베타 버전입니다. Bioscope는 GNOME 동영상 플레이어 Showtime을 기반으로 독립적으로 개발됩니다."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope 기여자"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "간단한 컨트롤을 가진 영화를 보세요. 자동으로 사라집니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "새로운 위치로 뛰어들기 전에 비디오 프레임과 장을 미리 보시기 바랍니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "재생 목록에 전체 폴더를 추가하고 비디오의 순서를 변경"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "동시에 두 언어로 자막을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "자막의 모양을 선택"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "작은 창에서 영상을 계속 보시기 바랍니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"로컬 동영상과 웹 스트림을 재생하고 탐색 막대에서 프레임을 미리 보거나 마지막 위치에서 이어 보세요. 첫 버전부터 화면 속 화면과 자막 "
+"트랙 두 개를 지원합니다."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "타임스탬프 위치 마지막에 표시할 내용"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "예: 동영상의 총 재생 길이 또는 남은 시간"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "보이는 재생 제어 장치"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "단순, 중간, 고급"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "이미 본 동영상을 어떻게 열 수 있는지"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr "재생을 재개할 것인지, 항상 재개할 것인가, 아니면 처음부터 시작해야 하는지 물어보세요"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "최근 파일 목록에 로컬 동영상을 추가"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "폴더의 다른 동영상을 재생 목록에 추가"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "하나의 비디오가 열릴 때"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "스크린샷에서 자막을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "크기는 0에서 1까지"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "비디오 창의 화면 비율을 유지하십시오"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "창의 측면 비율을 유지하기 위해 GNOME 확장 프로그램이 필요합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "사진에 있는 사진 버튼을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "사진 속 사진 모드에서 진행 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "16:9 비디오의 너비"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "서로 다른 비율의 비디오는 같은 영역을 차지합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "앞 또는 뒤로 건너뛰기 버튼을 표시할 때"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr "재생 목록이 있을 때 버튼을 숨기거나 항상 표시하거나 항상 숨기십시오"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "버튼과 화살키로 건너뛰는 초의 수"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "재생 목록이 있을 때 이전 버튼과 다음 버튼을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "에피소드의 개막과 마지막 크레딧을 건너뛰는 제안"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "진행 표시줄에 장을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "진행 표시줄 위에 동영상 프레임을 표시"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "재생 위치, 음원 및 밝기를 변경하기 위해 비디오를 스크롤하십시오"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "가용할 경우 자막을 활성화"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "선호되는 자막 언어"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "원본 자막 형식을 저장, 과장 또는 제거"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "자막 글꼴 가족. 기본 글꼴을 사용하려면 빈 문자를 남겨주세요"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "자막 크기는"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "자막 색상"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "자막 — 굵게"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "자막 — 이탤릭"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "자막에서 문자 사이의 간격"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "자막 글자의 직선의 너비"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "자막 글자의 윤곽의 색상"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "자막 뒤에 그림자의 거리는"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "자막 그림자 색상, 불투명함부터"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "자막 뒤에 어두운 상자를 그려보세요"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "자막 배경 색상, 불투명함부터"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "비디오가 재생될 때 새로운 창에서 파일을 열"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "각 비디오의 이미지 절단, 색상 및 동기화 설정을 복원"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "애플리케이션이 시작될 때 이전 세션의 비디오를 열"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "동영상을 클릭하면 아무것도 하지 않거나 멈추고 재생을 재개합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr "오른쪽 클릭하면 메뉴가 열리고 재생을 중단하거나 아무것도 하지 않습니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "온라인 비디오의 최대 높이, 화면 해상도 또는 최고의 품질"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "선호되는 오디오 언어"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "조용 한 장면 과 험난 한 장면 사이 의 음원 차이 를 줄이십시오"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ddcutil를 사용하여 외부 모니터의 밝기를 조정합니다"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "그래픽 카드를 사용하여 비디오를 해독합니다"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "동영상 재생 중"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "제목 알 수 없음"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "챕터 {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "줄거리 건너뛰기"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "오프닝 건너뛰기"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "다음 에피소드"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "엔딩 크레딧 건너뛰기"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "조성호 <shcho@gnome.org>, 2024-2026"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL 열기"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "비디오 파일 또는 비디오를 포함하는 웹 페이지의 링크."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "취소"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "열기"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "저장된 스크린샷"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "파일에서 보기"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "스크린샷을 저장할 수 없습니다"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "세부 정보를 복사했습니다"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "다시 시도"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "또 다른 영상을 열…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "복제 기술 세부 정보"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}” — 파일은 손상되거나, 실종되거나 지원되지 않은 형식으로 있을 수 있습니다."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "비디오 코덱을 설치…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "코덱을 설치하는 방법"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr "“{}” 재생에는 {} 코덱이 필요합니다. 설치한 뒤 Bioscope를 다시 여세요."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "지금 재생 시작"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "재생 대기열에 추가"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "자막 추가"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "선택된 파일을 읽을 수 없습니다"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "이 폴더에는 비디오가 없습니다"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "먼저 영상을 열고 자막을 끌어들이세요"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "모노"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "스테레오"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 서라운드"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 서라운드"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{}채널"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "미디어 정보"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "파일"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "이름"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "위치"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "기간"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "크기"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "컨테이너"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "동영상"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "해상도"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "코덱"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "초당 프레임"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "비트레이트"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "색"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "디코딩"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "하드웨어 ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "소프트웨어"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "오디오"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "채널 수"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "샘플링 레이트"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_오디오"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "자막(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "챕터(_C)"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "영상(_P)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "여기서부터 반복(_L)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "여기까지 반복(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "구간 반복 중지(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "속도"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "이 비디오의 모든 변경 사항을 재설정(_R)"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "지연 시간"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "소리 없음"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "오디오 파일을 추가…(_F)"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "끄기(_O)"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "두 번째 자막(_E)"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "자막 파일 추가하기…(_F)"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "높이"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "모양…(_Y)"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "진행 표시줄에 표시(_M)"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "자동"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "끄기"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "채우기"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "화면 비율(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "자르기(_C)"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "줌"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "회전"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "수평으로 뒤집기"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "수직으로 뒤집기"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "뒤집기"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "밝기"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "대비"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "채도"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "감마"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "색상"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "{}초 뒤로"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "{}초 앞으로"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "주요 창으로 돌아가"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "화면 속 화면"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "오디오 출력이 없습니다"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "음향이 없습니다. 지원되지 않는 오디오 형식 ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "비디오 코덱을 가져오세요"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” 재생에는 {}이(가) 필요합니다"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "동영상을 재생할 수 없습니다 “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "비디오와 같은 비율로 창을 유지하십시오"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "창이 타일, 최대화 또는 풀 스크린 모드 안 될 경우 블랙 바가 없습니다"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "PiP Corner 확장 기능 필요"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "외부 모니터의 밝기"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "설치…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "ddcutil 필요"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ddcutil로 조절"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "모니터에 접속할 수 없어요 컴퓨터를 다시 시작해보세요."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "개막 영상"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "새로운 창에서 파일을 열"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "비디오가 이미 재생되고 있을 때"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "폴더 전체를 대기열에 추가"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "동영상을 열면 동일한 폴더에 다른 동영상을 추가합니다"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "이전에 본 비디오"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "묻기"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "재개"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "다시 시작"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "1분 이상 보고도 영상을 끝내지 못하면"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "각 비디오의 설정을 기억하세요"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "예를 들어, 이미지 절단, 색상 및 자막 지연"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "마지막 영상을 다시 열"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "응용 프로그램이 시작될 때 재생 목록을 복원"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "비디오 재생 기록을 저장"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "창"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "선호하는 언어 (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "음량 균일화"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "조용 한 연설 의 음원 을 높이고 큰 소리 를 내는 장면 의 음원 를 줄여야 합니다"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "하드웨어 디코딩"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "이 옵션은 비주얼 결함이 있는 경우 비활성화"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "온라인 비디오 품질"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "화면 해상도를 맞추기"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "최고"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "더 낮은 품질의 비디오가 더 빨리 재생되기 시작합니다"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "스크린샷에 자막을 삽입"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "마우스와 메뉴"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "누르기"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "아무 것도 하지 않기"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "재생 또는 일시 중지"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "전체 화면 모드로 전환하려면 두 번 클릭하세요"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "마우스 오른쪽 클릭"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "옵션 보기"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "눈에 보이는 옵션"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "단순"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "중간"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "고급"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "재생 옵션 메뉴에서"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "비디오 를 스크롤"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"재생 위치를 변경하기 위해 수평으로 스크롤하십시오. 수직으로 스크롤하여 음량을 조정하거나 비디오의 오른쪽 절반의 밝기를 조정하십시오."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "버튼"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "앞뒤 버튼"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "재생 목록이 있을 때 숨기세요"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "항상 보여줘"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "절대 보여주지"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "이전 및 다음 버튼"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "재생 목록이 있을 때 표시"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "문서를 건너뛰기 위한 버튼"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "장 제목이 있는 에피소드"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "재생 위치 변경"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "시간 간격"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "버튼이나 화살표 키를 사용하여 건너뛰기 초"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "진행 표시줄에 대한 미리보기"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "마우스 포인터 아래 비디오 프레임을 표시"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "진행 표시줄에 있는 장"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "각 장 초에 작은 간격"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "위치"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr "GNOME는 모든 작업 공간이나 코너에서 윈도우를 상단에 유지하기 위해 확장 프로그램이 필요합니다"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "PiP Corner 받기"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "PiP Corner 확장 기능을 통해 다른 앱과 공유"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "상단 왼쪽"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "상단 오른쪽"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "하단 왼쪽"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "하단 오른쪽"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "항상 위"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "모든 작업 공간에서"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "스크린 코너"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "가장자리로부터의 거리는"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "그림 속의 창"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "너비"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "마지막 창 크기를 사용"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "탐색 막대"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "그림에 있는 사진 버튼"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "주 창의 모퉁이에"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "기본 설정"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "일반"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "재생"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "컨트롤"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "자막"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "재생 목록이 대체되었습니다"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}”을(를) 재생 대기열에 추가했습니다"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "동영상 {}개를 재생 대기열에 추가했습니다"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "“{}”을(를) 삭제했습니다"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "재생 목록 삭제"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "실행 취소"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "재생 대기열"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "순서섞기"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "재생 대기열에 추가…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "재생 대기열 비우기"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "이 동영상 반복"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "전체 대기열 반복"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "반복 안 함"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "다음 ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} 시간 {} 분"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} 분"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "{}번째 위치로 옮겼습니다"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "위로 이동(_U)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "아래로 이동(_D)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_제거"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "추가 옵션"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "재생 실패"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "지금 재생중"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "오늘"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "어제"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%B %-d일"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "시청 기록"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "지우기…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "재생 기록이 없습니다"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "당신이 재생하는 비디오는 여기에 표시됩니다"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "역사에서 삭제"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{}분 남음"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "명확한 재생 역사?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "비디오 파일은 삭제되지 않습니다."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "지우기"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "묵음"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "원래 크기의 비율"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "초기화"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "글꼴"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "그림자"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "그림자 색상"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "모양 초기화"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "모양새"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "외곽선"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "각 글자를 둘러싼 경계"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "윤곽선 색상"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "배경"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "그림자 대신 상자를 표시"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "배경 색상"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "굵게"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "이탤릭"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "글자 간격"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "자력형태의 자막"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "원래의 포맷을 유지"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "제 글꼴과 색을 사용하세요"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "모든 포맷을 제거하고 내 자신의 스타일을 적용"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr "영상 기반의 자막, 예를 들어 DVD에 있는 자막은 항상 원래의 모습을 유지합니다"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "언어"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "자막이 있으면 표시"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "자막 미리보기"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "자막은 이렇게 보일 겁니다"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "분명하지 않음, 채널 {}개"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "분명하지 않음"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "소리 없음"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "없음"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "분명하지 않은 언어"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "자막 파일 추가…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "자막 — 끄기"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "두 번째 자막 — 끄기"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "자막 없음"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "자막 {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "이 오디오 파일을 읽을 수 없습니다"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "이 자막 파일을 읽을 수 없습니다"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "{}부터 반복"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "반복 안 함"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "자막 높이는"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "채우기"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "자르기"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "뒤집기"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "오디오 지연"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "자막 싱크"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "화면 비율"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "줌"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "회전"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "밝기"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "대비"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "채도"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "감마"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "색상"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "재생"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "일시 정지"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "세부 정보를 복사했습니다"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "폴더 열기"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "복제 기술 세부 정보"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "다시 시도"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "이 미디어 형식에 맞는 플러그인이 없습니다"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "필요한 플러그인을 설치할 수 없습니다"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "설치중…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "이 영상을 재생하려면 “{}” 코덱이 필요합니다"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "플러그인 설치"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "이 동영상을 재생할 “{}” 코덱이 없습니다"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "어쨌든 시도"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "조성호 <shcho@gnome.org>, 2024-2026"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "스크린샷을 찍었습니다"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "파일에서 보기"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "언어(_L)"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "자막(_S)"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "반복재생(_R)"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "회전"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "재생 속도"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "좌로 회전"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "우로 회전"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "재생 옵션"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "일반"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "바로 가기 키 표시"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "동영상 열기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "동영상 옵션"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "스크린샷 찍기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "새 창"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "창 닫기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "끝내기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "음량"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "음량 증가"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "음량 감소"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "음소거/해제"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "보기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "전체 화면 전환"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "전체 화면 나가기"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "재생"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "재생/일시정지"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "10초 뒤로"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "뒤로"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "10초 앞으로"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "앞에서 찾기"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "음량 조절"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "재생 속도를 줄이세요"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "재생 속도를 높여"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "이전 비디오 프레임"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "다음 프레임"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "구간 반복"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "오프닝 건너뛰기 / 엔딩 크레딧 건너뛰기"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "이전 챕터"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "다음 챕터"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "재생 대기열 표시"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "이전 비디오"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "다음 비디오"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "재생 목록의 마지막 변경 사항을 취소"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "동영상을 위로 또는 아래로 옮기"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "동영상을 제거"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "오디오 및 자막"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "다음 오디오 트랙"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "이전 오디오 트랙"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "자막을 표시하거나 숨기"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "이전 자막을 표시"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "자막을 나중에 표시"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "다음 자막"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "이전 자막"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "두 번째 자막 전환"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "영상"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "확대"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "축소"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "크기 초기화"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "반성을 줄이는"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "대조를 증가시키"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "밝기를 줄이는 것"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "밝기를 높여"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "감마 감소"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "가마를 증가시키"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "색상 포화량을 줄이세요"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "색상 포화 증가"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "무음"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "새 창(_N)"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "열기(_O)…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "파일에서 보기(_F)"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_폴더 열기…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL 열기…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_시청 기록"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "재생 대기열에 추가…(_Q)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "파일에서 보기(_L)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_미디어 정보"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "화면 속 화면(_P)"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "스크린샷 찍기(_S)"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "키보드 바로 가기 키(_K)"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "동영상 재생기 정보(_A)"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_기본 설정"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "재생하려면 영상 파일을 끌어다 놓으십시오"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "정보 Bioscope(_A)"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "주 메뉴"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "시청한 영상"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "동영상을 이곳에 끌어다 놓으십시오"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "열기…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "동영상을 재생할 수 없습니다"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "플러그인 빠짐"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "코덱이 없습니다"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "길이/남은시간 표시 전환"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "재개"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "오디오 파일을 추가"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "다시 시작"
+#~ msgid "Video Player"
+#~ msgstr "동영상 재생 앱"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "동영상"
+#~ msgid "Watch without distraction"
+#~ msgstr "방해 요소 없이 시청합니다"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "자막"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "좋아하는 영화나 동영상 파일을 어떤 귀찮은 요소 없이 재생합니다. 동영상 재생기는 시청하는 동안 사라짐 효과, 전체 화면, 재생 속도 "
+#~ "조절, 다중 언어 자막 트랙, 그리고 스크린샷 등을 제어할 수 있는 간단한 재생 제어 기능을 갖추고 있습니다. 시청 경험에 직결되는 "
+#~ "필요한, 간단한 모든 요소를 갖추었습니다."
 
-#~ msgid "File"
-#~ msgstr "파일"
+#~ msgid "The GNOME Project"
+#~ msgstr "그놈 프로젝트"
 
-#~ msgid "Window"
-#~ msgstr "창"
+#~ msgid "The app playing a video"
+#~ msgstr "동영상을 재생하는 앱"
+
+#~ msgid "Undetermined"
+#~ msgstr "분명하지 않음"
+
+#~ msgid "None"
+#~ msgstr "없음"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "자막 파일 추가…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "이 미디어 형식에 맞는 플러그인이 없습니다"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "필요한 플러그인을 설치할 수 없습니다"
+
+#~ msgid "Installing…"
+#~ msgstr "설치중…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "이 영상을 재생하려면 “{}” 코덱이 필요합니다"
+
+#~ msgid "Install Plugin"
+#~ msgstr "플러그인 설치"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "이 동영상을 재생할 “{}” 코덱이 없습니다"
+
+#~ msgid "Try Anyway"
+#~ msgstr "어쨌든 시도"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "스크린샷을 찍었습니다"
+
+#~ msgid "_Language"
+#~ msgstr "언어(_L)"
+
+#~ msgid "_Repeat"
+#~ msgstr "반복재생(_R)"
+
+#~ msgid "Playback Speed"
+#~ msgstr "재생 속도"
+
+#~ msgid "Rotate Left"
+#~ msgstr "좌로 회전"
+
+#~ msgid "Rotate Right"
+#~ msgstr "우로 회전"
+
+#~ msgid "Video Options"
+#~ msgstr "동영상 옵션"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "10초 뒤로"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "10초 앞으로"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "음량 조절"
+
+#~ msgid "Show in _Files"
+#~ msgstr "파일에서 보기(_F)"
+
+#~ msgid "_About Video Player"
+#~ msgstr "동영상 재생기 정보(_A)"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "재생하려면 영상 파일을 끌어다 놓으십시오"
+
+#~ msgid "Watch Videos"
+#~ msgstr "시청한 영상"
+
+#~ msgid "Open…"
+#~ msgstr "열기…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "플러그인 빠짐"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "키보드 바로 가기 키"

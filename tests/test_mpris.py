@@ -40,6 +40,7 @@ class App(GObject.Object):
 class Window(GObject.Object):
     def __init__(self):
         super().__init__()
+        self.closed = False
         self.play = Mock()
         self.seeking = Mock()
         self.queue = PlayQueue()
@@ -47,6 +48,10 @@ class Window(GObject.Object):
         self.repeat_mode = "Off"
         self.playback_state = PlaybackState()
         self.steps = []
+
+    @property
+    def session(self):
+        return self
 
     @property
     def queue_controls(self):
@@ -63,13 +68,13 @@ class Window(GObject.Object):
         self.playback_state.media_info = MediaInfo("file:///a", "a\udcff\0b", 10000000)
         self.pause()
 
-    def play_next(self):
+    def play_next(self, *, autoplay):
         self.steps.append(1)
-        self._autoplay = True
+        self._autoplay = autoplay
 
-    def play_previous(self):
+    def play_previous(self, *, autoplay):
         self.steps.append(-1)
-        self._autoplay = True
+        self._autoplay = autoplay
 
 
 class BusTest(unittest.TestCase):
@@ -115,7 +120,7 @@ class BusTest(unittest.TestCase):
         loop = GLib.MainLoop()
         results = []
 
-        def done(client, result):
+        def done(_client, result):
             results.append(result)
             loop.quit()
 
@@ -141,6 +146,13 @@ class BusTest(unittest.TestCase):
         self.call(
             "Set", "ssv", PLAYER, prop, GLib.Variant("d", value), interface=PROPERTIES
         )
+
+    def test_signed_link_is_not_broadcast_by_desktop_controls(self):
+        uri = "https://example.org/video?token=private"
+        self.win.playback_state.media_info = MediaInfo(uri, uri, 10_000_000)
+        metadata = self.properties()["Metadata"]
+        self.assertNotIn("xesam:url", metadata)
+        self.assertNotIn("private", str(metadata))
 
     def test_seek(self):
         self.assertFalse(self.properties()["CanSeek"])
@@ -253,7 +265,7 @@ class BusTest(unittest.TestCase):
         self.win.playback_state.state = PlayState.PLAYING
         self.set_double("Rate", 0)
         self.assertEqual(self.properties()["PlaybackStatus"], "Paused")
-        self.win.play = None
+        self.win.closed = True
         with self.assertRaises(GLib.Error):
             self.set_double("Volume", 0.7)
 

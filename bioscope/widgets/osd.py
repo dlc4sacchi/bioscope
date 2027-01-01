@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Feedback that briefly shows on the video."""
 
+from typing import Any
+
 from gi.repository import Adw, Gtk
 
 from bioscope.util.source import SourceId
@@ -16,7 +18,7 @@ MARGINS = (6, 6)
 TIGHT_MARGINS = (46, 88)
 
 
-def _overlaid(widget: Gtk.Widget, *classes: str) -> Gtk.Widget:
+def _overlaid[T: Gtk.Widget](widget: T, *classes: str) -> T:
     """Style a widget like the controls on the video."""
     for name in ("overlaid", *classes):
         widget.add_css_class(name)
@@ -26,7 +28,7 @@ def _overlaid(widget: Gtk.Widget, *classes: str) -> Gtk.Widget:
 class _Feedback(Gtk.Revealer):
     """Shows up for a moment."""
 
-    def __init__(self, **kwargs) -> None:
+    def __init__(self, **kwargs: Any) -> None:
         super().__init__(
             transition_type=Gtk.RevealerTransitionType.CROSSFADE,
             transition_duration=150,
@@ -105,7 +107,8 @@ class SideLevel(_Feedback):
 
     def show_level(self, icon: str, level: float) -> None:
         self._icon.set_from_icon_name(icon)
-        roomy = self.get_parent().get_height() >= ROOMY_HEIGHT
+        parent = self.get_parent()
+        roomy = parent is not None and parent.get_height() >= ROOMY_HEIGHT
         top, bottom = MARGINS if roomy else TIGHT_MARGINS
         self.set_margin_top(top)
         self.set_margin_bottom(bottom)

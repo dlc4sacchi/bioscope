@@ -62,7 +62,9 @@ class SubtitleSettings(unittest.TestCase):
         for alias in ("Nimbus Mono PS", "Courier New"):
             with patch(
                 "bioscope.widgets.player_settings._resolve_family",
-                side_effect=lambda name: alias if name == "Courier" else name,
+                side_effect=lambda name, alias=alias: (
+                    alias if name == "Courier" else name
+                ),
             ):
                 expected = "Courier" if alias == "Nimbus Mono PS" else "Nimbus Mono PS"
                 self.assertEqual(self.options("subtitle-font"), {"sub-font": expected})

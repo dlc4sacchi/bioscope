@@ -41,7 +41,8 @@ with (
     patch.object(bioscope, "PREFIX", "/test", create=True),
     patch.object(Gtk.Template, "from_resource", return_value=lambda cls: cls),
 ):
-    from bioscope.widgets.options import _is_typing, delay_label
+    from bioscope.widgets.options import _is_typing
+    from bioscope.widgets.track_labels import delay_label
     from bioscope.widgets.tracks import Tracks
 
 SCREEN = (1920, 1080)
@@ -59,7 +60,7 @@ class Controls(unittest.TestCase):
         window = Mock()
         window.video_overlay.get_height.return_value = 500
         window.bottom_overlay_box.get_height.return_value = 90
-        window.bottom_overlay_box.get_parent.return_value.props.margin_bottom = 10
+        window.bottom_overlay_box.get_parent.return_value.get_margin_bottom.return_value = 10
         window.header_handle_start.get_height.return_value = 55
         window.header_handle_end.get_height.return_value = 60
         window.play.second_subtitles = 1
@@ -162,10 +163,10 @@ class WindowTest(unittest.TestCase):
         window.props.width_request, window.props.height_request = 200, 100
         window.get_width.return_value, window.get_height.return_value = 800, 600
         window.get_default_size.return_value = (810, 610)
-        surface = self.surface = Mock(spec=Gdk.Toplevel)
+        surface = self.surface = Mock(spec=[*dir(Gdk.Toplevel), "get_display"])
         surface.get_state.return_value = Gdk.ToplevelState(0)
         window.get_surface.return_value = surface
-        monitor = window.props.display.get_monitor_at_surface.return_value
+        monitor = surface.get_display.return_value.get_monitor_at_surface.return_value
         monitor.get_geometry.return_value = SimpleNamespace(width=1920, height=1080)
         window.play.preview_options = {
             "video-rotate": "0",
@@ -230,14 +231,16 @@ class WindowTest(unittest.TestCase):
     def test_first_video(self):
         window, play = self.window, self.window.play
         play.rotation, play.dwidth, play.dheight = 0, 640, 480
-        self.surface.props = SimpleNamespace(scale_factor=1)
+        window.get_scale_factor.return_value = 1
         self.shape.on_video_size(640, 480)
         self.shape._size_window()
         window.set_default_size.assert_called_once_with(640, 480)
         self.assertEqual(self.shape.wanted.get_state().unpack(), 4 / 3)
 
     def test_wanted_shape(self):
-        wanted = lambda: self.shape.wanted.get_state().unpack()
+        def wanted():
+            return self.shape.wanted.get_state().unpack()
+
         self.shape.publish()
         self.assertEqual(wanted(), 16 / 9)
         bioscope.state_settings.get_boolean.return_value = False

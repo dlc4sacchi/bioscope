@@ -2,12 +2,13 @@
 # Copyright (C) 2026 the bioscope authors.
 # This file is distributed under the same licence as the bioscope package.
 # Arlewatyerre Tuhoro-Bell <aidan@ursa.nz>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-10-12 12:38+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-10-19 10:59+1300\n"
 "Last-Translator: Arlewatyerre Tuhoro-Bell <aidan@ursa.nz>\n"
 "Language-Team: Māori <https://gitlab.gnome.org/Teams/Translation/mi>\n"
@@ -18,330 +19,1848 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: gnomi\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr ""
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
-msgstr ""
+msgstr "Whakaata i ngā ataata"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
-msgstr ""
+msgstr "Ataata;Pikitia;Kaiwhakaputa ataata;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Matapihi Hōu"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Tirohia ngā ataata ngāwari"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr ""
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
+"Bioscope — Ka huna aunoa ngā mana whakaata ina mātakitaki koe i tētahi "
+"ataata. Hurihia te tohu i runga i te pae whakamua hei tirotiro i te anga "
+"ataata me te pene. Tāpirihia he kōpaki katoa o ngā wāhanga ki te rārangi "
+"pānui me te haere tonu ki te mātakitaki i tētahi kiriata mai i te wahi i "
+"mutu ai koe."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "Te Kaupapa GNOME"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
 msgstr ""
+"Ka taea e koe te matakitaki i tētahi ataata i roto i te matapihi iti i a koe"
+" e mahi ana. Whakaatuhia nga taitara i roto i nga reo e rua i te wa kotahi, "
+"whakapirihia ranei he hononga ki tetahi ataata. Ka taea e koe te whakatika i"
+" te marama, te huri me te whakatikatika me te kore e huri i te kōnae "
+"taketake."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — He putanga beta tēnei. Kei te whakawhanakehia tēnei tono "
+"motuhake, ā, e hāngai ana ki te kaitākaro ataata GNOME Showtime."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Ngā Kaiwhakawhanake — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Titiro ki tētahi kiriata me ngā tohutohu ngawari ka ngaro aunoa"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"Tirohia i mua te anga me te upoko o te ataata i mua i te peke ki tetahi "
+"tūnga hou"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr ""
+"Tāpirihia he kōpaki katoa ki te rārangipāpāho me te whakarereke i te raupapa"
+" o nga ataata"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Whakaaturia nga taitara i roto i nga reo e rua i te wa ano"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Whiriwhiria te ahua o nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Haere tonu ki te mātakitaki i te ataata i roto i tētahi matapihi iti"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Whakaaturia ngā ataata ā-rohe me ngā rerenga ipurangi. Tirohia nga anga o "
+"mua i te pae haere me te tīmata anō i te tākaro mai i te tūnga whakamutunga."
+" Ko te putanga tuatahi e tautoko ana hoki i te aratau whakaahua-i roto i te "
+"whakaahua me nga ara taitara e rua."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
-msgstr ""
+msgstr "He aha hei whakaatu i te tūnga o te timestamp mutunga"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
-msgstr ""
+msgstr "Hei tauira, te roa katoa o te ataata, te roa ranei o te wa e toe ana"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Ngā mana whakaata e kitea ana"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Māmā, Tauwaenga, Arā Atu Anō"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Me pehea te whakatuwhera i nga ataata kua matakitakihia e koe"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Pātai mēnā e hiahia ana koe ki te tīmata anō i te tākaro, kia tīmata tonu, "
+"kia tīmata rānei i te timatanga"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Tāpirihia ngā ataata ā rohe ki te rārangi o ngā kōnae tata nei"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Tāpirihia nga ataata i roto i te kōpaki ki te rārangipāpāho"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Ka whakatuwherahia he ataata kotahi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Whakaatuhia nga taitara i roto i nga pikitia mata"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Te rōrahi mai i te 0 ki te 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Kia mau te ōwehenga o te matapihi ataata"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"E hiahiatia ana he whakawhitinga GNOME hei pupuri i te ōwehenga o te "
+"matapihi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Whakaatuhia te pātene Whakaahua i roto i te Whakaahua"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr ""
+"Whakaatuhia te pae ahunga whakamua i roto i te aratau whakaahua-i-whakaahua"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr ""
+"Te whanui o te ataata 16:9 i roto i te aratau whakaahua-i roto i te "
+"whakaahua"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Ko ngā ataata e rerekē ana te ōwehenga e noho ana i te wāhi kotahi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Ka wa e whakaatu ai i nga paatene ki te peke ki mua, ki muri ranei"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Whakanohohia nga paatene ina he raarangi taakaro, whakaatuhia tonu, huna "
+"tonu ranei"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Te maha o nga hēkona ki te peke ki nga paatene me nga paatete pere"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Whakaatuhia nga paatene o mua me te whai ake ka whai oranga"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Tono ki te whakarere i te whakawātea me te mutunga o ngā wāhanga"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Whakatūnga i nga upoko i runga i te pae whakamua"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Whakaaturia nga anga ataata i runga ake i te pae whakamua"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Whiriwhiria i runga i te ataata ki te huri i te tūranga whakaata, rōrahi me "
+"te marama"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Whakauruhia nga taitara i te wa e waatea ana"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Nga reo taitara e manakohia ana"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr ""
+"Te pupuri, te whakarereke, te tango ranei i te whakatakotoranga taitara "
+"taketake"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Te whānau reta taitara. Tukua he kore hei whakamahi i te reta taunoa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Te rahi o nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Ko te tae o nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Ngā kupu hauraro — Taekaha"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Ngā kupu hauraro — Tītaha"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Te wehewehe i waenga i nga reta i roto i nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Te whanui o te whakarāpopototanga o nga reta taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Te tae o te raina o nga reta taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Te tawhiti o te atarangi i muri i nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Ko te tae atarangi o nga taitara, ka tiimata me te opacity"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Whakaahuahia he pouaka pouri i muri i nga taitara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Ko te tae papamuri o nga taitara, ka tiimata me te opacity"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr ""
+"Whakatūwhera kōnae i roto i te matapihi hou, ina e tākaro ana he ataata"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Whakaora i te whakairo whakaahua, tae me te whakatakotoranga whakatikatika o"
+" ia ataata"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Whakatuwherahia nga ataata mai i te hui o mua ka tiimata te tono"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Te pāwhiri i te ataata e kore e mahi i tetahi mea, ka mutu ranei, ka tīmata "
+"anō te tākaro"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Te pāwhiri matau i te ataata ka whakatuwhera i te tahua, whakamutu i te "
+"tākaro ranei e kore e mahi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Te teitei o nga ataata ipurangi, te whakataunga mata, te kounga pai ranei"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Ngā reo tangi e manakohia ana"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr ""
+"Te whakaiti i te rerekētanga i waenganui i ngā whakaaturanga puku me ngā "
+"whakaaturanga nui"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr ""
+"Whakaritehia te marama o nga kaitirotiro o waho ma te whakamahi i te ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Whakamahia te kāri whakairoiro hei whakakore i te ataata"
+
+#: bioscope/main.py
 msgid "Playing a video"
-msgstr ""
+msgstr "Te tākaro i tētahi ataata"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
-msgstr ""
+msgstr "Taitara tē mōhiotia"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Wāhanga {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Tīpoka i te whakarāpopototanga"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Tīpoka i te kupu whakataki"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Te wāhanga panuku"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Tīpoka i ngā mihi whakamutunga"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr ""
+"Arlewatyerre Tuhoro-Bell <aidan@ursa.nz>\n"
+"Te Rōpū Whakamāori GNOME https://gitlab.gnome.org/Teams/Translation/mi"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Whakatūwhera URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr ""
+"He hononga ki tētahi kōnae ataata, ki tētahi whārangi tukutuku rānei e whai "
+"ana i tētahi ataata."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Whakakore"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Whakatuwhera"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Whakaahua mata kua tiakina"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Whakaatu i Ngā Kōnae"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Kaore e taea te penapena i te pikitia mata"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Nga taipitopito kua kapehia"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Ngana Anō"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Whakatuwherahia tētahi atu ataata…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Tārua ngā taipitopito hangarau"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — Ka taea te kino, te ngaro, te hōputu kore tautoko ranei o te kōnae."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Tāuta kōtēke…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Me pēhea te tāuta i ngā codec"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Ko te codec e hiahiatia ana: {}. Whakatūwherahia te tono i muri i te "
+"tāuta i te codec (Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Tīmata i te tākaro inaianei"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Tāpiri ki te rārangi purei"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Tāpiri kupu hauraro"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Kaore e taea te pānui i nga kōnae kua tohua"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Kāore he ataata i tēnei kōpaki"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr ""
+"Whakatūwhera i te ataata tuatahi, a ka herea te subtitles ki runga ki reira"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Ko te mono"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Te whakaata"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Te oro a tawhio noa"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Te oro a tawhio noa"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} ngā awa"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Ngā mōhiohio pāpāho"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "KŌNAE"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Ingoa"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Wāhi"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Roanga"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Rahi"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Te whakatakotoranga o te ipu"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Ataata"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Ariari"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Ko te Codec"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Te tere o te anga"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Ko te utu"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Tae"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Wetewaehere"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Ngā taputapu ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Pūmanawa"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Oro"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Ngā awa"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Te utu tauira"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Oro"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Ngā kupu hauraro"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Ngā upoko"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Whakaahua"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_Tukurua mai i konei"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_Tukurua ki konei"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Whakamutua te tukurua"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Te tere"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Whakahokia ngā hu_ringa katoa ki tēnei ataata"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Whakaroa"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Kaore he oro"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_Tāpirihia he kōnae oro…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "Wet_o"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_Ngā kupu hauraro tuarua"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_Tāpiri kōnae kupu hauraro…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Teitei"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Kāhua…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "Te tohu i runga i te pae whaka_mua"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Aunoa"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Weto"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Whakakiia te matapihi"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_Ōwehenga āhua"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Tapahia"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Zoom"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Huri"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Whakatika i te mata"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Whakatika ki te poutū"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Whakawhiti i te whakaahua"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Tīahoaho"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Taumira"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Te whakakii"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Ko te Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Ko Hue"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Whakamuri {} hēk."
+msgstr[1] "Whakamuri {} hēk."
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Whakamua {} hēk."
+msgstr[1] "Whakamua {} hēk."
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Hoki ki te matapihi matua"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Pikitia i roto i te pikitia"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Kāore he putanga oro e wātea ana"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Kāore he oro. Kāore i tautokohia te hōputu oro ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Tiki kōtēke"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Ko te codec e hiahiatia ana: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Kāore e taea te tākaro i te ataata “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Kia rite tonu te rahi o te matapihi ki te ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Kāore he pae pango ki te kore e whakairihia te matapihi, kia nui ake ranei, "
+"kei te aratau mata tonu"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Ko te whakawhānui e hiahiatia ana PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Te māramatanga o ngā kaitirotiro o waho"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Tāuta…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Ngā pūmanawa e hiahiatia ana ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Kua whakaritea mā te whakamahi ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr ""
+"Kaore e taea te uru atu ki te kaitirotiro. Whakamātauria ki te tīmata anō i "
+"tō rorohiko."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Ngā ataata whakatuwheratanga"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Whakatuwherahia ngā kōnae i roto i ngā matapihi hou"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Ka whakatangihia ana te ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Tāpirihia te kōpaki katoa ki te rārangipāpāho"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr ""
+"Whakatūwhera i te ataata ka tāpiri ano i te tahi atu ataata i roto i te "
+"kōpaki taua"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Ngā ataata i mātakitaki i mua"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Patai ia wa"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Tīmata Anō"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Tīmata i te tīmatanga"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr ""
+"Mena kua neke atu i te meneti koe e matakitaki ana engari kaore i oti te "
+"ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Kia mahara ki ngā tautuhinga mō ia ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Hei tauira, ko te tapahi whakaahua, nga tae me te roa o nga taitara"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Whakatūwhera anō i ngā ataata whakamutunga"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Whakahokia te rārangipāpāho i te wā e tīmata ana te taupānga"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Whakaorangia te hītori whakaata ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Matapihi"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Nga reo e manakohia ana (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Whakaōrite i te kaha oro"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr ""
+"Whakanuia te kaha o te reo puku, me te whakaiti i te nui o nga whakaaturanga"
+" nui"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Ko te whakakahoretanga o te taputapu"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Whakakorehia tēnei kōwhiringa mēnā he hapa tirohanga te ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Te kounga o te ataata ipurangi"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Whakataurite i te whakatauranga mata"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Ko te kounga pai"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Ka tere ake te tākaro o ngā ataata iti ake te kounga"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Whakauruhia nga taitara i roto i nga pikitia mata"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Mouse me te tahua"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Pāwhiri"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Kaua e mahi i tētahi mea"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Whakaatahia, whakatū rānei"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Pāwhiritia e rua ki te whakawhiti ki te aratau mata katoa"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Patohia te ki matau o te kiore"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Whakaaturia Ngā Kōwhiringa"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Ngā kōwhiringa e kitea ana"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Māmā"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Tauwaenga"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Arā Atu Anō"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "I roto i te tahua kōwhiringa tākaro"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Whiriwhiria te ataata"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Whiriwhiria te maramataka ki te huri i te tūranga whakatakoto. Whiriwhiria i"
+" te poutū ki te whakatika i te rōrahi, te marama rānei i te hawhe matau o te"
+" ataata."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Ngā pātene"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Nga paatene ki mua me te hoki"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "E huna ana i te wā e whai ana i tētahi rārangipāpāho"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Whakaatu tonu"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Kaua rawa e whakaatu"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Nga paatene o mua me te whai ake"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "E whakaatu ana i te wa e whai ana i te rārangi tākaro"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Pātene ki te peke i te whakauru"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Mo nga waahanga me nga taitara o nga upoko"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Te huri i te tūranga whakaata"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Te wā wā"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr ""
+"Ko nga hēkona ki te peke ma te whakamahi i nga paatene, i nga paato pere "
+"ranei"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Ngā tirohanga ā-roto i runga i te pae whakatutukitanga"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Whakaaturia te anga ataata i raro i te tohu ki te kiore"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Nga upoko i runga i te pae whakamua"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "He kōpae iti i te tīmatanga o ia upoko"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Te tūnga o te matapihi"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"Kei te hiahia a GNOME i tetahi whakawhānui hei pupuri i nga matapihi i "
+"runga, i nga waahi mahi katoa, i te kokonga ranei"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Tāuta i te whakawhānui PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Ka tohaina ki ētahi atu tono mā te whakawhānui PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "I runga ki te maui"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "I runga ki matau"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Kei raro ki te maui"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Kei raro ki matau"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Kei Runga i Ngā Wā Katoa"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "I ngā wāhi mahi katoa"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Ko te kokonga o te mata"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Te tawhiti mai i te pito"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Matapihi Whakaahua-i roto i te Whakaahua"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Whānui"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Whakamahia te rahi matapihi whakamutunga"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Pātene ahunga whakamua ataata"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Pātene Whakaahua i roto i te Whakaahua"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "I te kokonga o te matapihi matua"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Manakohanga"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Ahuwhānui"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Te whakatangi"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Ngā mana whakahaere"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Ngā kupu hauraro"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Ka whakakapihia te rārangi tākaro"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Tāpirihia ki te rārangipāpāho"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Ngā ataata i tāpirihia ki te rārangi tākaro ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Kua tangohia “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Kua whakakorea te rārangi tākaro"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Wete"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Rārangi purei"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Te whakaranu"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Tāpiri ki te rārangi purei…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Ūkui i te rārangi purei"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Tukurua tēnei ataata"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Tukurua te rārangi katoa"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Kaua e tukurua"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Panuku ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} h {} men."
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} men."
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Kua neke ki te tūnga {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "N_uku Whakarunga"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Nuku Whakararo"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Tango"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Ētahi atu kōwhiringa"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Kua kore te whakatangi"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Kei te tākaro tonu"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Tēnei rā"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Inanahi"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Te hītori o te tākaro"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Tahitahi…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Kāore he hītori whakatakoto"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Ka puta ngā ataata e pā ana ki a koe i konei"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Whakakorea mai i te hītori"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} meneti e toe ana"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "He hītori mārama o te tākaro?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "E kore e mukua ngā kōnae ataata."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Tahitahi"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Whakangū"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Te ōrau o te rahi taketake"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Tautuhi anō"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Tuhinga"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Ko te atarangi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Tae o te atarangi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Tautuhi anō i te āhua"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Āhua"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Te whakatakotoranga tuhinga"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Ko te rohe e karapoti ana i ia reta"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Te tae o te mata o te tuhinga"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Papamuri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Whakaatuhia he pouaka hei utu i te atarangi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Tae papamuri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Taekaha"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Tītaha"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Te taenga o nga reta"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Ngā taitara me te whakatakotoranga ake"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Kia mau ki te whakatakotoranga taketake"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Whakamahia taku reta me aku tae"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Tangohia te whakahōputu katoa me te tono i toku ake kāhua"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Ko nga taitara i runga i te whakaahua, pēnei i te hunga kei runga i ngā DVD,"
+" e mau tonu ana ki to ratou ahua taketake"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Reo"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Whakaatu kupu hauraro mēnā e wātea ana"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Whakaaturanga o nga taitara"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Koinei te ahua o nga taitara"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
 #, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Tē mōhiotia, {} ara oro"
 msgstr[1] "Tē mōhiotia, {} ara oro"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr ""
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr ""
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Horekau"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
-msgstr ""
+msgstr "Te reo kāore i te tautuhi"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr ""
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Ngā kupu hauraro — Weto"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Ngā kupu hauraro tuarua — Weto"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Kāore he kupu hauraro"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Ngā kupu hauraro {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Kāore e taea te pānui i tēnei kōnae oro"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Kāore e taea te pānui i tēnei kōnae taitara"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Whakahokia te tākaro i {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Kaua e tukurua"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "te teitei o nga taitara"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "whakakiia te matapihi"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "tapahia"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "whakawhiti i te whakaahua"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "te whakaroa o te oro"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "whakaroa kupu hauraro"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "ōwehenga āhua"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "zoom"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "te hurihanga"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "tīahoaho"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "taumira"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "te whakakii"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "ko te Gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "ko Hue"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Purei"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Tatari"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr ""
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Whakatuwhera Kōpaki"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr ""
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Ngana Anō"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr ""
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr ""
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Tāuta ana…"
-
-#: bioscope/widgets/window.py:842
-#, python-brace-format
-msgid "“{}” codecs are required to play this video"
-msgstr ""
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr ""
-
-#: bioscope/widgets/window.py:851
-#, python-brace-format
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr ""
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr ""
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr ""
-"Arlewatyerre Tuhoro-Bell <aidan@ursa.nz>\n"
-"Te Rōpū Whakamāori GNOME https://gitlab.gnome.org/Teams/Translation/mi"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Kapomata kua tiakina"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Whakaatu i Ngā Kōnae"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Reo"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr ""
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Tukurua"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Huri"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr ""
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Huri ki Mauī"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Huri ki Matau"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
-msgstr ""
+msgstr "Ngā kōwhiringa whakaata"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Ahuwhānui"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Whakaatuhia nga huarahi poto"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
-msgstr ""
+msgstr "Whakatuwherahia te ataata"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr ""
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Hopu kapomata"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Matapihi Hōu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Kati Matapihi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Whakamutu"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Kahaoro"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
-msgstr ""
+msgstr "Whakanuia te rōrahi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
-msgstr ""
+msgstr "Te whakaiti i te rahinga"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Whakangū/Whakaoro"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Tiro"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
-msgstr ""
+msgstr "Whakawhiti i te mata katoa"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
-msgstr ""
+msgstr "Te putanga mata katoa"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr ""
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
-msgstr ""
+msgstr "Te tākaro/te whakamutu"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr ""
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Whakamuri"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr ""
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Whakamua"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr ""
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Whakaitihia te tere whakatakoto"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Whakanuia te tere whakatangi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Whakaahua ataata o mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Ko te kōpae ataata e whai ake nei"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Tukurua tētahi wāhanga"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Tīpoka i te kupu whakataki / Tīpoka i ngā mihi whakamutunga"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Wāhanga o mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Wāhanga e whai ake nei"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Whakaatu i te rārangi purei"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Pikitia o mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Te ataata e whai ake nei"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Whakakore i te huringa whakamutunga ki te rārangi tākaro"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Whakawhitihia te ataata ki runga, ki raro rānei"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Tangohia te ataata"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Audio me ngā taitara"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Ara oro panuku"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Ara oro o mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Whakaatuhia, hunahia ranei nga taitara"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Whakaaturia nga taitara i mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Whakaatuhia nga taitara i muri mai"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Ngā kupu hauraro panuku"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Ngā kupu hauraro o mua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Huri i ngā kupu hauraro tuarua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Whakaahua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Topa mai"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Topa atu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Whakatika anō"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Te whakaiti i te rerekētanga"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Whakanuia te tautohe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Te whakaiti i te marama"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Whakanuia te marama"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Te whakaiti i te gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Whakanuia te gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Te whakaiti i te mātao tae"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Whakapai ake i te matotoru o nga tae"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Whakangū"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "Matapihi _Hōu"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Whakatuwhera…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "_Whakaatu i ngā Kōnae"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Whakatuwhera Kōpaki…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Whakatūwhera _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "Te _hītori o te tākaro"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Tāpiri ki te rārangi purei…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_Whakaatu i Ngā Kōnae"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "Ngā mōh_iohio pāpāho"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Pikitia i roto i te pikitia"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "_Hopu Kapomata"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "Ngā Pokatata _Papapātuhi"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr ""
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Manakohanga"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr ""
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_Mō Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Tahua Matua"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr ""
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
-msgstr ""
+msgstr "Tuhia me te tuku i nga ataata ki konei"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Whakatuwhera…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
-msgstr ""
+msgstr "Kāore e taea te tākaro i te ataata"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr ""
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Kei te ngaro te kōtēke"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
-msgstr ""
+msgstr "Whakamahia te roa / toenga"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Tīmata Anō"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Tāpirihia he kōnae oro"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr ""
+#~ msgid "The GNOME Project"
+#~ msgstr "Te Kaupapa GNOME"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Ataata"
+#~ msgid "None"
+#~ msgstr "Horekau"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr ""
+#~ msgid "Installing…"
+#~ msgstr "Tāuta ana…"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Kapomata kua tiakina"
+
+#~ msgid "_Language"
+#~ msgstr "_Reo"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Tukurua"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Huri ki Mauī"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Huri ki Matau"
+
+#~ msgid "Show in _Files"
+#~ msgstr "_Whakaatu i ngā Kōnae"
+
+#~ msgid "Open…"
+#~ msgstr "Whakatuwhera…"

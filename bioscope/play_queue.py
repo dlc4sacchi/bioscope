@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 from gi.repository import Gio, GLib, GObject
 
 from bioscope.titles import clean_title, is_episode
+from bioscope.util.signals import signal
 
 
 class QueueEntry(GObject.Object):
@@ -59,7 +60,7 @@ class PlayQueue(GObject.Object):
 
     __gtype_name__ = "PlayQueue"
 
-    changed = GObject.Signal(name="changed")
+    changed = signal("changed")
 
     def __init__(self) -> None:
         super().__init__()

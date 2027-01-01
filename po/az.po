@@ -2,12 +2,13 @@
 # Copyright (C) 2026 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Ramal Rəhimov <jhoaluman@gmail.com>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-09-20 23:30+0400\n"
 "Last-Translator: Ramal Rəhimov <jhoaluman@gmail.com>\n"
 "Language-Team: Azerbaijani <contact@azelinux.com>\n"
@@ -18,330 +19,1891 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Google Antigravity / Gtranslator\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Video Pleyer"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Videoları oynadın"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Film;Klip;Pleyer;Oynadıcı;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Yeni Pəncərə"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Videoları asanlıqla izləyin"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Fikriniz yayınmadan izləyin"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward"
-" viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Sevimli filmlərinizi və video fayllarınızı çətinlik çəkmədən oynadın. Video "
-"Pleyer, izlədiyiniz zaman ekrandan itən sadə oynatma idarəetmələri, tam "
-"ekran, tənzimlənən oynatma sürəti, çoxlu dil və altyazı izləri, və ekran "
-"görüntüləri təklif edir — rahat izləmə təcrübəsi üçün lazım olan hər şey."
+"Bioscope — Reklama nəzarətləri video izlədiyiniz zaman avtomatik olaraq "
+"gizlənir. Video çərçivəsini və fəslini əvvəlcədən görmək üçün göstərici "
+"progress çubuğundan keçirin. Oyun siyahısına bütün bölümlər qovşusunu əlavə "
+"edin və dayandığınız yerdən bir film izləməyə davam edin."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "GNOME Layihəsi"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"İşləyərkən kiçik bir pəncərədən videoya baxa bilərsiniz. Bir anda iki dildə "
+"altyazılar göstərin və ya videoya bir link qoyun. Orijinal fayl "
+"dəyişdirmədən parlaqlığı, fırlanma və sinxronizasiyanı tənzimləyə "
+"bilərsiniz."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Tətbiq video oynadır"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Bu beta versiyadır. Bu tətbiq müstəqil olaraq inkişaf etdirilmiş "
+"və GNOME video player Showtime əsasında hazırlanmışdır."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope iştirakçıları"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Sadə idarəetmə ilə bir film izləyin ki, avtomatik olaraq yox olur"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"Yeni mövqeyə atlamazdan əvvəl video çərçivəsini və fəslini əvvəlcədən "
+"izləyin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr ""
+"Playlistə bütün bir qovluq əlavə edin və videoların sırasını dəyişdirin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Bir anda iki dildə altyazılar göstərin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Altyazıların görünüşünü seçin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Videonu kiçik bir pəncərədən izləməyə davam edin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Yerli videoları və onlayn axınları oynatın. Təqdimat çubuğunda preview "
+"kadrları və son mövqeyindən oynama davam. İlk versiya həmçinin şəkil şəklini"
+" və iki altyazma parçalarını dəstəkləyir."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Son vaxt mövqeyində nəyin göstəriləcəyi"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "Məs., videonun ümumi müddəti və ya qalan vaxt"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Görünən oynatma nəzarətləri"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Sadə, Orta, Qabaqcıl"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Artıq izlədiyiniz videoları necə açmaq olar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Reklamı davam etdirmək, həmişə davam etdirmək və ya başdan başlamaq üçün "
+"soruşun"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Yerli videoları son fayllar siyahısına əlavə edin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Qalan videoları oynatma siyahısına əlavə edin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Yalnız bir video açıldıqda"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Altyazıları ekran görüntülərində göstərin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "0-dan 1-dək həcmi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Video pəncərəsinin görünüş nisbətini saxlayın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Pencerənin görünüş nisbətini qorumaq üçün GNOME uzantısı tələb olunur"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Şəkildə şəkil düyməsini göstərin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Təqdimat çubuğunun şəkil şəklində göstərilməsi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "16:9 videonun genişliyi şəkil şəklində"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Müxtəlif nisbətli videolar eyni sahəni əhatə edir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Düğmələri nə vaxt qabağa və ya geri atlamaq üçün göstərmək lazımdır"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Çıxış siyahısı olan zaman düymələri gizlədirin, həmişə onları göstərin və ya"
+" həmişə gizlətsin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Düğmələr və ok düymələri ilə qaçmaq üçün saniyələrin sayı"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Çıxış siyahısı olduqda əvvəlki və növbəti düymələri göstərin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Səslərin giriş və son kreditlərini qaçırmaq təklifini"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Təqdimat çubuğunda fəsilləri qeyd edin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Video çərçivələrini inkişaf çubuğunun üstündə göstərin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Reklama mövqeyi, həcmi və parlaqlığını dəyişdirmək üçün videonu keçirin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Mövcud olduğu zaman altyazılar aktivləşdirin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Seçilən altyazma dilləri"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr ""
+"Əvvəlki alt başlıq formatlaşdırılmasını saxlamaq, ləğv etmək və ya çıxarmaq"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Əlyazmalar ailəsi. Varsayılan fontdan istifadə etmək üçün boş buraxın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Başlıq ölçüsü"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Altyazma rəngləri"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Altyazılar — Qalın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Altyazılar — Kursiv"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Mətnlər arasındakı məsafə"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Əlyazmanın xətti genişliyi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Alt başlıq hərflərinin xətti rəngi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Əlyazmalar arxasında kölgənin məsafəsi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Əlyazmanın kölgə rəngi, qeyri-təmizlikdən başlayaraq"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Altyazılar arxasında qaranlıq bir kutu çəkin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Əlyazmanın fon rəngi, qeyri-pərvərlikdən başlayaraq"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Video oynayarkən yeni bir pəncərədə fayllar açın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Hər videonun görüntünün kəsilməsi, rəngləri və sinxronizasiya parametrlərini"
+" bərpa etmək"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Tətbiq başlayanda əvvəlki seansdan videoları açın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Videoya tıklamaq heç bir şey etmir və ya durur və oynatma davam etdirir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Sağ tıklayarkən video menyu açılır, oynatma dayandırılır və ya heç bir şey "
+"edilmir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Onlayn videoların maksimum hündürlüyü, ekran həlli və ya ən yaxşı keyfiyyət"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Seçilən səs dilləri"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Səssiz və gürültülü səhnələr arasındakı səs-küylərin fərqini azaldın"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ddcutil istifadə edərək xarici monitorların parlaqlığını tənzimləyin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Videoyu şifrələşdirmək üçün grafik kartdan istifadə edin"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Video oynadılır"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Naməlum Başlıq"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "{}-ci fəsil"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Xülasəni keç"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Girişi keç"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Növbəti bölüm"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Son titrləri keç"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Ramal Rəhimov <jhoaluman@gmail.com>"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL aç"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Video faylına və ya videonu ehtiva edən veb səhifəyə bir bağlantı."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Ləğv et"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Aç"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Qeyd olunmuş ekran görüntüsü"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Fayllarda Göstər"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Ekran görüntüsünü saxlamaq mümkün deyil"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Təfərrüatlar kopyalandı"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Yenidən Cəhd Et"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Başqa bir video açın…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Texniki Təfərrüatları Kopyala"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — Fayl pozulmuş, itkin düşmüş və ya dəstəklənməyən formatda ola bilər."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Video kodekləri quraşdırmaq…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Kodekləri necə quraşdırmaq olar"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Lazımlı kodek: {}. Kodek quraşdırıldıqdan sonra tətbiqi yenidən açın "
+"(Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "İndi oynatmağa başlayın"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Növbəyə əlavə et"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Altyazı əlavə et"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Seçilmiş faylları oxumaq mümkün deyil"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Bu qovşunda video yoxdur"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Əvvəlcə bir video açın və sonra altyazıları çəkin"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Tək"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "İkili"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Çoxkanallı"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Çoxkanallı"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} kanallar"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Media məlumatları"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "FAYL"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Ad"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Məkan"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Müddət"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Ölçü"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Konteyner"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Video"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Ölçü imkanı"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Kodek"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Kadr sürəti"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitrate"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Rəng"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Dekodlaşdırma"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Hardver ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Proqram təminatı"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Səs"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Kanallar"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Nümunə sürəti"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Səs"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Altyazılar"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Fəsillər"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Şəkil"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "Buradan təkrar_la"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "Buraya qədər təkrar_la"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Təkrarı dayandır"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Sürət"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Bu videoda bütün dəyişikliklə_ri yenidən qur"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Gecikmə"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Səs Yoxdur"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Bir audio _fayl əlavə edin…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Bağlı"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_İkinci altyazı"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "Alt başlıq _fayl əlavə edin…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Hündürlük"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Tərz…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "Təqdi_mat çubuğunda işarə"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Avtomatik"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Bağlı"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Pencerəni doldurun"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "Tərəflərin ni_sbəti"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Kəs"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Miqyas"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Döndər"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Yüngül çevirin"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Düz çevir"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Çevir"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Parlaqlıq"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Doymuşluq"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Qamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Çalar"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Geri {} san"
+msgstr[1] "Geri {} san"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "İrəli {} san"
+msgstr[1] "İrəli {} san"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Əsas pəncərəyə qayıt"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Şəkil içində şəkil"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Heç bir səs çıxışı yoxdur"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Heç bir səs yoxdur. Dəstəksiz audio formatı ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Video kodekləri alın"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Lazımlı kodek: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Video oynamaq mümkün deyil “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Pəncərəni video ilə eyni nisbətdə saxlayın"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Pencerənin qablaşdırılması, maksimumlaşdırılması və ya tam ekran rejimində "
+"olmadığı təqdirdə qara çubuqlar yoxdur"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Lazımlı uzantı PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Xarici monitorların parlaqlığı"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Quraşdır…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Ehtiyaclı proqram təminatı ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ddcutil ilə tənzimlənir"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr ""
+"Monitərə daxil ola bilmirəm, kompüterinizi yenidən başlatmağa çalışın."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Açılış videoları"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Yeni pəncərələrdə fayllar açın"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Bir video artıq oynayarkən"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Bütün qovluğu növbəyə əlavə et"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Bir video açmaq eyni qovşaqda digər videoları da əlavə edir"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Əvvəllər baxılan videolar"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Hər dəfə soruşun"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Davam etdir"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Yenidən Başlat"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Əgər bir dəqiqədən çox izləmisinizsə, lakin videonu bitirməmisinizsə"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Hər video üçün parametrləri xatırlayın"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Məsələn, şəkil kəsilməsi, rənglər və alt başlıqların gecikməsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Son videoları yenidən açın"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Tətbiq başlandıqdan sonra oynatma siyahısını bərpa edin"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Video oynatma tarixini saxlayın"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Pəncərə"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Seçilən dillər (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Səs səviyyəsini bərabərləşdir"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr ""
+"Sakin danışıqların həcminin artmasını və səsli səhnələrin azaldılmasını "
+"təmin edin"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Hardver dekodlaşdırması"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Videonun görmə çatışmazlığı varsa bu seçimi söndürün"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Onlayn video keyfiyyəti"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Ekran qətnaməsini uyğunlaşdırın"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Ən yaxşı"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Daha aşağı keyfiyyətli videolar daha sürətli oynanmağa başlayır"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Ekran şəkillərində altyazılar daxil edin"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Masa və menyü"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Klik"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Heç nə etmə"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Çıxmaq və ya durmaq"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Tam ekran rejiminə keçmək üçün iki dəfə vurun"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Sağ fare tıklayın"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Göstərmə seçimləri"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Görünən variantlar"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Sadə"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Orta"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Qabaqcıl"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "Çıxış seçimləri menyusunda"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Videonu keçirin"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Çıxış mövqeyini dəyişdirmək üçün üfüqi sürüşün. Videonun sağ hissəsindəki "
+"səs və ya parlaqlığı düzəltmək üçün dikey sürüşün."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Düğmələr"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Ön və geri düymələr"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Çıxış siyahısı olduqda gizlən"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Həmişə göstər"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Heç vaxt göstərmə"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Əvvəlki və növbəti düymələr"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Çıxış siyahısı olduqda göstərilir"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Girişdən keçmək üçün düymə"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Bölmələrin başlıqları olan epizodlar üçün"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "İndirmə mövqeyini dəyişdirmək"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Vaxt aralığı"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Düğmələr və ya ox düymələri ilə qaçmaq üçün saniyələr"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Əvvəlki göstəricilər"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Video çərçivəsini siçan göstəricisi altında göstər"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Təqdimat çubuğunda olan fəsillər"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Hər fəslin əvvəlində kiçik bir boşluq"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Pencerənin mövqeyi"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME-un pəncərələri yuxarıda, bütün iş yerlərində və ya bir küncdə saxlamaq"
+" üçün uzantı lazımdır"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Genişləməni quraşdır PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Genişləmə vasitəsilə digər tətbiqlərlə paylaşılan PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Solda yuxarı"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Sağdan yuxarı"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Solun alt hissəsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Aşağı sağda"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Həmişə üstdə"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Bütün iş yerlərində"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Ekran köşəsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Çərçivədən məsafə"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Şəkil-şəkil pəncərəsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "En"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Son pəncərə ölçüsünü istifadə edin"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Proqres çubuğu"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Şəkildə şəkil düyməsi"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "Baş pəncərə köşəsində"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Tərcihlər"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Ümumi"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Oynatma"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Nəzarətlər"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Altyazılar"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Playlist əvəz edilmişdir"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Çıxış siyahısına əlavə edildi"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Çıxış siyahısına əlavə videolar ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Çıxılmış “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Çıxış siyahısı təmizləndi"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Geri al"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Növbə"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Şüşə"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Növbəyə əlavə et…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Növbəni təmizlə"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Bu videonu təkrarla"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Bütün növbəni təkrarla"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Təkrarı söndür"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Növbəti ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} saat {} dəq"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} dəq"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "{}-cü mövqeyə köçürülmüşdür"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Yuxarı daşı"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Aşağı daşı"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Sil"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Daha çox seçim"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Playback uğursuz oldu"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Hazırda oynayır"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Bu gün"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Dünən"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Baxış tarixçəsi"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Təmizlə…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Çıxış tarixi yoxdur"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Çıxdığınız videolar burada görünür"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Tarixdən çıxar"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} dəqiqə qalır"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Məlumatlar?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Video faylları silinməyəcək."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Təmizlə"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Səssiz"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Əvvəlki ölçünün yüzdə"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Yazı Növü"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Gölgə"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "kölgə rəngi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Görünüşü sıfırla"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Görünüş"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Mətn tərtibatı"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Hər hərf ətrafında sərhəd"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Mətn xətti rəngləri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Arxa fon"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Gölgə əvəzinə bir qutu göstərin"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Arxaplan rəngi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Qalın"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Kursiv"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Məktublar arası"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Öz formatı olan altyazılar"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Orijinal formatlaşdırılmasını saxlayın"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Mənim font və rənglərimdən istifadə edin"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Bütün formatlaşdırma çıxarın və öz üslubumu tətbiq edin"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"DVD-lərdəki kimi şəkillərə əsaslanan altyazılar həmişə orijinal "
+"görünüşlərini saxlayır"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Dil"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Altyazılar varsa göstər"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Başlıq preview"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Altyazılar belə olacaq"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Müəyyən edilməmiş, {} Kanal"
 msgstr[1] "Müəyyən edilməmiş, {} Kanal"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Müəyyən edilməmiş"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Səs Yoxdur"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Heç biri"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Müəyyən edilməmiş Dil"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "Altyazı Faylı Əlavə Et…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Altyazılar — Bağlı"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "İkinci altyazı — Bağlı"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Altyazı yoxdur"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Altyazılar {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Bu audio fayl oxumaq mümkün deyil"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Başlıq faylını oxumaq mümkün deyil"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "{} vaxtından təkrarla"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Təkrarı söndür"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "başlıq hündürlüyü"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "pencerəni doldurun"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "kəs"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "çevir"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "audio gecikməsi"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "altyazı gecikməsi"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "tərəflərin nisbəti"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "miqyas"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "rotasiya"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "parlaqlıq"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "kontrast"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "doymuşluq"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "qamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "çalar"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Oynat"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Fasilə ver"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "Təfərrüatlar kopyalandı"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Qovluğu aç"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "Texniki Təfərrüatları Kopyala"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Yenidən Cəhd Et"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "Bu media növü üçün heç bir qoşma yoxdur"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "Tələb olunan qoşmanı quraşdırmaq mümkün olmadı"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Quraşdırılır…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "Bu videonu oynatmaq üçün “{}” kodekləri tələb olunur"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "Qoşmanı Quraşdır"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "Bu videonu oynatmaq üçün tələb olunan “{}” kodekləri tapılmadı"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "Hər Halda Cəhd Et"
-
-#. Translators: Replace this with your name for it to show up in the about
-#. dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "Ramal Rəhimov <jhoaluman@gmail.com>"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Ekran görüntüsü çəkildi"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Fayllarda Göstər"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Dil"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Altyazılar"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Təkrarla"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Döndər"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Oynatma Sürəti"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Sola Döndər"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Sağa Döndər"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Oynatma Seçimləri"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Ümumi"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Qısayolları Göstər"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Videonu Aç"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Video Seçimləri"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Ekran Görüntüsü Çək"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Yeni Pəncərə"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Pəncərəni Bağla"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Çıx"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Səs Səviyyəsi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Səsi Artır"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Səsi Azalt"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Səsi Bağla/Aç"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Görünüş"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Tam Ekranı Dəyiş"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Tam Ekrandan Çıx"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Oynatma"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Oynat/Fasilə ver"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "10 Saniyə Geri Get"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Geri"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "10 Saniyə İrəli Get"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "İrəli"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Səs Səviyyəsini Tənzimlə"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Çıxış sürətini azaldın"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Çıxış sürətini artırın"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Əvvəlki video kadr"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Növbəti video çərçivəsi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Hissəni təkrarla"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Girişi keç / Son titrləri keç"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Əvvəlki fəsil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Növbəti fəsil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Növbəni göstər"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Əvvəlki video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Növbəti video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Playlist-də son dəyişiklikləri ləğv etmək"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Videoyu yuxarı və ya aşağı hərəkət etdirin"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Videonu çıxarın"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Audio və altyazılar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Növbəti səs cığırı"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Əvvəlki səs cığırı"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Altyazıları göstər və ya gizlədir"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Altyazılar göstər"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Altyazılar daha sonra göstərilsin"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Növbəti altyazı"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Əvvəlki altyazı"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "İkinci altyazını dəyiş"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Şəkil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Miqyası sıfırla"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Kontrastın azalması"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Kontrastı artırın"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Parlaklığı azaltmaq"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Parlaklığı artırın"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Gamma azaldılması"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Gamma artım"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Rəng saturasiyasını azaldın"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Rəng saturasiyasını artırın"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Səssiz"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_Yeni Pəncərə"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Aç…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "_Fayllarda Göstər"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Qovluğu aç…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL aç…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Baxış tarixçəsi"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Növbəyə əlavə et…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Fay_llarda Göstər"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "Med_ia məlumatları"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Şəkil içində şəkil"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "Ekran _Görüntüsü Çək"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Klaviatura Qısayolları"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "Video Pleyer _Haqqında"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Tərcihlər"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Oynatmaq üçün Videonu Bura Atın"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "H_aqqında Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Əsas Menyu"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Videoları İzləyin"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Videoları sürükləyib bura atın"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Aç…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Video Oynadıla Bilmədi"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Çatışmayan Qoşma"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Kodek çatışmır"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Müddət/Qalan Vaxtı Dəyiş"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Davam etdir"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Bir audio fayl əlavə edin"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Yenidən Başlat"
+#~ msgid "Video Player"
+#~ msgstr "Video Pleyer"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Video"
+#~ msgid "Watch without distraction"
+#~ msgstr "Fikriniz yayınmadan izləyin"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "Altyazılar"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Sevimli filmlərinizi və video fayllarınızı çətinlik çəkmədən oynadın. Video "
+#~ "Pleyer, izlədiyiniz zaman ekrandan itən sadə oynatma idarəetmələri, tam "
+#~ "ekran, tənzimlənən oynatma sürəti, çoxlu dil və altyazı izləri, və ekran "
+#~ "görüntüləri təklif edir — rahat izləmə təcrübəsi üçün lazım olan hər şey."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "GNOME Layihəsi"
+
+#~ msgid "The app playing a video"
+#~ msgstr "Tətbiq video oynadır"
+
+#~ msgid "Undetermined"
+#~ msgstr "Müəyyən edilməmiş"
+
+#~ msgid "None"
+#~ msgstr "Heç biri"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Altyazı Faylı Əlavə Et…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Bu media növü üçün heç bir qoşma yoxdur"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Tələb olunan qoşmanı quraşdırmaq mümkün olmadı"
+
+#~ msgid "Installing…"
+#~ msgstr "Quraşdırılır…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "Bu videonu oynatmaq üçün “{}” kodekləri tələb olunur"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Qoşmanı Quraşdır"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "Bu videonu oynatmaq üçün tələb olunan “{}” kodekləri tapılmadı"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Hər Halda Cəhd Et"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Ekran görüntüsü çəkildi"
+
+#~ msgid "_Language"
+#~ msgstr "_Dil"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Təkrarla"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Oynatma Sürəti"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Sola Döndər"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Sağa Döndər"
+
+#~ msgid "Video Options"
+#~ msgstr "Video Seçimləri"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "10 Saniyə Geri Get"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "10 Saniyə İrəli Get"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Səs Səviyyəsini Tənzimlə"
+
+#~ msgid "Show in _Files"
+#~ msgstr "_Fayllarda Göstər"
+
+#~ msgid "_About Video Player"
+#~ msgstr "Video Pleyer _Haqqında"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Oynatmaq üçün Videonu Bura Atın"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Videoları İzləyin"
+
+#~ msgid "Open…"
+#~ msgstr "Aç…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Çatışmayan Qoşma"

@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Keep audio, timestamps and transport controls in sync with playback."""
 
 from gettext import ngettext
 from typing import TYPE_CHECKING
@@ -70,6 +71,8 @@ def update_buttons(window: "Window") -> None:
 
 
 class Audio:
+    """Synchronize rate, volume and mute with the current player."""
+
     def __init__(self, window: "Window") -> None:
         self.play = window.play
         self.playback_state = window.playback_state
@@ -96,7 +99,7 @@ class Audio:
 
         def check() -> None:
             self._checked_sound = True
-            if self.play and self.play.get_option("current-ao") == "null":
+            if self.play.get_option("current-ao") == "null":
                 self._sound_warning = self._toast(_("No sound output available"))
 
         self._sound_source.ensure_timeout(1500, check)
@@ -104,14 +107,13 @@ class Audio:
     def teardown(self) -> None:
         self.reset()
         self.volume_source.remove()
-        self.play = None
 
     def set_rate(self, rate: float) -> None:
         """Set the playback rate."""
         if rate == self.playback_state.rate:
             return
 
-        self.play.props.rate = self.playback_state.set_rate(rate)
+        self.play.rate = self.playback_state.set_rate(rate)
 
     def step_rate(self, step: int) -> None:
         self.set_rate(self.playback_state.get_next_step_rate(step))
@@ -132,30 +134,34 @@ class Audio:
 
     def _show_volume(self) -> None:
         self.level_osd.show_level(
-            self.sound_options.menu_button.get_icon_name(), self.level
+            self.sound_options.menu_button.get_icon_name()
+            or "audio-volume-muted-symbolic",
+            self.level,
         )
 
     def toggle_mute(self) -> None:
         self.playback_state.toggle_mute()
         self._show_volume()
 
-    def on_volume_changed(self, _obj, vol: float) -> None:
+    def on_volume_changed(self, _obj: object, vol: float) -> None:
         if self.playback_state.volume == vol:
             return
 
         self.playback_state.volume = vol
         self.sound_options.adjustment.props.value = vol
-        self.volume_source.add_timeout(
-            500,
-            lambda: state_settings.set_double("volume", round(vol, 2)),
-        )
 
-    def on_mute_changed(self, *_args) -> None:
-        if self.play:
-            self.play.props.mute = self.playback_state.mute
+        def save_volume() -> None:
+            state_settings.set_double("volume", round(vol, 2))
+
+        self.volume_source.add_timeout(500, save_volume)
+
+    def on_mute_changed(self, *_args: object) -> None:
+        self.play.mute = self.playback_state.mute
 
 
 class Timestamps:
+    """Render the current position and the selected end-time format."""
+
     def __init__(self, window: "Window") -> None:
         self.playback_state = window.playback_state
         self.position_label = window.position_label
@@ -163,22 +169,20 @@ class Timestamps:
         self.seek_scale = window.seek_scale
         self.chapter_controls = window.chapter_controls
 
-    def on_end_timestamp_type_changed(self, *_args) -> None:
+    def on_end_timestamp_type_changed(self, *_args: object) -> None:
         bioscope.end_timestamp_type = state_settings.get_enum("end-timestamp-type")
         self.set_end_timestamp_label(
             self.playback_state.position, self.playback_state.get_duration()
         )
 
     def set_end_timestamp_label(self, pos: int, dur: int | None) -> None:
-        match bioscope.end_timestamp_type:
-            case 0:  # Duration
-                self.end_timestamp_button.props.label = (
-                    nanoseconds_to_timestamp(dur) if dur is not None else ""
-                )
-            case 1:  # Remaining
-                self.end_timestamp_button.props.label = (
-                    "-" + nanoseconds_to_timestamp(dur - pos) if dur is not None else ""
-                )
+        label = ""
+        if dur is not None:
+            if bioscope.end_timestamp_type == 1:
+                label = "-" + nanoseconds_to_timestamp(dur - pos)
+            else:
+                label = nanoseconds_to_timestamp(dur)
+        self.end_timestamp_button.props.label = label
 
     def show_time(self, pos: int) -> None:
         """Show a position, and the chapter it is in."""

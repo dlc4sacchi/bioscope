@@ -12,7 +12,7 @@ from gi.repository import Gio, GLib
 APP_ID = "@APP_ID@"
 VERSION = "@VERSION@"
 PREFIX = "@PREFIX@"
-PROFILE = "@PROFILE@"
+PROFILE: str = "@PROFILE@"
 
 system = platform.system()
 

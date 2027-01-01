@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Map playback positions to chapters, timeline marks and skip actions."""
 
 from bisect import bisect_right
 from collections.abc import Iterable
@@ -17,6 +18,8 @@ OUTRO_KEYWORDS = ("outro", "ending", "credits")
 
 
 class Chapters:
+    """Track chapter boundaries and offer skips for named segments."""
+
     def __init__(self, window: "Window") -> None:
         self._window = window
         self.playback_state = window.playback_state
@@ -35,7 +38,9 @@ class Chapters:
             )
             self.update_skip_button()
 
-    def on_chapters_updated(self, _obj, chapters) -> None:
+    def on_chapters_updated(
+        self, _obj: object, chapters: Iterable[Chapter] | None
+    ) -> None:
         self.set_chapters(chapters or ())
 
     def set_chapters(self, chapters: Iterable[Chapter]) -> None:

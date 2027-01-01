@@ -3,12 +3,13 @@
 # This file is distributed under the same license as the bioscope package.
 # Andika Triwidada <atriwidada@gnome.org>,  2025.
 # Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-11-08 14:04+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-11-11 13:58+0000\n"
 "Last-Translator: Herpiko Dwi Aguno <herpiko@gmail.com>\n"
 "Language-Team: Indonesian <Indonesian>\n"
@@ -19,335 +20,1889 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: pelokalan.blankon.id\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Pemutar Video"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Memutar video"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Film;Klip;Pemutar;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Jendela Baru"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Tonton video dengan mudah"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Menonton tanpa gangguan"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a "
-"straightforward viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Putar film dan berkas video favorit Anda tanpa kesulitan. Pemutar Video "
-"memiliki fitur kontrol main sederhana yang memudar saat Anda menonton, layar "
-"penuh, kecepatan pemutaran yang dapat disesuaikan, berbagai bahasa dan trek "
-"subtitle, dan tangkapan layar - semua yang Anda butuhkan untuk pengalaman "
-"menonton yang mudah."
+"Bioscope — Pengendali pemutaran tersembunyi secara otomatis ketika Anda "
+"menonton video. Pindahkan penunjuk ke atas bar kemajuan untuk melihat gambar"
+" dan bab video. Tambahkan seluruh folder episode ke playlist dan terus "
+"menonton film dari tempat Anda berhenti."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "Proyek GNOME"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Anda bisa menonton video di jendela kecil saat bekerja. Tampilkan subtitle "
+"dalam dua bahasa sekaligus atau paste link ke video. Anda dapat menyesuaikan"
+" kecerahan, rotasi dan sinkronisasi tanpa mengubah file asli."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Aplikasi memutar video"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Ini versi beta. Aplikasi ini dikembangkan secara independen dan "
+"didasarkan pada pemutar video GNOME Showtime."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Kontributor — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Menonton film dengan kontrol sederhana yang hilang secara otomatis"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "Periksa frame video dan bab sebelum melompat ke posisi baru"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "Tambahkan seluruh folder ke playlist dan ubah urutan video"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Tampilkan subtitle dalam dua bahasa pada saat yang sama"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Pilih tampilan subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Terus menonton video di jendela kecil"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Mainkan video lokal dan streaming online. Pratinjau bingkai pada bar "
+"kemajuan dan melanjutkan pemutaran dari posisi terakhir. Versi pertama juga "
+"mendukung mode gambar dalam gambar dan dua lagu subtitle."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Apa yang harus ditampilkan di posisi stempel waktu akhir"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "Misalnya total durasi video atau banyaknya waktu yang tersisa"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Kontrol pemutaran yang terlihat"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Sederhana, Sedang, Tingkat Lanjut"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Cara membuka video yang sudah Anda tonton"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Tanyakan apakah Anda ingin memutar kembali, selalu melanjutkan, atau mulai "
+"dari awal"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Tambahkan video lokal ke daftar file terbaru"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Tambahkan video lain dalam folder ke daftar puter"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Ketika sebuah video dibuka"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Tampilkan subtitle dalam screenshot"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Volume dari 0 sampai 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Menjaga rasio aspek jendela video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Ekstensi GNOME diperlukan untuk menjaga rasio aspek jendela"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Tampilkan tombol gambar dalam gambar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Tampilkan bar kemajuan dalam mode gambar dalam gambar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Lebar video 16:9 dalam mode gambar dalam gambar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Video dengan proporsi yang berbeda menempati area yang sama"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr ""
+"Kapan untuk menampilkan tombol untuk melompat ke depan atau ke belakang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Sembunyikan tombol ketika ada daftar puter, selalu menampilkan mereka atau "
+"selalu menyembunyikannya"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Jumlah detik untuk melompat dengan tombol dan tombol panah"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Tampilkan tombol sebelumnya dan berikutnya ketika ada daftar puter"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Tawaran untuk melewatkan pengantar dan kredit akhir episode"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Tanda chapter di progress bar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Tampilkan bingkai video di atas bar kemajuan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "Gulung video untuk mengubah posisi, volume dan kecerahan pemutaran"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Mengaktifkan subtitle jika tersedia"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Bahasa subtitle yang disukai"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Menjaga, membatalkan atau menghapus format subtitle asli"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr ""
+"Subtitle font family. Tinggalkan kosong untuk menggunakan default font"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Ukuran subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Warna subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Subtitel — Tebal"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Subtitel — Miring"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Jarak antara huruf dalam subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Lebar garis besar huruf subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Warna garis besar huruf subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Jarak bayangan di balik subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Subtitle warna bayangan, dimulai dengan opacity"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Lukiskan kotak gelap di belakang subtitle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Warna latar belakang subtitle, dimulai dengan opacity"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Buka file di jendela baru saat video sedang diputar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Kembalikan pengaturan pemotongan gambar, warna dan sinkronisasi dari setiap "
+"video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Buka video dari sesi sebelumnya saat aplikasi dimulai"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Mengklik video tidak melakukan apa-apa atau berhenti dan memutar kembali"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Mengklik kanan video membuka menu, menghentikan pemutaran atau tidak "
+"melakukan apa-apa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "Tinggi maksimum video online, resolusi layar atau kualitas terbaik"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Bahasa audio yang disukai"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Mengurangi perbedaan volume antara adegan yang tenang dan keras"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Mengatur kecerahan monitor eksternal menggunakan ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Gunakan kartu grafis untuk mendekodekan video"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Memutar video"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1078
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Judul Tidak Diketahui"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:94
+#: bioscope/widgets/chapters.py
 #, python-brace-format
-msgid "Undetermined, {} Channel"
-msgid_plural "Undetermined, {} Channels"
-msgstr[0] "Tidak ditentukan, {} Kanal"
+msgid "Chapter {}"
+msgstr "Bab {}"
 
-#: bioscope/widgets/options.py:99
-msgid "Undetermined"
-msgstr "Tidak ditentukan"
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Lewati ringkasan"
 
-#: bioscope/widgets/options.py:112
-msgid "No Audio"
-msgstr "Tidak Ada Audio"
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Lewati intro"
 
-#: bioscope/widgets/options.py:117
-msgid "None"
-msgstr "Nihil"
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Episode berikutnya"
 
-#: bioscope/widgets/options.py:125
-msgid "Undetermined Language"
-msgstr "Bahasa Tidak Ditentukan"
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Lewati kredit akhir"
 
-#: bioscope/widgets/options.py:138
-msgid "Add Subtitle File…"
-msgstr "Menambahkan Berkas Subtitel…"
-
-#: bioscope/widgets/window.py:188 bioscope/gtk/window.blp:161
-msgid "Play"
-msgstr "Putar"
-
-#: bioscope/widgets/window.py:188
-msgid "Pause"
-msgstr "Jeda"
-
-#: bioscope/widgets/window.py:765
-msgid "Details copied"
-msgstr "Rincian disalin"
-
-#: bioscope/widgets/window.py:767
-msgid "Copy Technical Details"
-msgstr "Salin Rincian Teknis"
-
-#: bioscope/widgets/window.py:770
-msgid "Try Again"
-msgstr "Coba Lagi"
-
-#: bioscope/widgets/window.py:819
-msgid "No plugin available for this media type"
-msgstr "Tidak ada plugin yang tersedia untuk jenis media ini"
-
-#: bioscope/widgets/window.py:827
-msgid "Unable to install the required plugin"
-msgstr "Tidak dapat memasang plugin yang diperlukan"
-
-#: bioscope/widgets/window.py:834
-msgid "Installing…"
-msgstr "Memasang…"
-
-#: bioscope/widgets/window.py:838
-#, python-brace-format
-msgid "“{}” codecs are required to play this video"
-msgstr "codec \"{}\" diperlukan untuk memutar video ini"
-
-#: bioscope/widgets/window.py:841
-msgid "Install Plugin"
-msgstr "Pasang Plugin"
-
-#: bioscope/widgets/window.py:847
-#, python-brace-format
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr ""
-"Codec \"{}\" yang diperlukan untuk memutar video ini tidak dapat ditemukan"
-
-#: bioscope/widgets/window.py:857
-msgid "Try Anyway"
-msgstr "Coba Saja"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1055
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
 msgid "translator-credits"
 msgstr ""
 "Andika Triwidada <andika@gmail.com>, 2025, 2026.\n"
 "Herpiko Dwi Aguno <herpiko@gmail.com>, 2026."
 
-#: bioscope/widgets/window.py:1112
-msgid "Screenshot captured"
-msgstr "Cuplikan layar ditangkap"
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
 
-#: bioscope/widgets/window.py:1114
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Buka URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Tautan ke file video atau halaman web yang berisi video."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Batal"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Buka"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Screenshot yang disimpan"
+
+#: bioscope/widgets/dialogs.py
 msgid "Show in Files"
 msgstr "Tampilkan dalam Berkas"
 
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Bahasa"
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Tidak dapat menyimpan gambar layar"
 
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Subtitel"
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Rincian disalin"
 
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Ulangi"
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Coba Lagi"
 
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Putar"
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Buka video lain…"
 
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Kecepatan Pemutaran"
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Salin Rincian Teknis"
 
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Putar ke Kiri"
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — File mungkin rusak, hilang atau dalam format yang tidak didukung."
 
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Putar ke Kanan"
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Menginstal codec video…"
 
-#: bioscope/gtk/options.blp:128
-msgid "Playback Options"
-msgstr "Opsi Pemutaran"
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Cara menginstal codec"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Umum"
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Codec yang diperlukan: {}. Buka kembali aplikasi setelah menginstal "
+"codec (Bioscope)."
 
-#: bioscope/gtk/shortcuts-dialog.blp:9
-msgid "Show Shortcuts"
-msgstr "Tampilkan Pintasan"
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Memulai pemutaran sekarang"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
-msgid "Open Video"
-msgstr "Buka Video"
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Tambahkan ke antrean"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Opsi Video"
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Tambahkan subtitel"
 
-#: bioscope/gtk/shortcuts-dialog.blp:24
-msgid "Take Screenshot"
-msgstr "Ambil Cuplikan Layar"
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Tidak dapat membaca file yang dipilih"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
-msgid "Close Window"
-msgstr "Tutup Jendela"
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Folder ini tidak berisi video"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
-msgid "Quit"
-msgstr "Keluar"
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Buka video pertama dan lalu seret subtitle di atasnya"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
-msgid "Volume"
-msgstr "Volume"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
-msgid "Increase Volume"
-msgstr "Tingkatkan Volume"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
-msgid "Decrease Volume"
-msgstr "Kurangi Volume"
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Mono"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
-msgid "Mute/Unmute"
-msgstr "Bisu/Bunyi"
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Stereo"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
-msgid "View"
-msgstr "Tampilan"
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "Suara keliling 5.1"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
-msgid "Toggle Fullscreen"
-msgstr "Jungkitkan Layar Penuh"
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "Suara keliling 7.1"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
-msgid "Exit Fullscreen"
-msgstr "Keluar dari Layar Penuh"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} kanal"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Putar"
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Informasi Media"
 
-#: bioscope/gtk/shortcuts-dialog.blp:81
-msgid "Play/Pause"
-msgstr "Putar/Jeda"
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "BERKAS"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "Mundur 10 Detik"
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Nama"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "Maju 10 Detik"
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Lokasi"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Setel Volume"
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Durasi"
 
-#: bioscope/gtk/window.blp:6
-msgid "_New Window"
-msgstr "Je_ndela Baru"
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Ukuran"
 
-#: bioscope/gtk/window.blp:7
-msgid "_Open…"
-msgstr "_Buka…"
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Kontainer"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Tampilkan dalam _Berkas"
-
-#: bioscope/gtk/window.blp:20
-msgid "Take _Screenshot"
-msgstr "Ambil _Tangkapan Layar"
-
-#: bioscope/gtk/window.blp:27
-msgid "_Keyboard Shortcuts"
-msgstr "Pintasan Papan Ti_k"
-
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "Tent_ang Pemutar Video"
-
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Jatuhkan Video yang Akan Diputar"
-
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
-msgid "Main Menu"
-msgstr "Menu Utama"
-
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Tonton Video"
-
-#: bioscope/gtk/window.blp:86
-msgid "Drag and drop videos here"
-msgstr "Seret dan jatuhkan video di sini"
-
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Buka…"
-
-#: bioscope/gtk/window.blp:102
-msgid "Unable to Play Video"
-msgstr "Tidak Dapat Memutar Video"
-
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Kurang Plugin"
-
-#: bioscope/gtk/window.blp:269
-msgid "Toggle Duration/Remaining"
-msgstr "Jungkitkan Durasi/Sisa"
-
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Lanjutkan"
-
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Mulai Lagi"
-
-#: bioscope/gtk/window.blp:551
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
 msgid "Video"
 msgstr "Video"
 
-#: bioscope/gtk/window.blp:561
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Resolusi"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Codec"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Laju Bingkai"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitrasi"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Warna"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Mendekode"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Perangkat keras ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Perangkat Lunak"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Audio"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Kanal"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Laju Sampel"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Audio"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Subtitel"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Bab"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Gambar"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "U_langi dari sini"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "U_langi sampai di sini"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "Berhenti mengu_lang"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Kecepatan"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_Reset semua perubahan pada video ini"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Tunda"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Tidak Ada Audio"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Tambahkan _file audio…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Mati"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "Subtit_el kedua"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "Tambah _File Terjemahan…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Tinggi"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Gaya…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "Tanda pada bar ke_majuan"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Otomatis"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Mati"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Isi"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "Ra_sio aspek"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Potong"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Zum"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Putar"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Balikkan secara horizontal"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Balikkan secara vertikal"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Jungkir"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Kecerahan"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Kontras"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Saturasi"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Hue"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Mundur {} d"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Maju {} d"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Kembali ke jendela utama"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Gambar dalam gambar"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Tidak ada output audio yang tersedia"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Tidak ada suara. Format audio tidak didukung ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Dapatkan codec video"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Codec yang diperlukan: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Tidak dapat memutar video “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Jaga jendela dalam proporsi yang sama dengan video"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Tidak ada bar hitam kecuali jendela di ubin, maksimal atau dalam mode layar "
+"penuh"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Perpanjangan yang diperlukan PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Cahaya monitor eksternal"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Pasang…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Perangkat lunak yang dibutuhkan ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Diatur dengan ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Tidak bisa mengakses monitor. Coba restart komputer Anda."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Video pembukaan"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Buka file di jendela baru"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Ketika video sudah diputar"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Tambahkan Seluruh Folder ke Antrean"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Membuka video juga menambahkan video lain di folder yang sama"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Video yang pernah ditonton sebelumnya"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Tanya"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Lanjutkan"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Mulai Lagi"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr ""
+"Jika Anda menonton lebih dari satu menit tetapi tidak menyelesaikan video"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Ingat pengaturan untuk setiap video"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Misalnya, pemotongan gambar, warna dan penundaan subtitle"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Buka kembali video terakhir"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Kembalikan playlist saat aplikasi dimulai"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Simpan riwayat pemutaran video"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Jendela"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Bahasa yang disukai (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Ratakan volume suara"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr ""
+"Tingkatkan volume pidato yang tenang dan mengurangi volume adegan keras"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Pendekodean dengan perangkat keras"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Menonaktifkan opsi ini jika video memiliki cacat visual"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Kualitas video online"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Cocok dengan resolusi layar"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Terbaik"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Video berkualitas rendah mulai bermain lebih cepat"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Sertakan subtitle dalam screenshot"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Tikus dan menu"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Klik"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Jangan lakukan apa pun"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Bermain atau berhenti sejenak"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Klik dua kali untuk beralih ke mode layar penuh"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Klik kanan mouse"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Tampilkan opsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Pilihan yang terlihat"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Sederhana"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Sedang"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Tingkat Lanjut"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "Di menu pilihan pemutar"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Gulung video"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Gulung secara horizontal untuk mengubah posisi pemutaran. Gulung secara "
+"vertikal untuk menyesuaikan volume, atau kecerahan pada setengah kanan "
+"video."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Tombol"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Tombol depan dan belakang"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Sembunyikan jika ada daftar puter"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Selalu menunjukkan"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Jangan pernah menunjukkan"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Tombol sebelumnya dan berikutnya"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Ditampilkan ketika ada daftar puter"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Tombol untuk melewatkan perkenalan"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Untuk episode dengan judul bab"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Mengubah posisi puter"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Jangka waktu"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Detik untuk melewatkan menggunakan tombol atau tombol panah"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Pratinjau pada bar kemajuan"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Tampilkan bingkai video di bawah penunjuk mouse"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Bab-bab pada bar kemajuan"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Kesenjangan kecil di awal setiap bab"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Penempatan"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME membutuhkan ekstensi untuk menjaga jendela di atas, di semua ruang "
+"kerja atau di sudut"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Install ekstensi PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Dibagikan dengan aplikasi lain melalui ekstensi PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Kiri Atas"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Kanan atas"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Kiri Bawah"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Kanan bawah"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Selalu Paling Atas"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Di semua tempat kerja"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Sudut layar"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Jarak dari tepi"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Jendela gambar dalam gambar"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Lebar"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Gunakan ukuran jendela terakhir"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Indikator proses"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Tombol gambar dalam gambar"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "Di sudut jendela utama"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Preferensi"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Umum"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Putar"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Kontrol"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
 msgid "Subtitles"
 msgstr "Subtitel"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Daftar lagu diganti"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Ditambahkan ke playlist"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Video ditambahkan ke playlist ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Dibuang “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Daftar puterannya dibersihkan"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Tak Jadi"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Antrean"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Bercampur"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Tambahkan ke antrean…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Kosongkan antrean"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Ulangi video ini"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Ulangi seluruh antrean"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Tanpa pengulangan"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Selanjutnya ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} j {} mnt"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} mnt"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Dipindahkan ke posisi {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Pindahkan ke Atas"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "Pin_dahkan ke Bawah"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Hapus"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Opsi Lainnya"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Pemutaran gagal"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Sekarang Diputar"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Hari Ini"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Kemarin"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Riwayat Tontonan"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Bersihkan…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Tidak ada riwayat puter"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Video yang Anda mainkan akan muncul di sini"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Hapus dari sejarah"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} menit tersisa"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Sejarah rekaman yang jelas?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "File video tidak akan dihapus."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Bersihkan"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Diam"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Persentase dari ukuran asli"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Reset"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Fonta"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Bayangan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Warna bayangan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Atur ulang tampilan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Penampilan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Kerangka"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Perbatasan di sekitar setiap huruf"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Warna garis besar teks"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Latar Belakang"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Tampilkan kotak bukan bayangan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Warna latar belakang"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Tebal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Miring"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Perbedaan huruf"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Subtitle dengan formatnya sendiri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Simpan format asli"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Gunakan font dan warna saya"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Hapus semua format dan menerapkan gaya saya sendiri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Subtitle berdasarkan gambar, seperti yang ada di DVD, selalu menjaga "
+"penampilan aslinya"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Bahasa"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Tampilkan subtitel jika tersedia"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Pratinjau subtitle"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Ini adalah bagaimana subtitle akan terlihat"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Tidak ditentukan, {} Kanal"
+
+#: bioscope/widgets/track_labels.py
+msgid "Undetermined Language"
+msgstr "Bahasa Tidak Ditentukan"
+
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Subtitel — Mati"
+
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Subtitel kedua — Mati"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Tanpa subtitel"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Subtitel {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Tidak dapat membaca file audio ini"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Tidak dapat membaca subtitle file ini"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Ulangi dari {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Tanpa pengulangan"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "ketinggian subtitle"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "isi"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "potong"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "jungkir"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "penundaan Audio"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "penundaan subtitel"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "rasio aspek"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "zum"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "rotasi"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "kecerahan"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "kontras"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "saturasi"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "hue"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
+msgid "Play"
+msgstr "Putar"
+
+#: bioscope/widgets/window.py
+msgid "Pause"
+msgstr "Jeda"
+
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Buka Folder"
+
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback Options"
+msgstr "Opsi Pemutaran"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Shortcuts"
+msgstr "Tampilkan Pintasan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Open Video"
+msgstr "Buka Video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Take Screenshot"
+msgstr "Ambil Cuplikan Layar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Jendela Baru"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Close Window"
+msgstr "Tutup Jendela"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Quit"
+msgstr "Keluar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
+msgid "Volume"
+msgstr "Volume"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Volume"
+msgstr "Tingkatkan Volume"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Volume"
+msgstr "Kurangi Volume"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Mute/Unmute"
+msgstr "Bisu/Bunyi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "View"
+msgstr "Tampilan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Toggle Fullscreen"
+msgstr "Jungkitkan Layar Penuh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Exit Fullscreen"
+msgstr "Keluar dari Layar Penuh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Play/Pause"
+msgstr "Putar/Jeda"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Mundur"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Maju"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Mengurangi kecepatan pemutaran"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Tingkatkan kecepatan pemutaran"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Frame video sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Bingkai berikut"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Ulangi sebagian video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Lewati intro / Lewati kredit akhir"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Babak sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Babak berikutnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Tampilkan antrean"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Video sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Video berikutnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Hapus perubahan terakhir pada playlist"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Pindahkan video ke atas atau ke bawah"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Hapus video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Audio dan Terjemahan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Trek audio berikutnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Trek audio sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Tampilkan atau sembunyikan subtitle"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Tampilkan subtitle sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Tampilkan subtitle nanti"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Subtitel berikutnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Subtitel sebelumnya"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Ganti subtitel kedua"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Gambar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Perbesar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Perkecil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Reset Zum"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Mengurangi kontras"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Meningkatkan kontras"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Menurunkan kecerahan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Meningkatkan kecerahan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Mengurangi gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Peningkatan gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Mengurangi saturasi warna"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Meningkatkan kepuasan warna"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Bisu"
+
+#: bioscope/resources/ui/window.blp
+msgid "_New Window"
+msgstr "Je_ndela Baru"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Open…"
+msgstr "_Buka…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Buka Folder…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Buka _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Riwayat Tontonan"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Tambahkan ke antrean…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Tampi_lkan dalam Berkas"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Informasi Media"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Gambar dalam gambar"
+
+#: bioscope/resources/ui/window.blp
+msgid "Take _Screenshot"
+msgstr "Ambil _Tangkapan Layar"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Keyboard Shortcuts"
+msgstr "Pintasan Papan Ti_k"
+
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Preferensi"
+
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "Tent_ang Bioscope"
+
+#: bioscope/resources/ui/window.blp
+msgid "Main Menu"
+msgstr "Menu Utama"
+
+#: bioscope/resources/ui/window.blp
+msgid "Drag and drop videos here"
+msgstr "Seret dan jatuhkan video di sini"
+
+#: bioscope/resources/ui/window.blp
+msgid "Unable to Play Video"
+msgstr "Tidak Dapat Memutar Video"
+
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Kodek tidak tersedia"
+
+#: bioscope/resources/ui/window.blp
+msgid "Toggle Duration/Remaining"
+msgstr "Jungkitkan Durasi/Sisa"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Tambahkan file audio"
+
+#~ msgid "Video Player"
+#~ msgstr "Pemutar Video"
+
+#~ msgid "Watch without distraction"
+#~ msgstr "Menonton tanpa gangguan"
+
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Putar film dan berkas video favorit Anda tanpa kesulitan. Pemutar Video "
+#~ "memiliki fitur kontrol main sederhana yang memudar saat Anda menonton, layar"
+#~ " penuh, kecepatan pemutaran yang dapat disesuaikan, berbagai bahasa dan trek"
+#~ " subtitle, dan tangkapan layar - semua yang Anda butuhkan untuk pengalaman "
+#~ "menonton yang mudah."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "Proyek GNOME"
+
+#~ msgid "The app playing a video"
+#~ msgstr "Aplikasi memutar video"
+
+#~ msgid "Undetermined"
+#~ msgstr "Tidak ditentukan"
+
+#~ msgid "None"
+#~ msgstr "Nihil"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Menambahkan Berkas Subtitel…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Tidak ada plugin yang tersedia untuk jenis media ini"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Tidak dapat memasang plugin yang diperlukan"
+
+#~ msgid "Installing…"
+#~ msgstr "Memasang…"
+
+#, python-brace-format
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "codec \"{}\" diperlukan untuk memutar video ini"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Pasang Plugin"
+
+#, python-brace-format
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr ""
+#~ "Codec \"{}\" yang diperlukan untuk memutar video ini tidak dapat ditemukan"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Coba Saja"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Cuplikan layar ditangkap"
+
+#~ msgid "_Language"
+#~ msgstr "_Bahasa"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Ulangi"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Kecepatan Pemutaran"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Putar ke Kiri"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Putar ke Kanan"
+
+#~ msgid "Video Options"
+#~ msgstr "Opsi Video"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Mundur 10 Detik"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Maju 10 Detik"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Setel Volume"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Tampilkan dalam _Berkas"
+
+#~ msgid "_About Video Player"
+#~ msgstr "Tent_ang Pemutar Video"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Jatuhkan Video yang Akan Diputar"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Tonton Video"
+
+#~ msgid "Open…"
+#~ msgstr "Buka…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Kurang Plugin"

@@ -77,7 +77,7 @@ class SeekPreview(Gtk.Revealer):
         self._frame.set_visible(ratio is not None)
         if ratio is None:
             return
-        if ratio >= 1.2:  # noqa: PLR2004
+        if ratio >= 1.2:
             size = FRAME_WIDTH, max(1, round(FRAME_WIDTH / ratio))
         else:
             size = max(1, round(PORTRAIT_HEIGHT * ratio)), PORTRAIT_HEIGHT
@@ -133,6 +133,9 @@ class SeekBar(Gtk.Overlay):
 
     def do_snapshot(self, snapshot: Gtk.Snapshot) -> None:
         scale = self.get_child()
+        if not isinstance(scale, Gtk.Scale):
+            Gtk.Overlay.do_snapshot(self, snapshot)
+            return
         trough = scale.get_range_rect()
         found, origin = scale.compute_point(self, Graphene.Point())
         if not found or trough.width <= 0:
@@ -141,7 +144,7 @@ class SeekBar(Gtk.Overlay):
         left, middle = origin.x + trough.x, origin.y + trough.y + trough.height / 2
 
         knob_start, knob_end = scale.get_slider_range()
-        gaps = []
+        gaps: list[float] = []
         for fraction in self._chapters:
             x = round(trough.width * fraction)
             # Never through the round handle

@@ -7,7 +7,7 @@ from gi.repository import GLib
 
 import bioscope
 from bioscope import state_settings
-from bioscope.utils import get_file_hash_identifier, read_state
+from bioscope.utils import get_file_hash_identifier, is_json_object, read_state
 
 if TYPE_CHECKING:
     from .window import Window
@@ -27,13 +27,17 @@ LIMITS = {
 }
 
 
-def option_value(name: str, value):
+def option_value(name: str, value: object) -> int | float:
     """Older versions saved mpv's numeric strings."""
     neutral = -1 if name == "video-aspect-override" else 0
-    if name == "video-aspect-override" and value in CROPS[2:]:
+    if (
+        name == "video-aspect-override"
+        and isinstance(value, str)
+        and value in CROPS[2:]
+    ):
         across, down = map(float, value.split(":"))
         return across / down
-    if isinstance(value, bool):
+    if isinstance(value, bool) or not isinstance(value, (str, int, float)):
         return neutral
     try:
         number = float(value)
@@ -146,33 +150,30 @@ class VideoChanges:
                 changes[name] = value
         return changes
 
-    def apply(self, changes: dict[str, Any]) -> None:
+    def apply(self, changes: object) -> None:
         """Set every option, neutral if it isn’t in `changes`."""
-        if not isinstance(changes, dict):
-            changes = {}
+        options: dict[str, object] = changes if is_json_object(changes) else {}
         self._window.shape.uncover()
         play = self._window.play
         for name in LIMITS:
-            play.set_option(name, option_value(name, changes.get(name)))
-        self._zoom = option_value("video-zoom", changes.get("video-zoom"))
+            play.set_option(name, option_value(name, options.get(name)))
+        self._zoom = option_value("video-zoom", options.get("video-zoom"))
         self._set_pan((0.0, 0.0))
-        height = changes.get("height")
+        height = options.get("height")
         self._window.tracks.set_subtitle_height(
             height if type(height) is int and 0 <= height <= 100 else 0
         )
-        flips = changes.get("flips")
-        if (
-            not isinstance(flips, list)
-            or len(flips) != 2
-            or not all(isinstance(v, bool) for v in flips)
-        ):
-            flips = [False, False]
-        self.set_flips(*flips)
+        flips = options.get("flips")
+        match flips:
+            case [bool(horizontal), bool(vertical)]:
+                self.set_flips(horizontal, vertical)
+            case _:
+                self.set_flips(False, False)
         self._crop = ""
         play.set_option("panscan", 0)
         play.set_option("video-crop", "")
-        crop = changes.get("crop")
-        self._wanted_crop = crop if crop in CROPS else ""
+        crop = options.get("crop")
+        self._wanted_crop = crop if isinstance(crop, str) and crop in CROPS else ""
 
     def apply_crop(self) -> None:
         """Recalculate the requested crop when the source dimensions change."""
@@ -254,23 +255,15 @@ class VideoChanges:
         size = area.get_width(), area.get_height()
         if shape.ratio and all(size):
             fitted = min(size[0], size[1] * shape.ratio)
-            self._set_pan(
-                tuple(
-                    pan_after_zoom(
-                        length,
-                        space,
-                        self._zoom,
-                        zoom,
-                        pan,
-                        0.0 if pointer is None else pointer[axis] - space / 2,
-                    )
-                    for axis, (length, space, pan) in enumerate(
-                        zip(
-                            (fitted, fitted / shape.ratio), size, self._pan, strict=True
-                        )
-                    )
+
+            def pan_axis(axis: int, length: float) -> float:
+                space = size[axis]
+                point = 0.0 if pointer is None else pointer[axis] - space / 2
+                return pan_after_zoom(
+                    length, space, self._zoom, zoom, self._pan[axis], point
                 )
-            )
+
+            self._set_pan((pan_axis(0, fitted), pan_axis(1, fitted / shape.ratio)))
         self._zoom = zoom
         self._window.play.set_option("video-zoom", f"{zoom:.4f}")
 

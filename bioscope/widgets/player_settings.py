@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Translate user preferences into mpv options."""
 
 from gi.repository import Gdk, Gio, Gtk, Pango, PangoCairo
 
@@ -25,13 +26,13 @@ def _resolve_family(family: str) -> str:
     wanted = Pango.FontDescription()
     wanted.set_family(family)
     font = fonts.load_font(fonts.create_context(), wanted)
-    return font.describe().get_family() if font else "sans-serif"
+    return (font and font.describe().get_family()) or "sans-serif"
 
 
 def subtitle_color(settings: Gio.Settings, key: str) -> Gdk.RGBA:
     """Read a color. The player wants the opacity first: #AARRGGBB."""
     text = settings.get_string(key)
-    if len(text) == 9:  # noqa: PLR2004
+    if len(text) == 9:
         text = f"#{text[3:]}{text[1:3]}"
     color = Gdk.RGBA()
     color.parse(text)
@@ -95,6 +96,8 @@ def apply_setting(play: MpvPlayer, settings: Gio.Settings, key: str) -> None:
             )
         case "hardware-decoding":
             options["hwdec"] = "auto-safe" if settings.get_boolean(key) else "no"
+        case _:
+            return
     for option, value in options.items():
         play.set_option(option, value)
 
@@ -108,7 +111,7 @@ def web_format(window: Gtk.Window) -> str:
         height = 1080
         surface = window.get_surface()
         if surface and (
-            monitor := window.props.display.get_monitor_at_surface(surface)
+            monitor := surface.get_display().get_monitor_at_surface(surface)
         ):
             area = monitor.get_geometry()
             height = min(area.width, area.height) * monitor.get_scale()

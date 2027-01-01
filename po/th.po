@@ -2,12 +2,13 @@
 # Copyright (C) 2026 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Aefgh Threenine <aefgh39622@gmail.com>,  2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2025-11-27 12:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-01-23 23:58+0700\n"
 "Last-Translator: \n"
 "Language-Team: Thai <th@li.org>\n"
@@ -18,319 +19,1857 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.8\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2 data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6
-#: bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "โปรแกรมเล่นวิดีโอ"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "เล่นวิดีโอ"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "วิดีโอ;ภาพยนตร์;หนัง;คลิป;โปรแกรมเล่น;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "หน้าต่างใหม่"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "ดูวีดีโอได้ง่าย"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "ดูวิดีโอแบบไม่มีอะไรมารบกวน"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player features "
-"simple playback controls that fade out of your way when you're watching, "
-"fullscreen, adjustable playback speed, multiple language and subtitle tracks, and "
-"screenshots — everything you need for a straightforward viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"เล่นภาพยนตร์และไฟล์วิดีโอที่คุณชื่นชอบได้อย่างง่ายดาย “โปรแกรมเล่นวิดีโอ” มีปุ่มควบคุมการเล่นที่ใช้งานง่าย "
-"ซึ่งจะค่อย ๆ จางหายไปขณะที่คุณกำลังดู มีโหมดเต็มจอ สามารถปรับความเร็วการเล่นได้ "
-"รองรับภาษาและแทร็กบทบรรยายได้หลากหลาย และสามารถจับภาพหน้าจอได้ "
-"ซึ่งมีทุกสิ่งที่คุณต้องการสำหรับประสบการณ์การดูที่สะดวกสบาย"
+"Bioscope — การควบคุมการเล่นซ่อนตัวไปโดยอัตโนมัติ เมื่อคุณดูวีดีโอ. "
+"ขยับตัวชี้วายไปบนตารางการดําเนินการ เพื่อดูภาพล่วงหน้ากรอบวีดีโอและบท. "
+"เพิ่มโฟลเดอร์ตอนทั้งหมดให้กับรายการเล่น และยังคงดูหนังจากที่ที่คุณหยุด."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "แอปกำลังเล่นวิดีโอ"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"คุณสามารถดูวิดีโอได้ในหน้าต่างเล็ก ๆ ขณะที่คุณทํางาน. แสดงคําบรรยายใน 2 "
+"ภาษาพร้อมกัน หรือติดป้ายเชื่อมต่อกับวีดีโอ. คุณสามารถปรับความสดใส "
+"การหมุนเวียนและการสอดคล้อง โดยไม่ต้องเปลี่ยนไฟล์เดิม."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — นี่คือเวอร์ชั่นเบตา. "
+"แอพลิเคชันนี้ถูกพัฒนาโดยอิสระและขึ้นอยู่กับเครื่องเล่นวีดีโอ GNOME Showtime."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "ผู้ร่วมมือ — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "ดูหนังที่มีการควบคุมง่าย ๆ ที่หายไปโดยอัตโนมัติ"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "ดูภาพหน้าฉากและบทความก่อนที่จะกระโดดไปยังตําแหน่งใหม่"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "เพิ่มโฟลเดอร์ทั้งคู่ไปในรายการเล่น และเปลี่ยนลําดับของวีดีโอ"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "แสดงคําบรรยายใน 2 ภาษาพร้อมกัน"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "เลือกการปรากฏของคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "ต่อไปดูวีดีโอ ในหน้าต่างเล็ก ๆ"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"เล่นวีดีโอในพื้นที่และออนไลน์. "
+"เฟรมหน้าแรกบนสตาร์การดําเนินการและเริ่มเล่นอีกครั้งจากตําแหน่งสุดท้าย. "
+"เวอร์ชั่นแรกยังสนับสนุนโหมดภาพในภาพ และ 2 แทร็กคําบรรยาย."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "สิ่งที่จะแสดงในตำแหน่งไทม์สแตมป์ตอนจบ"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "ตัวอย่าง ระยะเวลารวมของวิดีโอ หรือจำนวนเวลาที่เหลือ"
 
-#: bioscope/main.py:89
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "การควบคุมการเล่นที่เห็น"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "เรียบง่าย, ปานกลาง, ขั้นสูง"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "วิธีเปิดวีดีโอที่คุณเคยดู"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr "ถามว่าต้องเริ่มเล่นใหม่ หรือไม่"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "เพิ่มวีดีโอในพื้นที่ไปยังรายการไฟล์ล่าสุด"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "เพิ่มวิดีโออื่นๆในโฟลเดอร์ไปยังรายการเล่น"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "เมื่อเปิดวีดีโอเดียว"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "แสดงคําบรรยายในภาพจอ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "ปริมาณ 0 ถึง 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "รักษาสัดส่วนด้านของหน้าต่างวิดีโอ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "การขยาย GNOME จําเป็นต้องเพื่อรักษาสัดส่วนด้านของหน้าต่าง"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "แสดงปุ่มภาพในภาพ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "แสดงสตาร์การดําเนินงานในโหมดภาพในภาพ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "ความกว้างของวิดีโอ 16:9 ในโหมดภาพในภาพ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "ภาพยนตร์ที่มีสัดส่วนที่แตกต่างกันอยู่บนพื้นที่เดียวกัน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "เวลาที่จะแสดงปุ่มเพื่อเลื่อนไปข้างหน้าหรือกลับ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr "ลอบปุ่มเมื่อมีรายการเล่น ตลอดเวลาแสดงมัน หรือซ่อนมันเสมอ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "จํานวนวินาทีที่จะข้ามกับปุ่มและปุ่มลูกศร"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "แสดงปุ่มก่อนหน้าและต่อไปเมื่อมีรายการเล่น"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "แนะนําที่จะเลี่ยงการแนะนําและการสรุปของตอน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "หมายเลขบทความบนบาร์การดําเนินงาน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "แสดงกรอบวิดีโอเหนือสตาร์การดําเนินงาน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "เลื่อนผ่านวิดีโอเพื่อเปลี่ยนตําแหน่งการเล่นเสียงและความสดใส"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "เปิดรับรองคําแปลเมื่อมี"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "ภาษาหมวดลายที่ชอบ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "รักษา, ยกเลิกหรือลบการฟอร์เมทคําบรรยายเดิม"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "แฟนท์ครอบครัวหมวดลาย ปล่อยมันว่างเพื่อใช้ฟอนต์ตามปกติ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "ขนาดคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "สีคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "บทบรรยาย — ตัวหนา"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "บทบรรยาย — ตัวเอียง"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "ระยะระหว่างตัวอักษรในคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "ความกว้างของเส้นลักษณะของตัวอักษรใต้คําว่า"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "สีของเส้นลักษณะตัวอักษรใต้คําว่า"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "ระยะทางของเงา หลังคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "สีเงาใต้ฉบับ เริ่มจากความไม่ชัดเจน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "ดึงกล่องมืด หลังคําบรรยาย"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "สีเบื้องหลังหมวกรอง เริ่มจากความไม่ชัดเจน"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "เปิดไฟล์ในหน้าต่างใหม่ เมื่อวิดีโอกําลังเล่น"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "ยืนยันการตัดภาพ สีและการตั้งค่าประสานเวลาของแต่ละวิดีโอ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "เปิดวิดีโอจากการสัมมนาก่อนหน้านี้เมื่อการใช้งานเริ่มต้น"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "คลิกวิดีโอไม่ได้ทําอะไร หรือหยุดและเริ่มเล่นอีกครั้ง"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr "คลิกขวาบนวิดีโอจะเปิดเมนู หยุดการเล่น หรือไม่ทําอะไร"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "ความสูงสูงสุดของวีดีโอออนไลน์ ความละเอียดจอหรือคุณภาพที่ดีที่สุด"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "ภาษาเสียงที่ชอบ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "ลดความแตกต่างในเสียงระหว่างภาพที่เงียบสงบและเสียงดัง"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ปรับความสดใสของจอภายนอก โดยใช้ ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "ใช้การ์ดแกรฟิกเพื่อออกรหัสวิดีโอ"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "กำลังเล่นวิดีโอ"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1040
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "ไม่ทราบชื่อเรื่อง"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:94
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "ตอน {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "ข้ามเรื่องย่อ"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "ข้ามบทนำ"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "ตอนถัดไป"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "ข้ามเครดิตท้ายเรื่อง"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Aefgh Threenine <aefgh39622@gmail.com>"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "เปิด URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "ลิงค์ไปยังไฟล์วีดีโอหรือหน้าเว็บที่มีวีดีโอ."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "เปิด"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "รูปจอบันทึก"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "แสดงใน “ไฟล์”"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "ไม่สามารถบันทึกภาพจอได้"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "คัดลอกรายละเอียดแล้ว"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "ลองอีกครั้ง"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "เปิดวิดีโออีก…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "คัดลอกรายละเอียดทางเทคนิค"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — ไฟล์อาจได้รับความเสียหาย หรือหายไป หรือในรูปแบบที่ไม่ได้สนับสนุน."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "ติดตั้ง codec วีดีโอ…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "วิธีการติดตั้ง codec"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — ข้อก็อคที่จําเป็น: {}. เปิดแอพลิเคชันอีกครั้งหลังจากติดตั้งโคเดค "
+"(Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "เริ่มเล่นตอนนี้"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "เพิ่มลงในคิว"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "เพิ่มบทบรรยาย"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "ไม่สามารถอ่านไฟล์ที่เลือกได้"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "แผ่นนี้ไม่มีวีดีโอ"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "เปิดวิดีโอก่อน แล้วดึงคําบรรยายไว้บนมัน"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "โมโน"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "สเตริโอ"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "เสียงรอบทิศทาง 5.1"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "เสียงรอบทิศทาง 7.1"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} ช่อง"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "ข้อมูลสื่อ"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "FILE"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "ชื่อ"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "ตำแหน่ง"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "ระยะเวลา"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "ขนาด"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "คอนเทนเนอร์"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "วิดีโอ"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "ตัวอ่าน-ลงรหัส"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "อัตราเฟรม"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "อัตราส่งบิต"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "สี"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "การอ่านรหัส"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "ฮาร์ดแวร์ ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "ซอฟต์แวร์"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "เสียง"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "ช่อง"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "อัตราแซมเปิล"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_เสียง"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_บทบรรยาย"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_ตอน"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_รูปภาพ"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_เล่นซ้ำจากตรงนี้"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_เล่นซ้ำถึงตรงนี้"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_หยุดเล่นซ้ำ"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "ความเร็ว"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_ปรับเปลี่ยนทั้งหมดในวิดีโอนี้"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "หน่วงเวลา"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "ไม่มีเสียง"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_เพิ่มไฟล์เสียง…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_ปิด"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_บทบรรยายที่สอง"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_เพิ่มแฟ้มบทบรรยาย…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "ความสูง"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_สไตล์…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_หมายเลขบนบาร์การดําเนินงาน"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "ปิด"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "เต็มกรอบ"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_อัตราส่วนภาพ"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_ตัดขอบ"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "การขยาย"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "หมุน"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "พลิกกลับแนวนอน"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "พลิกกลับแนวตั้ง"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "เปลี่ยนรูป"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "ความสว่าง"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "ความต่างระดับสี:"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "ความสด"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "แกมมา"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "ธาตุสี"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "ย้อนกลับ {} วินาที"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "ไปข้างหน้า {} วินาที"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "กลับไปที่หน้าต่างหลัก"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "ภาพซ้อนภาพ"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "ไม่มีเสียงออก"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "ไม่มีเสียง รูปแบบเสียงที่ไม่ได้สนับสนุน ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "รับวิดีโอโคเดค"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — ข้อก็อคที่จําเป็น: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "ไม่สามารถเล่นวิดีโอได้ “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "เก็บหน้าต่างในสัดส่วนเดียวกันกับวีดีโอ"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "ไม่มีสตาร์สีดํา เว้นแต่หน้าต่างมีเทลเลิศ, ยุติสุดหรืออยู่ในโหมดจอเต็ม"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "การขยายที่จําเป็น PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "ความสดใสของเครื่องดูดภายนอก"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "ติดตั้ง…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "โปรแกรมที่จําเป็น ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ปรับด้วย ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "ไม่สามารถเข้าถึงจอได้ ลองเริ่มต้นใหม่คอมพิวเตอร์."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "คลิปเปิด"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "เปิดไฟล์ในหน้าต่างใหม่"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "เมื่อวิดีโอกําลังเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "เพิ่มทั้งโฟลเดอร์ลงในคิว"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "เปิดวิดีโอยังเพิ่มวิดีออนในโฟลเดอร์เดียวกัน"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "คลิปที่เคยดูมาก่อน"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "ถาม"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "เล่นต่อ"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "เริ่มใหม่"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "ถ้าคุณดูมากกว่า 1 นาที แต่ยังไม่จบวิดีโอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "จําการตั้งค่าสําหรับแต่ละวิดีโอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "ตัวอย่างเช่น การตัดรูปภาพ สีและความช้าของหมวดลาย"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "เปิดคลิปล่าสุดอีกครั้ง"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "ยืนยันรายการเล่นเมื่อการใช้งานเริ่มต้น"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "เก็บประวัติการเล่นวีดีโอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "หน้าต่าง"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "ภาษาที่ชอบ (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "ปรับความดังให้สม่ำเสมอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "เพิ่มเสียงพูดเงียบ และลดเสียงภาพที่ดัง"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "แฮร์ดแวร์ decoding"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "ปิดทางเลือกนี้ถ้าวิดีโอมีอาการบกพร่อง"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "คุณภาพวีดีโอออนไลน์"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "ปรับความละเอียดจอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "ดีที่สุด"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "วิดีโอที่มีคุณภาพต่ําลงเริ่มเล่นเร็วขึ้น"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "รวมคําบรรยายในภาพจอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "หนูและเมนู"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "คลิก"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "ไม่ต้องทำอะไร"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "เล่นหรือหยุด"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "คลิกสองครั้งเพื่อเปลี่ยนเป็นโหมดจอเต็ม"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "คลิกด้วยหนูขวา"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "แสดงตัวเลือก"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "ตัวเลือกที่เห็นได้"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "เรียบง่าย"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "ปานกลาง"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "ในเมนูเลือกเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "เลื่อนผ่านวิดีโอ"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"เลื่อนไปตามแนวราบเพื่อเปลี่ยนตําแหน่งการเล่น. เลื่อนตั้งเพื่อปรับเสียง "
+"หรือความสว่างในครึ่งขวาของวิดีโอ."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "ปุ่ม"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "ปุ่มหน้าและหลัง"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "ลับเมื่อมีรายการเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "เผยเสมอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "ไม่เคยแสดง"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "ปุ่มก่อนและต่อไป"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "แสดงเมื่อมีรายการเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "ปุ่มที่จะข้ามการแนะนํา"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "สําหรับตอนที่มีหัวข้อบท"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "การเปลี่ยนตําแหน่งการเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "ระยะเลื่อนเวลา"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "วินาทีที่จะข้ามการใช้ปุ่มหรือปุ่มลูกศร"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "การดูก่อนหน้าในตารางการดําเนินงาน"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "แสดงกรอบวิดีโอใต้ตัวชี้ป้ายหนู"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "บทในบาร์การดําเนินงาน"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "มีช่องว่างเล็ก ๆ ในตอนต้นของแต่ละบท"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "การให้ตำแหน่ง"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr "GNOME ต้องการการขยายหน้าต่างให้อยู่ด้านบน ทุกพื้นที่ทํางาน หรือในมุม"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "ติดตั้งการขยาย PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "แบ่งปันกับสมัครอื่นๆ ผ่านการขยาย PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "บนซ้าย"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "บนชิดขวา"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "ล่างซ้าย"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "ล่างชิดขวา"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "อยู่บนสุด"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "ในทุกพื้นที่ทํางาน"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "มุมจอ"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "ระยะทางจากขอบ"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "หน้าต่างภาพในภาพ"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "ความกว้าง"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "ใช้ขนาดหน้าต่างสุดท้าย"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "แถบบอกความคืบหน้า"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "ปุ่มภาพในภาพ"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "ในมุมหน้าต่างหลัก"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "ปรับแต่ง"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "ทั่วไป"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "การเล่น"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "ควบคุม"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "บทบรรยาย"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "รายการเล่นเปลี่ยน"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — เพิ่มขึ้นในรายการเล่น"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "วิดีโอที่เพิ่มขึ้นในรายการเล่น ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "ยกออก “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "รายการเล่นถูกล้าง"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "เรียกคืน"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "คิว"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "เล่นสลับเพลง"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "เพิ่มลงในคิว…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "ล้างคิว"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "เล่นวิดีโอนี้ซ้ำ"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "เล่นซ้ำทั้งคิว"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "ไม่เล่นซ้ำ"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "ถัดไป ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} ชม. {} นาที"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} นาที"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "ย้ายไปที่ตําแหน่ง {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_เลื่อนขึ้น"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_เลื่อนลง"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_ลบออก"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "การเล่นล้มเหลว"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "กำลังเล่น"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "วันนี้"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "เมื่อวาน"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "ประวัติการรับชม"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "ล้าง…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "ไม่มีประวัติการเล่น"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "วิดีโอที่คุณเล่นจะปรากฏที่นี่"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "ถอดจากประวัติศาสตร์"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "เหลือ {} นาที"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "ประวัติการเล่นชัดเจน?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "ไฟล์วีดีโอจะไม่ถูกลบ."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "ล้าง"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "ปิดเสียง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "เปอร์เซ็นต์ของขนาดเดิม"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "ล้างค่า"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "แบบอักษร"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "เงา"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "สีของเงา"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "คืนค่ารูปลักษณ์"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "รูปโฉม"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "เส้นขอบ"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "ขอบชายแดนรอบตัวแต่ละอักษร"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "สีเส้นขอบ"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "พื้นหลัง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "แสดงกล่องแทนเงา"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "สีพื้นหลัง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "ตัวหนา"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "ตัวเอียง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "ระยะห่างตัวอักษร"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "แบ่งฉายในรูปแบบของตัวเอง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "รักษารูปแบบเดิม"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "ใช้ตัวอักษรและสีของฉัน"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "ยกออกรูปแบบทั้งหมด และใช้สไตล์ของฉันเอง"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr "แผนฉบับที่ใช้ภาพ เช่น DVD จะยังคงมีรูปร่างเดิม"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "ภาษา"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "แสดงคำบรรยายเมื่อมี"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "ภาพล่วงหน้า"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "นี่แหละที่ฉบับรองจะออกมา"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "ไม่ได้ระบุ {} ช่องสัญญาณ"
 
-#: bioscope/widgets/options.py:99
-msgid "Undetermined"
-msgstr "ไม่ได้ระบุ"
-
-#: bioscope/widgets/options.py:112
-msgid "No Audio"
-msgstr "ไม่มีเสียง"
-
-#: bioscope/widgets/options.py:117
-msgid "None"
-msgstr "ไม่มี"
-
-#: bioscope/widgets/options.py:123
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "ไม่ได้ระบุภาษา"
 
-#: bioscope/widgets/options.py:134
-msgid "Add Subtitle File…"
-msgstr "เพิ่มไฟล์บทบรรยาย…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "บทบรรยาย — ปิด"
 
-#: bioscope/widgets/window.py:181 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "บทบรรยายที่สอง — ปิด"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "ไม่มีบทบรรยาย"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "บทบรรยาย {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "ไม่สามารถอ่านไฟล์เสียงได้"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "ไม่สามารถอ่านไฟล์หัวข้อนี้ได้"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "วนซ้ำจาก {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "ไม่เล่นซ้ำ"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "ความสูงของหัวข้อ"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "เต็มกรอบ"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "ตัดขอบ"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "เปลี่ยนรูป"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "หน่วงเวลาเสียง"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "หน่วงเวลาบทบรรยาย"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "อัตราส่วนภาพ"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "การขยาย"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "การหมุน"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "ความสว่าง"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "ความต่างระดับสี:"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "ความสด"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "แกมมา"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "ธาตุสี"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "เล่น"
 
-#: bioscope/widgets/window.py:181
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "พัก"
 
-#: bioscope/widgets/window.py:756
-msgid "Details copied"
-msgstr "คัดลอกรายละเอียดแล้ว"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "เปิดโฟลเดอร์"
 
-#: bioscope/widgets/window.py:758
-msgid "Copy Technical Details"
-msgstr "คัดลอกรายละเอียดทางเทคนิค"
-
-#: bioscope/widgets/window.py:761
-msgid "Try Again"
-msgstr "ลองอีกครั้ง"
-
-#: bioscope/widgets/window.py:791
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "ไม่พบตัวอ่าน-ลงรหัส “{}” ที่ต้องใช้ในการเล่นวิดีโอนี้"
-
-#: bioscope/widgets/window.py:809
-msgid "No plugin available for this media type"
-msgstr "ไม่มีปลั๊กอินที่ใช้ได้สำหรับชนิดสื่อนี้"
-
-#: bioscope/widgets/window.py:815
-msgid "Unable to install the required plugin"
-msgstr "ไม่สามารถติดตั้งปลั๊กอินที่ต้องใช้"
-
-#: bioscope/widgets/window.py:818
-msgid "Install Plugin"
-msgstr "ติดตั้งปลั๊กอิน"
-
-#: bioscope/widgets/window.py:826
-msgid "Installing…"
-msgstr "กำลังติดตั้ง…"
-
-#: bioscope/widgets/window.py:834
-msgid "“{}” codecs are required to play this video"
-msgstr "ต้องใช้ตัวอ่าน-ลงรหัส “{}” เพื่อเล่นวิดีโอนี้"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1019
-msgid "translator-credits"
-msgstr "Aefgh Threenine <aefgh39622@gmail.com>"
-
-#: bioscope/widgets/window.py:1074
-msgid "Screenshot captured"
-msgstr "จับภาพหน้าจอแล้ว"
-
-#: bioscope/widgets/window.py:1076
-msgid "Show in Files"
-msgstr "แสดงใน “ไฟล์”"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_ภาษา"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_บทบรรยาย"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "เล่น_ซ้ำ"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "หมุน"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "ความเร็วการเล่น"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "หมุนไปทางซ้าย"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "หมุนไปทางขวา"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "ตัวเลือกการเล่น"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "ทั่วไป"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "แสดงปุ่มลัด"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "เปิดวิดีโอ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "ตัวเลือกวิดีโอ"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "เก็บภาพหน้าจอ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "หน้าต่างใหม่"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "ปิดหน้าต่าง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "ออก"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "ระดับเสียง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "เพิ่มระดับเสียง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "ลดระดับเสียง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "ปิด/เปิดเสียง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "มุมมอง"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "เปิด/ปิดแบบเต็มจอ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "ออกจากเต็มจอ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "การเล่น"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "เล่น/พัก"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "ถอยหลัง 10 วินาที"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "ย้อนกลับ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "ไปข้างหน้า 10 วินาที"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "ไปข้างหน้า"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "ปรับระดับเสียง"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "ลดความเร็วในการเล่น"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "เพิ่มความเร็วในการเล่น"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "กรอบวิดีโอก่อนหน้านี้"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "เฟรมถัดไป"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "เล่นซ้ำบางช่วง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "ข้ามบทนำ / ข้ามเครดิตท้ายเรื่อง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "ตอนก่อนหน้า"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "บทถัดไป"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "แสดงคิว"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "วิดีโอก่อนหน้านี้"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "วิดีโอต่อไป"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "ยกเลิกการเปลี่ยนแปลงล่าสุดในรายการเล่น"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "ขยับวิดีโอขึ้นหรือลง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "ถอดวีดีโอ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "เสียงและบทบรรยาย"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "แทร็กเสียงถัดไป"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "แทร็กเสียงก่อนหน้า"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "แสดงหรือซ่อนคําบรรยาย"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "แสดงคําบรรยายก่อนหน้านี้"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "แสดงฉบับตอนหลัง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "คำบรรยายถัดไป"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "คำบรรยายก่อนหน้า"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "เปลี่ยนคำบรรยายชุดที่สอง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "รูปภาพ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "ซูมเข้า"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "ซูมออก"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "ล้างค่าการซูม"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "ลดความแตกต่าง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "เพิ่มความแตกต่าง"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "ลดความสดใส"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "เพิ่มความสดใส"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "ลดแกมาม่า"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "เพิ่ม gama"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "ลดความอิ่มสี"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "เพิ่มความอิ่มสี"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "ปิดเสียง"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_หน้าต่างใหม่"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "เ_ปิด…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "แสดงใน “ไ_ฟล์”"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_เปิดโฟลเดอร์…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "เปิด _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_ประวัติการรับชม"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_เพิ่มลงในคิว…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_แสดงใน “ไฟล์”"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_ข้อมูลสื่อ"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_ภาพซ้อนภาพ"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "เก็บ_ภาพหน้าจอ"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "ปุ่_มลัดแป้นพิมพ์"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "เ_กี่ยวกับ “โปรแกรมเล่นวิดีโอ”"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_ปรับแต่ง"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "ปล่อยวิดีโอเพื่อเล่น"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_เกี่ยวกับ Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "เมนูหลัก"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "ดูวิดีโอ"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "ลากและปล่อยวิดีโอที่นี่"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "เปิด…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "ไม่สามารถเล่นวิดีโอได้"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "ปลั๊กอินหายไป"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "ไม่มีตัวแปลงสัญญาณ"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "สลับระยะเวลา/คงเหลือ"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "เล่นต่อ"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "เพิ่มไฟล์เสียง"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "เริ่มใหม่"
+#~ msgid "Video Player"
+#~ msgstr "โปรแกรมเล่นวิดีโอ"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "วิดีโอ"
+#~ msgid "Watch without distraction"
+#~ msgstr "ดูวิดีโอแบบไม่มีอะไรมารบกวน"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "บทบรรยาย"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "เล่นภาพยนตร์และไฟล์วิดีโอที่คุณชื่นชอบได้อย่างง่ายดาย “โปรแกรมเล่นวิดีโอ” "
+#~ "มีปุ่มควบคุมการเล่นที่ใช้งานง่าย ซึ่งจะค่อย ๆ จางหายไปขณะที่คุณกำลังดู "
+#~ "มีโหมดเต็มจอ สามารถปรับความเร็วการเล่นได้ "
+#~ "รองรับภาษาและแทร็กบทบรรยายได้หลากหลาย และสามารถจับภาพหน้าจอได้ "
+#~ "ซึ่งมีทุกสิ่งที่คุณต้องการสำหรับประสบการณ์การดูที่สะดวกสบาย"
+
+#~ msgid "The app playing a video"
+#~ msgstr "แอปกำลังเล่นวิดีโอ"
+
+#~ msgid "Undetermined"
+#~ msgstr "ไม่ได้ระบุ"
+
+#~ msgid "None"
+#~ msgstr "ไม่มี"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "เพิ่มไฟล์บทบรรยาย…"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "ไม่พบตัวอ่าน-ลงรหัส “{}” ที่ต้องใช้ในการเล่นวิดีโอนี้"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "ไม่มีปลั๊กอินที่ใช้ได้สำหรับชนิดสื่อนี้"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "ไม่สามารถติดตั้งปลั๊กอินที่ต้องใช้"
+
+#~ msgid "Install Plugin"
+#~ msgstr "ติดตั้งปลั๊กอิน"
+
+#~ msgid "Installing…"
+#~ msgstr "กำลังติดตั้ง…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "ต้องใช้ตัวอ่าน-ลงรหัส “{}” เพื่อเล่นวิดีโอนี้"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "จับภาพหน้าจอแล้ว"
+
+#~ msgid "_Language"
+#~ msgstr "_ภาษา"
+
+#~ msgid "_Repeat"
+#~ msgstr "เล่น_ซ้ำ"
+
+#~ msgid "Playback Speed"
+#~ msgstr "ความเร็วการเล่น"
+
+#~ msgid "Rotate Left"
+#~ msgstr "หมุนไปทางซ้าย"
+
+#~ msgid "Rotate Right"
+#~ msgstr "หมุนไปทางขวา"
+
+#~ msgid "Video Options"
+#~ msgstr "ตัวเลือกวิดีโอ"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "ถอยหลัง 10 วินาที"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "ไปข้างหน้า 10 วินาที"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "ปรับระดับเสียง"
+
+#~ msgid "Show in _Files"
+#~ msgstr "แสดงใน “ไ_ฟล์”"
+
+#~ msgid "_About Video Player"
+#~ msgstr "เ_กี่ยวกับ “โปรแกรมเล่นวิดีโอ”"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "ปล่อยวิดีโอเพื่อเล่น"
+
+#~ msgid "Watch Videos"
+#~ msgstr "ดูวิดีโอ"
+
+#~ msgid "Open…"
+#~ msgstr "เปิด…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "ปลั๊กอินหายไป"

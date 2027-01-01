@@ -39,7 +39,7 @@ class SubtitlePreview(Gtk.Widget):
         self.queue_draw()
 
     def do_measure(
-        self, orientation: Gtk.Orientation, _for_size: int
+        self, orientation: Gtk.Orientation | str, _for_size: int, /
     ) -> tuple[int, int, int, int]:
         size = HEIGHT if orientation == Gtk.Orientation.VERTICAL else 0
         return size, size, -1, -1
@@ -86,12 +86,12 @@ class SubtitlePreview(Gtk.Widget):
         builder = Gsk.PathBuilder()
         builder.add_layout(layout)
         path = builder.to_path()
-        if outline:
-            stroke = Gsk.Stroke.new(2 * outline)
+        stroke = Gsk.Stroke.new(2 * outline) if outline else None
+        if stroke is not None:
             stroke.set_line_join(Gsk.LineJoin.ROUND)
 
         def draw(letters: Gdk.RGBA, border: Gdk.RGBA) -> None:
-            if outline:
+            if stroke is not None:
                 snapshot.append_stroke(path, stroke, border)
             snapshot.append_fill(path, Gsk.FillRule.WINDING, letters)
 

@@ -3,12 +3,13 @@
 # This file is distributed under the same license as the bioscope package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # ButterflyOfFire <butterflyoffire@protonmail.com>, 2025.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2025-09-13 20:25+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2025-09-14 10:15+0100\n"
 "Last-Translator: ButterflyOfFire <butterflyoffire@protonmail.com>\n"
 "Language-Team: Kabyle\n"
@@ -17,337 +18,1848 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n>1;\n"
-"X-DL-Lang: kab\n"
-"X-DL-Module: bioscope\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
+"X-DL-Lang: kab\n"
+"X-DL-Module: bioscope\n"
 "X-DL-State: Translating\n"
 "X-Generator: Gtranslator 48.0\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Imeɣri n uvidyu"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
-msgstr ""
+msgstr "Rran isura"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
-msgstr ""
+msgstr "Tavidyut;Tamacahut;Imseqdac n vidyu;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/application_delegate.py:27
-#: bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Asfaylu amaynut"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Ttmuqulin i vidyuyen s ttawil"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr ""
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
+"Bioscope — Timseḍra n uselmed tettɣibem s tkeṛṛust mi ara tmuqleḍ adlis. Ruḥ"
+" asmel ɣef uḍar n usebter akken ad d-teẓreḍ tafyirt n vidyu akked usebter. "
+"Ɣur-s ad d-ternu yiwen n uḍar n temsirin akk ɣer usaru n tlelli, dɣa "
+"tkemmleḍ ad twaliḍ usaru seg anda teqqimeḍ."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Asnas d-yeɣɣaṛen tavidyut"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Tzemreḍ ad tmuqleḍ adlis deg ṭṭaq amecṭuḥ mi txeddmeḍ. Ssarem isefra s sin "
+"tutlayin ɣef yiwet n teswiεt, neɣ ssekkem-d afaylu ɣer vidyu. Tzemreḍ ad "
+"tkettbem tafat, tmucuft d usemmal mebla ad tbeddleḍ amaru amezwaru."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — D tafirt n Beta. Taɣawsa-a tettwaxleq s yiman-is, tettas ɣef "
+"usaru n vidyu n GNOME Showtime."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Imeddukal — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Ẓer usaru s tlelli isehhanen i d-yeffɣen s yiman-nsen"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"Ẓer taswirt n usaru n vidyu d usebter uqbel ad tkecmeḍ ɣer umkan amaynut"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr ""
+"Ɛeyy-d amḍebber d ameqqran ɣer usaru n tlellit, beddle-d tallit n yidles n "
+"tutlayin"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Ssarem isefra s sin tutlayin deg yiwet n tikelt"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Select the appearance of subtitles"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Ttεeddiḍ ad tmuqleḍ adlis-nni deg ṭṭaq amecṭuḥ"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Rnu-d tifiratin n umkan d tmeslayin deg Internet. Isebtaren i sɛan azday deg"
+" uḍar n usebter, rnu-d ad d-teddun seg umkan ineggura. Tafirt tamezwarut "
+"tesεa daɣen tazmert n uswir deg uswir d sin n yimeslayen n tmeslayt."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
-msgstr ""
+msgstr "D acu ara d-yettban deg usebter n taggara"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
+msgstr "I.e. tagnit tamattant n vidyu neɣ azgen n wakud i d-yeqqimen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Imḍebbren n uselmed yettbanen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Aḥerfi, D alemmas, Talqayt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Amek ara ad d-tessuffuḍ vidyuyen i d-teẓreḍ yakan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
 msgstr ""
+"Steqsi ma tebɣiḍ ad d-ternuḍ ad d-teddmeḍ, ad d-teqqleḍ dima, neɣ ad tebduḍ "
+"seg tazwara"
 
-#: bioscope/application_delegate.py:31 bioscope/gtk/window.blp:74
-msgid "Open…"
-msgstr "Ldi…"
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Ɛeyyeḍ i vidyuen n umkan ɣer uẓar n ifaylen ineggura"
 
-#: bioscope/application_delegate.py:39
-msgid "File"
-msgstr "Afaylu"
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Ɛeyy video-nniḍen deg useqqamu ɣer usaru n tlellit"
 
-#: bioscope/application_delegate.py:47
-msgid "Window"
-msgstr "Asfaylu"
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Mi ara d-yeffɣen yiwen n vidyu"
 
-#: bioscope/application_delegate.py:56
-msgid "Keyboard Shortcuts"
-msgstr "Inegzumen n unasiw"
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Ssarem-d isefra deg usekran n useqqamu"
 
-#: bioscope/application_delegate.py:64
-msgid "Help"
-msgstr "Tallalt"
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Amḍan seg 0 ar 1"
 
-#: bioscope/main.py:103
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Ḥadret taqqna n udem n usaru n vidyu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"Yettwaḥwaǧ yiwen n usebter n GNOME akken ad yesɛi aseqqamu n useqdec n ṭṭaq"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Ssarem-d tasṭut n tugna n tugna"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Skenna tabart n usebter deg umkan n tugni"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Tameddart n uswir n 16:9 deg uswir n tugna"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Isebtaren i sɛan azal amaynut"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr ""
+"Melmi ara d-tessekcem tiɣriwin akken ad d-teffɣemt ɣer zdat neɣ ɣer deffir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Ɣef tqeffalin-nni mi yella yiwen n usaru, ttwalin-ten dima neɣ ɣefent-ten "
+"dima"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr ""
+"Aṭṭas n yissekunden akken ad d-tessuffuḍ s tqeffalt d tiɣuriwin n usefru"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Sken-d tiɣriwin iεeddan d tin i d-iteddun mi yella usaru n tlellit"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Ssarameɣ ad teffɣeḍ tiɣriwin n tsuqilt d taggara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Ssekneḍ tiferriwin deg uḍar n umennuɣ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Ssarem isekkilen n vidyuen ɣef uḍar n usebter"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "Rwel ɣef usaru akken ad tbeddleḍ amkan n tlellit, taɣect d tafat"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Asebtar n isefra ma yella"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Tutlayin n tmeslayt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr ""
+"Ad d-teḥrez, ad t-tekkes neɣ ad t-tesseqceḍ asekkil n usebtar amezwaru"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr ""
+"Tawsit n isefta n subtitle. Tǧǧ-itt d azref akken ad t-txeddmeḍ isefta "
+"usemmiḍ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Taqqna n usebter"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Taɣnit n usebter"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Iduzwilen — Azuran"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Iduzwilen — Uknan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Taɣawsa gar isekkilen deg isekkilen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Tazrawt n uḍrisen n yisekkilen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Amaru n tmeslayt n yizerfan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Tazdart n ttejra s deffir n tsutritin"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Tazrawt n tzegga n tnegga, tebda s tafatit"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Ssufeɣ-d tasukt d tazegzawt deffir isefra"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Tazrawt n umezgun, tebda s tafatit"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Serreḍ ifayel deg ṭṭaq amaynut mi ara d-yezzin vidyu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "Ad d-ternu timlilit n tugni, tiɣriwin d tmeskinit n yal vidyu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Serreḍ vidyuyen n tmeslayt-nni iεeddan mi ara tebdu uselmed"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Lukan i tt-id-yessers, ulac ayen i t-id-yexdem neɣ yettḥebsi ad d-yesseqdec"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"S uḍar n ufella, ad d-yeffru udlis, ad yeṭṭef tallit neɣ ur yettwaxdem ara"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Taɣawsa tameqqrant n tẓuriwin i d-iteddun deg Internet, taswiɛt n uselmed "
+"neɣ tazmert tameqqrant"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Tutlayin n awdyu i yettwaḥemmlen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Ḥebbes amgarad n wuzzal gar imeslayen i d-yeffɣen d imeqqranen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Ad d- teddun tafat n imḍebberen i d- iteddun s ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Sseqdec-d taswirt s tkardit n tugna"
+
+#: bioscope/main.py
 msgid "Playing a video"
-msgstr ""
+msgstr "Ad d-sruḥeɣ adlis"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1044
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Azwel-a d arussin"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:94
-msgid "Undetermined, {} Channel"
-msgid_plural "Undetermined, {} Channels"
-msgstr[0] ""
-msgstr[1] ""
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Ixef {}"
 
-#: bioscope/widgets/options.py:99
-msgid "Undetermined"
-msgstr ""
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Zgel agzul"
 
-#: bioscope/widgets/options.py:112
-msgid "No Audio"
-msgstr "Ulac ameslaw"
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Zgel tazwart"
 
-#: bioscope/widgets/options.py:117
-msgid "None"
-msgstr "Ula d yiwen"
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Aḥric i d-iteddun"
 
-#: bioscope/widgets/options.py:123
-msgid "Undetermined Language"
-msgstr ""
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Zgel ismaden"
 
-#: bioscope/widgets/options.py:134
-msgid "Add Subtitle File…"
-msgstr "Rnu afaylu n iduzwilen…"
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "ButterflyOfFire"
 
-#: bioscope/widgets/window.py:182 bioscope/gtk/window.blp:146
-msgid "Play"
-msgstr "Urar"
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
 
-#: bioscope/widgets/window.py:182
-msgid "Pause"
-msgstr "Serǧu"
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Ldi URL"
 
-#: bioscope/widgets/window.py:757
-msgid "Details copied"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Asebtar ɣer usefru n vidyu neɣ asebter n web i yesεan vidyu."
 
-#: bioscope/widgets/window.py:759
-msgid "Copy Technical Details"
-msgstr ""
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Sefsex"
 
-#: bioscope/widgets/window.py:762
-msgid "Try Again"
-msgstr "Ɛreḍ tikkelt-nniḍen"
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Ldi"
 
-#: bioscope/widgets/window.py:792
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Tawlaft n uswir yettwaḥrez"
 
-#: bioscope/widgets/window.py:810
-msgid "No plugin available for this media type"
-msgstr ""
-
-#: bioscope/widgets/window.py:816
-msgid "Unable to install the required plugin"
-msgstr ""
-
-#: bioscope/widgets/window.py:819
-msgid "Install Plugin"
-msgstr "Sebded azegrir"
-
-#: bioscope/widgets/window.py:827
-msgid "Installing…"
-msgstr "Yessebdad…"
-
-#: bioscope/widgets/window.py:835
-msgid "“{}” codecs are required to play this video"
-msgstr ""
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1013
-msgid "translator_credits"
-msgstr "Athmane MOKRAOUI"
-
-#: bioscope/widgets/window.py:1052
-msgid "Screenshot captured"
-msgstr ""
-
-#: bioscope/widgets/window.py:1054
+#: bioscope/widgets/dialogs.py
 msgid "Show in Files"
 msgstr "Sken-it-id deg ifuyla"
 
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "Tut_layt"
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Ur tezmir ad tesellek tagrawla"
 
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "Iduzwilen (_S)"
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Isebtaren i d-yettwakksen"
 
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Ɛreḍ tikkelt-nniḍen"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Serreḍ adlis nniḍen…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Akk n isefra tecniḥit"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
 msgstr ""
+"“{}” — Adlis yezmer ad yili yeɣẓen, yeffeɣ neɣ deg yiwet n tfaska ur "
+"yettwaḥdem."
 
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Zzi"
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Sebded ikudiken…"
 
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Amek ara d-tawiḍ ikudiken"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
 msgstr ""
+"“{}” — Codec iwumi ttwaḥwaǧen: {}. Efk-d tikkelt ɣer tikkelt iḍen asaru-nni "
+"mi d-tessersem codec-nni (Bioscope)."
 
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Zzi ɣer zelmaḍ"
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Bdew ad d-tessuter tura"
 
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Zzi ɣer yeffus"
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Rnu ɣer tebdart n tɣuri"
 
-#: bioscope/gtk/options.blp:128
-msgid "Playback Options"
-msgstr ""
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Rnu iduzwilen"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Amatu"
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Ur yezmir ad yeɣra ifayllaren i yettwasemren"
 
-#: bioscope/gtk/shortcuts-dialog.blp:9
-msgid "Show Shortcuts"
-msgstr "Sken-d inegzumen"
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Taɣult-a ur tesεi ara vidyu"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
-msgid "Open Video"
-msgstr "Ldi tavidyut"
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Serreḍ video d tazwara, dɣa tessufeɣ-d isefra"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Tinefrunin n uvidyu"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:24
-msgid "Take Screenshot"
-msgstr "Ṭṭef-d agdil"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
-msgid "Close Window"
-msgstr "Mdel asfaylu"
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Mono"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
-msgid "Quit"
-msgstr "Ffeɣ"
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Stereo"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
-msgid "Volume"
-msgstr "Ableɣ"
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "Imesli surround 5.1"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
-msgid "Increase Volume"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "Imesli surround 7.1"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
-msgid "Decrease Volume"
-msgstr ""
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} tiregwa"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
-msgid "Mute/Unmute"
-msgstr ""
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Talɣut ɣef umidya"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
-msgid "View"
-msgstr "Timeẓri"
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "Afaylu"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:434
-msgid "Toggle Fullscreen"
-msgstr "Qluqel ɣer ugdil aččuran"
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Isem"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
-msgid "Exit Fullscreen"
-msgstr "Ffeɣ seg ugdil aččuran"
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Adig"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Tanzagt"
 
-#: bioscope/gtk/shortcuts-dialog.blp:81
-msgid "Play/Pause"
-msgstr ""
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Teɣzi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:127
-msgid "Go Back 10 Seconds"
-msgstr "Ddu ɣer sdat s 10 n tesdidin"
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Amagbar"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:163
-msgid "Go Forward 10 Seconds"
-msgstr "Ddu ɣer sdat s 10 n tesdidin"
-
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr ""
-
-#: bioscope/gtk/window.blp:6
-msgid "_New Window"
-msgstr "Asfaylu amay_nut"
-
-#: bioscope/gtk/window.blp:7
-msgid "_Open…"
-msgstr "Ldi (_O)…"
-
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr ""
-
-#: bioscope/gtk/window.blp:20
-msgid "Take _Screenshot"
-msgstr "Ṭṭef-d agdil (_S)"
-
-#: bioscope/gtk/window.blp:27
-msgid "_Keyboard Shortcuts"
-msgstr "Inegzumen n unasiw (_K)"
-
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "Ɣef imeɣṛi n uvidyu"
-
-#: bioscope/gtk/window.blp:61 bioscope/gtk/window.blp:474
-msgid "Main Menu"
-msgstr "Umuɣ agejdan"
-
-#: bioscope/gtk/window.blp:70
-msgid "Watch Videos"
-msgstr ""
-
-#: bioscope/gtk/window.blp:71
-msgid "Drag and drop videos here"
-msgstr "Zuɣer syen sers tividyutin da"
-
-#: bioscope/gtk/window.blp:87
-msgid "Unable to Play Video"
-msgstr ""
-
-#: bioscope/gtk/window.blp:92
-msgid "Missing Plugin"
-msgstr ""
-
-#: bioscope/gtk/window.blp:254
-msgid "Toggle Duration/Remaining"
-msgstr ""
-
-#: bioscope/gtk/window.blp:309
-msgid "Resume"
-msgstr ""
-
-#: bioscope/gtk/window.blp:349
-msgid "Start Again"
-msgstr "Sekker tikelt-nniḍen"
-
-#: bioscope/gtk/window.blp:542
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
 msgid "Video"
 msgstr "Tavidyut"
 
-#: bioscope/gtk/window.blp:552
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Tabadut"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Akudak"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Afmiḍi n tilmi"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Aktum"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Ini"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Asekkil"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Arrum ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Aseɣẓan"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Imesli"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Tiregwa"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Alemmec"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Imesli"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "Iduzwilen (_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Ixfawen"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Tugna"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "A_les seg dagi"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "A_les ar dagi"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "Seḥbes a_llus"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Arured"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Ssebded akk tibheddilen i uswi_r- agi"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Smezger"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Ulac ameslaw"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Rnu a_faylu n yimesli…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Ur irmid ara"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "Iduzwil_en wis sin"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "Rnu a_faylu n iduzewlen…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Teɣzi"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Aɣanib…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_Aḍris ɣef uḍar n uselway"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Awurman"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Ur irmid ara"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Ssifeg ṭṭaq"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "A_ssaɣ n tmeẓri"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Ɣeẓ"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Asemɣer"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Zzi"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Tuzttya taglawant"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Tuzzya s tibeddi"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Tti tugna"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Tifawit"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Amyeẓli"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Aserhwu"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Tasenfelt n yini"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Ɣer deffir {} ts"
+msgstr[1] "Ɣer deffir {} ts"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Ɣer zdat {} ts"
+msgstr[1] "Ɣer zdat {} ts"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Uɣal ar ṭṭaq ameqran"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Tugna deg tugna"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Ulac tilelli n taɣect i yellan"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Ulac ṣṣut. Ur d-yettwaḥseb ara taɣect ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Awi-d ikudiken"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Codec iwumi ttwaḥwaǧen: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Ur zmireɣ ara ad d-sruḥeɣ adlis-nni “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Rnu ṭṭaq-nni deg yiwet n temsalt akken i d-yettawin usaru"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Ulac isekkilen iberkanen ala ma yella ṭṭaq-nni yeṭṭef, yettwasemmar neɣ deg "
+"uselmed n useqdec"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Ilaq usiɣzef PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Tafat n yimeslayen tiɣraben"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Sebded…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Ilaq ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Yettusgamu s ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Ur zmireɣ ad d-awiɣ ɣer uselkim. Ɛreḍ ad tesbedmeḍ aselkim-ik."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Imẓiwan n uḍebsi"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Abrid n idlisen deg yifendiyen imaynuten"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Mi ara d-yeffeɣ yakan yiwen n vidyu"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Rnu akaram meṛṛa ɣer tebdart n tɣuri"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr ""
+"Ad d-teffɣeḍ adlis daɣen ad ternuḍ i vidyuyen nniḍen deg yiwen n tfaska"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Iddisin i d-yettwaliḍ zik"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Suter"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Kemmel"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Sekker tikelt-nniḍen"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Ma tmuqel ugar n ddqiqa maca ur t-teqqimeḍ ara vidyu-nni"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Ammekti iseddin i yal vidyu"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Amedya, taẓuri n tugna, tiɣriwin d usebter n tmeslayt"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Efk-d tikli i yimusniyin ineggura"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Ad d-yeqqel adlis n tlellit mi ara yebdu uselmed"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Ḥrez amazray n tmuɣli"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Asfaylu"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Tutlayin i yettwaḥemmlen (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Sgadda aswir n yimesli"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr ""
+"Ɛniɣ taɣect n imeslayen i gzemren, εniɣ taɣeect n tmeslayin i d-yeqqimen"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Tameẓla n uselkim"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Ssekfeḍ tagnit- agi ma yella deg vidyu-nni tesɛa tiɣriwin n wallen"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Tazrawt n vidyuen deg Internet"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Ad t-id- tessawḍeḍ d uselmed n usaru"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Ifaz"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Isebtaren n uẓar ur nesɛi azal bdan ad d-rnun s tɣawla"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Ḍef-d isefra deg usekran"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Taẓayt d uḍar"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Sit"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Ur xeddem kra"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Ad d-yessurar neɣ ad yeqqes"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Ɛeddi-d tikli snat akken ad d-tezziḍ ɣer uselmed n useqdec"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Taɣriḍ n uḥric n tečča"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Ssken-d ifranen"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Tiɣriwin yettbanen"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Aḥerfi"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "D alemmas"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Talqayt"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "Deg usekkil n tugniwin n tlellit"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Rwel deg usaru"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Rwel s ufella akken ad tbeddleḍ amkan n tlellit. Rwel s ufella akken ad "
+"tkettbem taɣect, neɣ tafat deg ugraw-nni n uḍar n uswir."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Iɣessasen"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Iɣessasen ɣer zdat d ɣer deffir"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Ɣer-d ma yella adlis n tlellit"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Yal ass d asmi i d-yettban"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Werǧin ad d-tban"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Iɣallen iεeddan d iεaddan"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "I d-yettbanen mi yella usaru"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Tasut akken ad t-id-tesseqceḍ tiwwurt"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "I isefra s yisefra n temsirin"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Tbeddil n umkan n tlellit"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Taɣawsa n wakud"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Issekunden akken ad d-teffɣeḍ s useqdec n tqeffalt neɣ n tfefḍit"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Isebtaren i sɛan azday deg uḍar n usebter"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Ssebba n useqqamu n usaru n udem"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Timura ɣef uḍar n usebter"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Aḍar amecṭuḥ deg tazwara n yal tafyirt"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Amkan n ṭṭaq"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME yeḥwaǧ aẓar akken ad yesɛu ṭṭaq deg ufella, deg yal amkan n uxeddim "
+"neɣ deg yiwen uḍar"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Awi-d PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Yettwabḍa d yisnasen-nniḍen s usiɣzef PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Uksawen s azelmaḍ"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Uksawen s ayfus"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Akessar s azelmaḍ"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Akessar s ayfus"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Yalas nnig"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Deg yal amḍiq n uxeddim"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Taɣawsa n usaru"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Tazdayt seg uḍar"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Taffawt n tugna deg tugna"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Tehri"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Sseqdec amḍiq n ṭṭaq iεeddan"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Afeggag n usfari"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Amaru n tugna"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "Deg uqeṛṛuy n ṭṭaq ameqqran"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Ismenyafen"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Amatu"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Taɣuri"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Isenqaden"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
 msgid "Subtitles"
 msgstr "Iduzwilen"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Asebtar n tlellit yettwaṭṭafen"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Aḍeggu ɣer usaru"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Isebtaren i yettunefken ɣer usaru ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Yettwakkes “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Asebtar n tlellit yettwaffɣen"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Err-d"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Tabdart n tɣuri"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Agacuran"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Rnu ɣer tebdart n tɣuri…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Sfeḍ tabdart n tɣuri"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Ales avidyu-a"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Ales tabdart n tɣuri meṛṛa"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "War allus"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Uḍfir ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} sr {} dq"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} dq"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Yettwaḥewweṣ ɣer usnulfu {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Smutti d asawen"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Smutti d akessar"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Kkes"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Ugar n tfernunin"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Ur yezmir ara ad yurar"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Ileḥḥu akka tura"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Ass-a"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Iḍelli"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Amazray n tmuɣli"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Sfeḍ…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Ulac amezruy n tlellit"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Isebtaren ara d-yettunefken ad d-afen da"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Eǧǧ seg umezruy"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} n ddqayeq i d-yeqqimen"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "D ayen ifazen i d-yeffɣen?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Adlisen n vidyu ur ttwaffɣen ara."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Sfeḍ"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Asusam"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Aseddim n temɣart tazwara"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Wennez"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Tasefsit"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Tili"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Ini n tili"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Err-d udem n tazwara"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Timeẓri"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Tilisa n beṛṛa"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Taɣrest deg yal tabrat"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Ini n uzizdew"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Agilal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Ssarem tasukt amzun d ṭṭlam"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Ini n ugilal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Azuran"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Uknan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Taɣawsa n yizerfan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Subtitles avec leur propre formatage"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Ḥadret asekkil amezwaru"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Sseqdec-d tafyirt-iw d tiɣlawin-iw"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Sseffɣet akk tifyar, ssexdemt amkan-iw"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Imeslayen i d-yettunefken s tugni, am wid yellan deg DVD, ttḥerzen dima "
+"akken llan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Tutlayt"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Sken iduzwilen ma llan"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Aseqdec n isefra"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Akka ara d-iban isebtaren"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Awal ur yettwassen ara, {} tiregwa"
+msgstr[1] "Awal ur yettwassen ara, {} tiregwa"
+
+#: bioscope/widgets/track_labels.py
+msgid "Undetermined Language"
+msgstr "Awal ur yettwassen ara"
+
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Iduzwilen — Ur irmid ara"
+
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Iduzwilen wis sin — Ur irmid ara"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Ulac iduzwilen"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Iduzwilen {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Ur yezmir ad yeɣra afaylu-ya"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Ur yezmir ad yeɣri amḍiq-a n isefra"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Ales seg {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "War allus"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "taɣawsa n tsekla"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "ssifeg ṭṭaq"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "ɣeẓ"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "tti tugna"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "asenḍer n yimesli"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "asenḍer n yiduzwilen"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "assaɣ n tmeẓri"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "asemɣer"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "tuzzya"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "tifawit"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "amyeẓli"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "aserhwu"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "tasenfelt n yini"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
+msgid "Play"
+msgstr "Urar"
+
+#: bioscope/widgets/window.py
+msgid "Pause"
+msgstr "Serǧu"
+
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Ldi akaram"
+
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback Options"
+msgstr "Tiɣriwin n tlellit"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Shortcuts"
+msgstr "Sken-d inegzumen"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Open Video"
+msgstr "Ldi tavidyut"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Take Screenshot"
+msgstr "Ṭṭef-d agdil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Asfaylu amaynut"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Close Window"
+msgstr "Mdel asfaylu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Quit"
+msgstr "Ffeɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
+msgid "Volume"
+msgstr "Ableɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Volume"
+msgstr "Sali ableɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Volume"
+msgstr "Sider ableɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Mute/Unmute"
+msgstr "Ur d-yettwassen ara"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "View"
+msgstr "Timeẓri"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Toggle Fullscreen"
+msgstr "Qluqel ɣer ugdil aččuran"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Exit Fullscreen"
+msgstr "Ffeɣ seg ugdil aččuran"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Play/Pause"
+msgstr "Urar / Seḥbes"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Ɣer deffir"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Ɣer zdat"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Ɛebban tilelli n uselmed"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Ɛniɣ tazzla n tlellit"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Taɣawsa n vidyu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Aẓar n vidyu i d-iteddun"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Ales aḥric"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Zgel tazwart / Zgel ismaden"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Ixef uzwir"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Ixef uḍfir"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Sken tabdart n tɣuri"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Video amezwaru"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Aḍris i d-iteddun"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Afegger ameddal ineggura deg usaru n tlellit"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Ɛedded tafyirt-nni ɣer deffir neɣ ɣer lqaεa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Sseffɣeḍ adlis-nni"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Ameslaw akked iduzewlen"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Tafuɣalt n yimesli i d-iteddun"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Tafuɣalt n yimesli yezrin"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Skenni neɣ sɣur-d isefra"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Ssarem-d isefra"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Sken iduzwilen ticki"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Iduzwilen i d-iteddun"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Iduzwilen yezrin"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Beddel iduzwilen wis sin"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Tugna"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Semɣeṛ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Semẓi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Ales awennez n usimɣeṛ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Yekkes n umennuɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Aṭas n umennuɣ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Yekkes tafat"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Aṭas n tafat"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Aḥric n gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Aṭas n gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Tekkes tafat n yiɣil"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Aṭas n tiɣriwin n yiẓuran"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Sgugem"
+
+#: bioscope/resources/ui/window.blp
+msgid "_New Window"
+msgstr "Asfaylu amay_nut"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Open…"
+msgstr "Ldi (_O)…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Ldi akaram…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Ldi _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Amazray n tmuɣli"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Rnu ɣer tebdart n tɣuri…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_Sken-it-id deg ifuyla"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Talɣut ɣef umidya"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Tugna deg tugna"
+
+#: bioscope/resources/ui/window.blp
+msgid "Take _Screenshot"
+msgstr "Ṭṭef-d agdil (_S)"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw (_K)"
+
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Ismenyafen"
+
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_Ɣef Bioscope"
+
+#: bioscope/resources/ui/window.blp
+msgid "Main Menu"
+msgstr "Umuɣ agejdan"
+
+#: bioscope/resources/ui/window.blp
+msgid "Drag and drop videos here"
+msgstr "Zuɣer syen sers tividyutin da"
+
+#: bioscope/resources/ui/window.blp
+msgid "Unable to Play Video"
+msgstr "Ur izmir ara ad yurar uvidyu"
+
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Ixuṣ ukudik"
+
+#: bioscope/resources/ui/window.blp
+msgid "Toggle Duration/Remaining"
+msgstr "Taggayt n umennuɣ/teddart"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Rnu afaylu n yimesli"
+
+#~ msgid "Video Player"
+#~ msgstr "Imeɣri n uvidyu"
+
+#~ msgid "The app playing a video"
+#~ msgstr "Asnas d-yeɣɣaṛen tavidyut"
+
+#~ msgid "Open…"
+#~ msgstr "Ldi…"
+
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Inegzumen n unasiw"
+
+#~ msgid "Help"
+#~ msgstr "Tallalt"
+
+#~ msgid "None"
+#~ msgstr "Ula d yiwen"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Rnu afaylu n iduzwilen…"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Sebded azegrir"
+
+#~ msgid "Installing…"
+#~ msgstr "Yessebdad…"
+
+#~ msgid "translator_credits"
+#~ msgstr "Athmane MOKRAOUI"
+
+#~ msgid "_Language"
+#~ msgstr "Tut_layt"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Zzi ɣer zelmaḍ"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Zzi ɣer yeffus"
+
+#~ msgid "Video Options"
+#~ msgstr "Tinefrunin n uvidyu"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Ddu ɣer sdat s 10 n tesdidin"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Ddu ɣer sdat s 10 n tesdidin"
+
+#~ msgid "_About Video Player"
+#~ msgstr "Ɣef imeɣṛi n uvidyu"

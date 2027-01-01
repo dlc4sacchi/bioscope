@@ -1,13 +1,16 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+"""Present the queue using recycled rows and lazy thumbnail requests."""
 
+from collections.abc import Callable
 from typing import Any
 
-from gi.repository import Adw, Gdk, Gio, GLib, GObject, Gtk, Pango
+from gi.repository import Adw, Gdk, Gio, GLib, Gtk, Pango
 
 from bioscope.media_probe import MediaProbe
 from bioscope.play_queue import PlayQueue, QueueEntry
-from bioscope.util.weak import weak
-from bioscope.utils import nanoseconds_to_timestamp
+from bioscope.util.signals import signal
+from bioscope.util.weak import weak, weak_ref
+from bioscope.utils import lookup_action, nanoseconds_to_timestamp
 
 from .thumbnail import Thumbnail
 
@@ -17,14 +20,14 @@ class QueuePanel(Gtk.Popover):
 
     __gtype_name__ = "QueuePanel"
 
-    play_entry = GObject.Signal(name="play-entry", arg_types=(object,))
-    files_dropped = GObject.Signal(name="files-dropped", arg_types=(object, str))
-    remove_entry = GObject.Signal(name="remove-entry", arg_types=(int,))
+    play_entry = signal("play-entry", object)
+    files_dropped = signal("files-dropped", object, str)
+    remove_entry = signal("remove-entry", int)
 
     def __init__(self, queue: PlayQueue, probe: MediaProbe) -> None:
         super().__init__()
         self.add_css_class("queue-panel")
-        self._queue = queue
+        self.queue = queue
         self._probe = probe
         self._model: Gio.ListStore | None = None
         self._visible: set[QueueRow] = set()
@@ -84,11 +87,11 @@ class QueuePanel(Gtk.Popover):
         self.set_child(self.toast_overlay)
 
         self._handler = queue.connect("changed", weak(self.refresh))
-        self.connect("map", lambda panel: panel._focus(panel._queue.index))
+        self.connect("map", QueuePanel._focus_current)
         self.connect("unmap", QueuePanel._on_unmap)
 
     def teardown(self) -> None:
-        self._queue.disconnect(self._handler)
+        self.queue.disconnect(self._handler)
         self._on_unmap()
         self.set_child(None)
         self._list.set_factory(None)
@@ -104,21 +107,24 @@ class QueuePanel(Gtk.Popover):
         self.repeat_button.set_tooltip_text(names.get(mode, _("Repeat: Off")))
         self.repeat_button.set_active(mode != "Off")
 
-    def _setup(self, _factory, item: Gtk.ListItem) -> None:
+    def _setup(self, _factory: Gtk.SignalListItemFactory, item: Gtk.ListItem) -> None:
         row = QueueRow(self, item)
-        row.connect("map", QueueRow._on_map)
+        row.connect("map", QueueRow.show_entry)
         row.connect("unmap", weak(self._cancel_details))
         item.set_child(row)
 
-    def _bind(self, _factory, item: Gtk.ListItem) -> None:
+    def _bind(self, _factory: Gtk.SignalListItemFactory, item: Gtk.ListItem) -> None:
         row = item.get_child()
-        row.entry = item.get_item()
-        item.set_accessible_label(row.entry.title)
+        entry = item.get_item()
+        assert isinstance(row, QueueRow) and isinstance(entry, QueueEntry)
+        row.entry = entry
+        item.set_accessible_label(entry.title)
         if row.get_mapped():
-            row._on_map()
+            row.show_entry()
 
-    def _unbind(self, _factory, item: Gtk.ListItem) -> None:
+    def _unbind(self, _factory: Gtk.SignalListItemFactory, item: Gtk.ListItem) -> None:
         row = item.get_child()
+        assert isinstance(row, QueueRow)
         row.entry = None
         self._cancel_details(row)
 
@@ -127,20 +133,24 @@ class QueuePanel(Gtk.Popover):
             self._visible.remove(row)
             row.remove_css_class("current")
             row.thumbnail.set_paintable(None)
-            paths = {r.entry.path for r in self._visible} | {self._counting}
-            self._probe.keep_visible(paths - {None})
+            paths = {r.entry.path for r in self._visible if r.entry and r.entry.path}
+            if self._counting:
+                paths.add(self._counting)
+            self._probe.keep_visible(paths)
 
-    def _on_files_dropped(self, _target, files: Gdk.FileList, _x, _y) -> bool:
+    def _on_files_dropped(
+        self, _target: Gtk.DropTarget, files: Gdk.FileList, _x: float, _y: float
+    ) -> bool:
         self.files_dropped.emit(files.get_files(), "queue")
         return True
 
     def _on_row_activated(self, _list: Gtk.ListView, position: int) -> None:
-        self.play_entry.emit(self._queue.entries[position])
+        self.play_entry.emit(self.queue.entries[position])
 
     def refresh(self, *_args: Any) -> None:
         if self._model is None:
             return
-        self._queue.sync_model(self._model)
+        self.queue.sync_model(self._model)
         for row in self._visible:
             row.update()
         self._update_summary()
@@ -150,7 +160,7 @@ class QueuePanel(Gtk.Popover):
         """Read what the total still needs, one file at a time behind visible rows."""
         if self._counting or self._model is None:
             return
-        for entry in self._queue.entries[self._queue.index + 1 :]:
+        for entry in self.queue.entries[self.queue.index + 1 :]:
             if entry.path and entry.path not in self._probe.durations:
                 self._counting = entry.path
                 self._probe.request_duration(entry.path, weak(self._length_ready))
@@ -161,18 +171,23 @@ class QueuePanel(Gtk.Popover):
         self._counting = None
         self._next_length()
 
+    def _focus_current(self) -> None:
+        self._focus(self.queue.index)
+
     def _focus(self, index: int) -> None:
-        if 0 <= index < len(self._queue):
+        if 0 <= index < len(self.queue):
             self._list.scroll_to(index, Gtk.ListScrollFlags.FOCUS, None)
 
     def _update_summary(self) -> None:
-        remaining = len(self._queue) - self._queue.index - 1
-        if self._queue.index < 0 or remaining <= 0:
+        remaining = len(self.queue) - self.queue.index - 1
+        if self.queue.index < 0 or remaining <= 0:
             self._summary.set_subtitle("")
             return
-        lengths = []
-        for entry in self._queue.entries[self._queue.index + 1 :]:
-            if not (duration := self._probe.durations.get(entry.path)):
+        lengths: list[int] = []
+        for entry in self.queue.entries[self.queue.index + 1 :]:
+            if not entry.path or not (
+                duration := self._probe.durations.get(entry.path)
+            ):
                 break
             lengths.append(duration)
         text = _("{} up next").format(remaining)
@@ -186,12 +201,19 @@ class QueuePanel(Gtk.Popover):
             )
         self._summary.set_subtitle(text)
 
+    def show_row(self, row: "QueueRow") -> None:
+        if row in self._visible:
+            return
+        self._visible.add(row)
+        row.populate()
+        self._load_details(row)
+
     def _load_details(self, row: "QueueRow") -> None:
         entry = row.entry
-        path = entry.path
-        if not path:
+        if entry is None or not (path := entry.path):
             return
-        weak_row = row.weak_ref()
+        weak_row = weak_ref(row)
+        update_summary = weak(self._update_summary)
         probe = self._probe
 
         def cover() -> None:
@@ -201,7 +223,7 @@ class QueuePanel(Gtk.Popover):
         def duration() -> None:
             if (target := weak_row()) and target.entry is entry and target.get_mapped():
                 target.update_detail()
-                target._panel._update_summary()
+                update_summary()
                 probe.request_cover(path, cover, 64 * target.get_scale_factor())
 
         if path in probe.durations:
@@ -210,13 +232,13 @@ class QueuePanel(Gtk.Popover):
             probe.request_duration(path, duration)
 
     def duration_of(self, entry: QueueEntry) -> str | None:
-        duration = self._probe.durations.get(entry.path)
+        duration = self._probe.durations.get(entry.path) if entry.path else None
         return nanoseconds_to_timestamp(duration) if duration else None
 
     def do_show(self) -> None:
-        if window := self.get_root():
+        if isinstance(window := self.get_root(), Gtk.Window):
             # The smallest window is narrower than the panel likes to be
-            self.set_size_request(min(400, window.get_width() - 24), -1)
+            self.set_size_request(max(0, min(400, window.get_width() - 24)), -1)
         self._model = Gio.ListStore.new(QueueEntry)
         self.refresh()
         self._list.set_model(Gtk.NoSelection.new(self._model))
@@ -245,7 +267,7 @@ class QueuePanel(Gtk.Popover):
         index = row.place
         if key in (Gdk.KEY_Delete, Gdk.KEY_BackSpace):
             self.remove_entry.emit(index)
-            self._focus(min(index, len(self._queue) - 1))
+            self._focus(min(index, len(self.queue) - 1))
             return True
         if state & Gdk.ModifierType.ALT_MASK and key in (Gdk.KEY_Up, Gdk.KEY_Down):
             self.move(index, index + (-1 if key == Gdk.KEY_Up else 1))
@@ -254,7 +276,7 @@ class QueuePanel(Gtk.Popover):
 
     def move(self, source: int, target: int) -> bool:
         """Move a row and keep the keyboard focus on it. Returns whether it moved."""
-        if not self._queue.move(source, target):
+        if not self.queue.move(source, target):
             return False
         self._focus(target)
         if row := self._list.get_focus_child():
@@ -268,16 +290,14 @@ class QueuePanel(Gtk.Popover):
         return True
 
 
-def _apply_action(weak_row, entry, name) -> None:
+def _apply_action(
+    weak_row: Callable[[], "QueueRow | None"], entry: QueueEntry, name: str
+) -> None:
     # Let the menu close first. The row may already have been recycled.
     row = weak_row()
     if not row or row.entry is not entry or not row.get_visible():
         return
-    row.get_parent().grab_focus()
-    if name == "remove":
-        row._panel.remove_entry.emit(row.place)
-    else:
-        row._panel.move(row.place, row.place + (-1 if name == "move-up" else 1))
+    row.apply_action(name)
 
 
 class QueueRow(Gtk.Box):
@@ -287,33 +307,34 @@ class QueueRow(Gtk.Box):
 
     def __init__(self, panel: QueuePanel, item: Gtk.ListItem) -> None:
         super().__init__(spacing=12, height_request=60)
-        self.entry = None
-        self._weak_panel = panel.weak_ref()
-        self._item = item.weak_ref()
+        self.entry: QueueEntry | None = None
+        self._weak_panel = weak_ref(panel)
+        self._item = weak_ref(item)
 
     @property
     def place(self) -> int:
-        return self._item().get_position()
+        item = self._item()
+        return item.get_position() if item else Gtk.INVALID_LIST_POSITION
 
-    def _on_map(self) -> None:
+    def show_entry(self) -> None:
         # GTK maps its whole prefetch buffer before the first allocation.
         if self._show_entry():
-            self.add_tick_callback(QueueRow._show_entry)
+            self.add_tick_callback(lambda _widget, _clock: self._show_entry())
 
-    def _show_entry(self, *_args) -> bool:
+    def _show_entry(self) -> bool:
         if self.get_mapped() and not self.get_width():
             return True
-        if self.entry and self.get_mapped() and self not in self._panel._visible:
-            self._populate()
-            self._state = None
-            self.update()
-            self._panel._visible.add(self)
-            self._panel._load_details(self)
+        if self.entry and self.get_mapped():
+            self._panel.show_row(self)
         return False
 
-    def _populate(self) -> None:
-        if self.get_first_child():
-            return
+    def populate(self) -> None:
+        if not self.get_first_child():
+            self._build_widgets()
+        self._state = None
+        self.update()
+
+    def _build_widgets(self) -> None:
         self.thumbnail = Thumbnail(64, 36)
         self._badge = Gtk.Image(icon_name="media-playback-start-symbolic")
         self._badge.add_css_class("osd")
@@ -338,9 +359,9 @@ class QueueRow(Gtk.Box):
         self._actions = Gio.SimpleActionGroup()
         self.insert_action_group("row", self._actions)
         menu, order, removal = Gio.Menu(), Gio.Menu(), Gio.Menu()
-        weak_row = self.weak_ref()
+        weak_row = weak_ref(self)
 
-        def activate(action, _parameter):
+        def activate(action: Gio.SimpleAction, _parameter: GLib.Variant | None) -> None:
             if (row := weak_row()) and row.entry:
                 GLib.idle_add(_apply_action, weak_row, row.entry, action.get_name())
 
@@ -367,10 +388,14 @@ class QueueRow(Gtk.Box):
 
     @property
     def _panel(self) -> QueuePanel:
-        return self._weak_panel()
+        panel = self._weak_panel()
+        assert panel is not None
+        return panel
 
     def update(self) -> None:
-        queue = self._panel._queue
+        if self.entry is None:
+            return
+        queue = self._panel.queue
         total = len(queue)
         current = self.entry is queue.current
         index = self.place
@@ -386,16 +411,21 @@ class QueueRow(Gtk.Box):
         self._title.set_label(self.entry.title)
         self.set_tooltip_text(self.entry.name)
         self._badge.set_visible(current)
-        self.get_parent().update_relation(
-            [Gtk.AccessibleRelation.POS_IN_SET, Gtk.AccessibleRelation.SET_SIZE],
-            [index + 1, total],
-        )
-        self._actions.lookup_action("move-up").set_enabled(index > 0)
-        self._actions.lookup_action("move-down").set_enabled(index + 1 < total)
+        if parent := self.get_parent():
+            parent.update_relation(
+                [Gtk.AccessibleRelation.POS_IN_SET, Gtk.AccessibleRelation.SET_SIZE],
+                [index + 1, total],
+            )
+        if up := lookup_action(self._actions, "move-up"):
+            up.set_enabled(index > 0)
+        if down := lookup_action(self._actions, "move-down"):
+            down.set_enabled(index + 1 < total)
         self.update_detail()
 
     def update_detail(self) -> None:
         """Show the state and duration below the title."""
+        if self.entry is None:
+            return
         state = (
             _("Couldn’t play")
             if self.entry.failed
@@ -408,9 +438,19 @@ class QueueRow(Gtk.Box):
         )
         self._detail.set_label(subtitle)
         self._detail.set_visible(bool(subtitle))
-        self._item().set_accessible_label(
-            ", ".join(filter(None, (self.entry.title, subtitle)))
-        )
+        if item := self._item():
+            item.set_accessible_label(
+                ", ".join(filter(None, (self.entry.title, subtitle)))
+            )
+
+    def apply_action(self, name: str) -> None:
+        if self.entry is None or not (parent := self.get_parent()):
+            return
+        parent.grab_focus()
+        if name == "remove":
+            self._panel.remove_entry.emit(self.place)
+        else:
+            self._panel.move(self.place, self.place + (-1 if name == "move-up" else 1))
 
     def _set_up_drag(self) -> None:
         # GTK highlights the row under the pointer, the dragged one takes its place
@@ -428,7 +468,7 @@ class QueueRow(Gtk.Box):
         return Gdk.ContentProvider.new_for_value(self.entry)
 
     def _on_drop(self, _target: Any, entry: QueueEntry, _x: float, _y: float) -> bool:
-        entries = self._panel._queue.entries
+        entries = self._panel.queue.entries
         if entry not in entries:
             return False
         return self._panel.move(entries.index(entry), self.place)

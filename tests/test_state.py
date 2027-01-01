@@ -28,27 +28,34 @@ bioscope.system = "Linux"
 bioscope.log_file = None
 bioscope.state_settings = Mock()
 bioscope.state_settings.get_boolean.return_value = True
+from bioscope import utils
+from bioscope.util import background as tasks
 
 
 class Window:
     def __init__(self, uri=""):
-        self.play = SimpleNamespace(props=SimpleNamespace(uri=uri))
+        from bioscope.widgets.file_opener import FileOpener
+
+        self.opener = FileOpener(self)
+        self.play = SimpleNamespace(uri=uri)
         self.playback_state = SimpleNamespace(media_info=None, position=0)
         self.changes = SimpleNamespace(saved={})
         self.has_video = bool(uri)
         self.present = Mock()
-        self.restoring = False
+        self.closed = False
+        self.session = SimpleNamespace(restoring=False)
         self.queue = PlayQueue()
         if uri:
             self.queue.replace([Gio.File.new_for_uri(uri)])
         self.teardown_playback = Mock()
         self.play_files = Mock()
+        self.queue_controls = Mock()
 
 
 with patch.dict(
     sys.modules, {"bioscope.widgets.window": SimpleNamespace(Window=Window)}
 ):
-    from bioscope import main, utils
+    from bioscope import main
 
 
 class State(unittest.TestCase):
@@ -133,18 +140,18 @@ class State(unittest.TestCase):
 
     def test_loading_or_failed_keeps_resume(self):
         win = Window("file:///movie")
-        key = utils.get_file_hash_identifier(win.play.props.uri)
+        key = utils.get_file_hash_identifier(win.play.uri)
         file = self.path / "playback_history.json"
         file.write_text(json.dumps({key: 100}))
         self.app.save_play_position(win)
         win.playback_state.media_info = SimpleNamespace(uri="file:///old")
         self.app.save_play_position(win)
         self.assertEqual(utils.read_state(file.name), {key: 100})
-        win.playback_state.media_info.uri = win.play.props.uri
-        win.restoring = True
+        win.playback_state.media_info.uri = win.play.uri
+        win.session.restoring = True
         self.app.save_play_position(win)
         self.assertEqual(utils.read_state(file.name), {key: 100})
-        win.restoring = False
+        win.session.restoring = False
         utils.read_state("video_changes.json")
         with patch.object(Path, "read_text", side_effect=AssertionError):
             for value in (0, 20, 42):
@@ -222,7 +229,7 @@ class State(unittest.TestCase):
             calls.append(threading.current_thread())
             loop.quit()
 
-        utils.in_background(work, done)
+        tasks.in_background(work, done)
         timeout = GLib.timeout_add_seconds(3, loop.quit)
         loop.run()
         if len(calls) == 2:
@@ -230,6 +237,35 @@ class State(unittest.TestCase):
         self.assertEqual(len(calls), 2)
         self.assertIsNot(calls[0], threading.main_thread())
         self.assertIs(calls[1], threading.main_thread())
+
+    def test_background_work_is_bounded_and_cancelled_jobs_do_not_start(self):
+        gate, full = threading.Event(), threading.Event()
+        threads = set()
+        lock = threading.Lock()
+
+        def wait():
+            with lock:
+                threads.add(threading.get_ident())
+                if len(threads) == 4:
+                    full.set()
+            gate.wait(5)
+
+        jobs = [tasks.in_background(wait, lambda _result: None) for _ in range(4)]
+        try:
+            self.assertTrue(full.wait(3))
+            work = Mock()
+            task = tasks.BackgroundTask()
+            task.start(work, Mock())
+            task.cancel()
+            jobs.extend(
+                tasks.in_background(wait, lambda _result: None) for _ in range(8)
+            )
+        finally:
+            gate.set()
+            for job in jobs:
+                job.result(timeout=3)
+        self.assertEqual(len(threads), 4)
+        work.assert_not_called()
 
     def test_empty_queue(self):
         saved = {"videos": ["file:///saved"], "current": 0}
@@ -265,22 +301,24 @@ class State(unittest.TestCase):
         (self.path / "ok.mp4").touch()
         win = Window()
         loop = GLib.MainLoop()
-        win.play_files.side_effect = lambda files, **kwargs: loop.quit()
+        win.queue_controls.replace.side_effect = lambda _files, **_kwargs: loop.quit()
         with patch.object(self.app, "_new_window", return_value=win):
             self.app.do_open([Gio.File.new_for_path(str(self.path))], 1, "")
             timeout = GLib.timeout_add_seconds(3, loop.quit)
             loop.run()
-            win.play_files.assert_called_once()
-            self.assertFalse(win.play_files.call_args.kwargs["queue_folder"])
+            win.queue_controls.replace.assert_called_once()
+            self.assertFalse(
+                win.queue_controls.replace.call_args.kwargs["queue_folder"]
+            )
             GLib.source_remove(timeout)
-        files = win.play_files.call_args.args[0]
+        files = win.queue_controls.replace.call_args.args[0]
         self.assertEqual([f.get_basename() for f in files], ["ok.mp4"])
 
     def test_external_track_chooser_and_screenshot_preference(self):
         with patch.object(bioscope, "PREFIX", "/test", create=True):
             from bioscope.widgets import dialogs
 
-        win = Mock()
+        win = Mock(closed=False)
         win.playing_gfile = Gio.File.new_for_path("/tmp/movie.mp4")
         dialog = win.choose_audio_dialog
         audio = Gio.File.new_for_path("/tmp/song.wav")
@@ -307,20 +345,17 @@ class State(unittest.TestCase):
                     )
 
     def test_queue_folder_only_for_a_single_dropped_file(self):
-        with patch.object(bioscope, "PREFIX", "/test", create=True):
-            from bioscope.widgets import dialogs
+        from bioscope.widgets.file_opener import FileOpener
 
         win = Mock()
         video = Gio.File.new_for_path("/tmp/season/E2.mp4")
-        dialogs.use_dropped_files(win, [video], False, "play", originals=[video])
-        win.play_files.assert_called_once_with([video], queue_folder=True)
-        dialogs.use_dropped_files(
-            win, [video], False, "play", originals=[video.get_parent()]
-        )
-        win.play_files.assert_called_with([video], queue_folder=False)
-        dialogs.use_dropped_files(win, [video], False, "queue", originals=[video])
-        win.add_to_queue.assert_called_once_with([video])
-        self.assertEqual(win.play_files.call_count, 2)
+        FileOpener(win)._use_drop([video], "play", [video])
+        win.queue_controls.replace.assert_called_once_with([video], queue_folder=True)
+        FileOpener(win)._use_drop([video], "play", [video.get_parent()])
+        win.queue_controls.replace.assert_called_with([video], queue_folder=False)
+        FileOpener(win)._use_drop([video], "queue", [video])
+        win.queue_controls.add_to_queue.assert_called_once_with([video])
+        self.assertEqual(win.queue_controls.replace.call_count, 2)
 
     def test_screenshot_name(self):
         with patch.object(bioscope, "PREFIX", "/test", create=True):
@@ -343,6 +378,40 @@ class State(unittest.TestCase):
         self.assertEqual(stamp(-1_000_000_000), "0:00")
         self.assertEqual(stamp(90_061_000_000_000), "25:01:01")
         self.assertEqual(stamp(61_000_000_000, hours=True), "00:01:01")
+
+    def test_private_addresses_stay_out_of_recent_files(self):
+        from bioscope.widgets import recent_videos as history
+
+        with patch.object(history.Gtk.RecentManager, "get_default") as manager:
+            for uri in (
+                "https://example.org/movie?token=private",
+                "https://user:password@example.org/movie",
+                "rtsp://example.org/stream#private",
+                "https://example.org/private/path",
+            ):
+                history.remember_video(Gio.File.new_for_uri(uri))
+            manager.assert_not_called()
+            local = Gio.File.new_for_path("/tmp/episode.mp4")
+            history.remember_video(local)
+            manager.return_value.add_item.assert_called_once_with(local.get_uri())
+
+    def test_queue_restore_omits_private_urls_and_preserves_selection(self):
+        win = Window()
+        public = ["https://example.org/a", "https://example.org/b"]
+        private = [
+            "https://example.org/movie?token=private",
+            "https://user:password@example.org/movie",
+            "rtsp://example.org/stream#private",
+        ]
+        uris = [public[0], *private, public[1]]
+        win.queue.replace(map(Gio.File.new_for_uri, uris), start=4)
+        self.assertEqual(self.app._queue_state(win), {"videos": public, "current": 1})
+        utils.write_state("queue.json", {"videos": uris, "current": 4})
+        self.app._reopen_queue(win)
+        self.assertEqual(
+            [f.get_uri() for f in win.play_files.call_args.args[0]], public
+        )
+        self.assertEqual(win.play_files.call_args.kwargs["start"], 1)
 
     def test_history_entries(self):
         from bioscope.widgets import recent_videos as history
@@ -386,6 +455,7 @@ class State(unittest.TestCase):
         loop = GLib.MainLoop()
         with (
             patch.object(Gtk.RecentManager, "get_default", return_value=manager),
+            patch.object(GLib, "get_application_name", return_value="Bioscope"),
             patch("builtins._", str, create=True),
         ):
             parent = Adw.Window()
@@ -440,11 +510,44 @@ class State(unittest.TestCase):
         with (
             patch.object(main.Application, "win", win),
             patch.object(bioscope.state_settings, "get_boolean", return_value=False),
-            patch.object(main, "in_background") as background,
+            patch.object(tasks, "in_background") as background,
         ):
             self.app.do_open([first], 1, "")
             self.app.do_open([second], 1, "")
             older, newer = background.call_args_list
             newer.args[1](([second], False))
             older.args[1](([first], False))
-        win.play_files.assert_called_once_with([second], queue_folder=True)
+        win.queue_controls.replace.assert_called_once_with([second], queue_folder=True)
+
+    def test_folder_and_drop_share_the_latest_request(self):
+        with patch.object(bioscope, "PREFIX", "/test", create=True):
+            from bioscope.widgets import dialogs
+
+        win = Window()
+        dialog = Mock()
+        folder = Gio.File.new_for_path(str(self.path))
+        dialog.select_folder_finish.return_value = folder
+        video = folder.get_child("new.mp4")
+        with patch.object(tasks, "in_background") as background:
+            dialogs.on_open_folder(win, dialog, None)
+            win.opener.dropped(None, [folder], "play")
+            win.opener.open([video])
+            first, dropped, latest = background.call_args_list
+            latest.args[1](([video], False))
+            for old in (dropped, first):
+                old.args[1](([folder.get_child("old.mp4")], False))
+            self.assertFalse(win.opener.pending)
+        win.queue_controls.replace.assert_called_once_with([video], queue_folder=True)
+
+    def test_cancelled_scan_drops_success_and_failure(self):
+        win = Window()
+        video = Gio.File.new_for_path("/tmp/old.mp4")
+        with patch.object(tasks, "in_background") as background:
+            win.opener.open([video])
+            work, done, failed = background.call_args.args
+            win.opener.cancel()
+            self.assertEqual(work(), ([], False))
+            done(([video], False))
+            failed()
+        win.queue_controls.replace.assert_not_called()
+        self.assertFalse(win.opener.pending)

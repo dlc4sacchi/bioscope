@@ -2,12 +2,13 @@
 # Copyright (C) 2024 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Jose Riha <jose1711@gmail.com>, 2024.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-11-27 12:20+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-08-27 20:26+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <Slovak>\n"
@@ -18,68 +19,1389 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Prehrávač videí"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Prehráva videá"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "video;film;klip;prehrávač;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Nové okno"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Sledovať videá ľahko"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Sledujte bez rozptyľovania"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Prehrávajte svoje obľúbené filmy a video súbory bez problémov. Prehrávač "
-"videa ponúka jednoduché ovládacie prvky prehrávania, ktoré vám pri sledovaní "
-"nebudú prekážať, režim na celú obrazovku, nastaviteľnú rýchlosť prehrávania, "
-"viacjazyčné stopy a titulky a snímky obrazovky — všetko, čo potrebujete pre "
-"priamy zážitok zo sledovania."
+"Bioscope — Ovládanie prehrávania sa automaticky ukrýva, keď sa pozriete na "
+"video. Presunúť ukazovateľ cez priečinkový riadok pre zobrazenie videa a "
+"kapitoly. Pridajte do prehrávacieho zoznamu celý priečok epizód a pokračujte"
+" v sledovaní filmu odtiaľ, odkiaľ ste sa zastavili."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "Projekt GNOME"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Môžete si pozrieť video v malom okne, keď pracujete. Predstavujte titulky v "
+"dvoch jazykoch naraz alebo prilepte odkaz na video. Môžete nastaviť jas, "
+"rotáciu a synchronizáciu bez zmeny pôvodného súboru."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Aplikácia prehrávajúca video"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Toto je beta verzia. Táto aplikácia je vyvinutá nezávisle a je "
+"založená na video prehrávači GNOME Showtime."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Účastníci — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr ""
+"Pozrite sa na film s jednoduchými ovládacími prvkami, ktoré automaticky "
+"zmiznú"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"Predbežné prezeranie videa a kapitoly pred preskočením do novej polohy"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr ""
+"Pridajte do prehrávacieho zoznamu celý priečok a zmenite pořadie videí"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Vytvorenie titulkov v dvoch jazykoch naraz"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Vyberte vzhľad titulkov"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Pokračujte v sledovaní videa v malom okne"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Zahraj miestne videá a online streamovanie. Predbežné rámy na priečinku "
+"postupu a pokračovanie prehrávania z poslednej pozície. Prvá verzia tiež "
+"podporuje režim obrázok v obrázku a dve titulky."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Čo zobraziť na pozícii koncového časového údaja"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "Napr. celkovú dobu trvania videa alebo zostávajúci čas"
 
-#: bioscope/main.py:82
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Viditeľné ovládacie prvky prehrávania"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Jednoduchá, Stredná, Pokročilé"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Ako otvoriť videá, ktoré ste už pozreli"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Spýtajte sa, či chcete obnoviť prehrávanie, vždy obnoviť alebo začať od "
+"začiatku"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Pridať miestne videá do zoznamu nedávnych súborov"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Pridajte ostatné videá do zoznamu prehrávania"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Keď je otvorené jediné video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Ukážte titulky na snímkach obrazovky"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Objem od 0 do 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Udržujte pomer stránok okna"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Na zachovanie pomeru stránok okna je potrebná rozšírenie GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Ukážte tlačidlo obrázok v obraze"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Vyhľadajte priebeh v režime obrázok v obrázku"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Šírka videa 16:9 v režime obrázok na obrázok"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Videá s rôznymi rozmermi obývajú rovnakú oblasť"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Kedy zobraziť tlačidlá preskočiť dopredu alebo dozadu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Ukryjte tlačidlá, keď existuje prehrávací zoznam, vždy ich zobraziť alebo "
+"vždy ich skryť"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Počet sekúnd na preskočenie tlačidlami a klávesmi šíp"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr ""
+"Ukážte predchádzajúce a nasledujúce tlačidlá, keď existuje prehrávací zoznam"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Ponúkajte sa preskočiť úvodné a záverečné úvery epizódy"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Označte kapitoly na prúdovom riadku"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Vyhľadajte ráme videa nad riadkom postupu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Prevráťte video, aby ste zmenili polohu prehrávania, hlasitosť a jasnosť"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Vypustiť titulky, ak sú k dispozícii"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Prednostné jazyky titulkov"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr ""
+"Udržovať, prekračovať alebo odstrániť originálny formátovanie titulkov"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Zanechajte to prázdne, aby ste použili predvolený font"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Veľkosť titulkov"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Farba titulkov"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Titulky — Tučné"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Titulky — Kurzíva"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Medzi písmenami v titulkoch"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Šírka okruhu písmen podtitulu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Farba okruhu písmen podtitulu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Vzdialenosť tieňa za titulkami"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Farba tieňov podtitulu, začínajúca opacitou"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Nakreslite temnú krabicu za titulkami"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Farba pozadia podtitulu, začínajúca nepriaznivosťou"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Otvorte súbory v novom okne pri prehrávaní videa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "Obnovte nastavenia obrázku, farby a synchronizáciu každého videa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Otvorte videá z predchádzajúcej sezóny, keď sa aplikácia začne"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "Kliknutím na video nič nerobí alebo zastaví a obnoví prehrávanie"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Pravým kliknutím na video sa otvorí menu, zastaví prehrávanie alebo nič "
+"nerobí"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Maximálna výška online videí, rozlíšenie obrazovky alebo najlepšia kvalita"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Prednostné zvukové jazyky"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Znížte rozdiel vo hlasnosti medzi tichými a hlasnými scénami"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Nastavte jas vonkajších monitorov pomocou ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Použite grafickú kartu na dekódovanie videa"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Prehrávanie videa"
 
-#: bioscope/mpris.py:312 bioscope/widgets/window.py:1173
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Neznámy názov"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:84
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Kapitola {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Preskočiť súhrn"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Preskočiť úvod"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Ďalšia časť"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Preskočiť záverečné titulky"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr ""
+"Jose Riha <jose1711@gmail.com>\n"
+"Dušan Kazik <prescott66@gmail.com>"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Otvoriť URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Odkazy na video súbor alebo webovú stránku obsahujúcu video."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Otvoriť"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Zachránený snímok obrazovky"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Zobraziť v aplikácii Súbory"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Nemôžete uložiť snímačku obrazovky"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Podrobnosti boli skopírované"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Skúsiť znovu"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Otvorte ďalšie video…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Skopírovať technické podrobnosti"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — Súbor môže byť poškodený, chýbajúci alebo v nepodporovanom formáte."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Instaľovať videokódky…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Ako nainštalovať codec"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Požadovaný kódex: {}. Opätovne otvorte aplikáciu po inštalácii kódexu"
+" (Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Začnite prehrávanie teraz"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Pridať do frontu"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Pridať titulky"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Nie je možné prečítať vybrané súbory"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Táto priečinka neobsahuje žiadne videá"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Najprv otvorte video a potom naň nahraďte titulky"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Mono"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Stereo"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "Priestorový zvuk 5.1"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "Priestorový zvuk 7.1"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} kanály"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Informácia o médiu"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "Súbor"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Názov"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Umiestnenie"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Trvanie"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Veľkosť"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Kontajner"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Video"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Kodek"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Frekvencia snímok"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitová rýchlosť"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Farba"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Dekódovanie"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Hardvér ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Softvér"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Zvuk"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Kanály"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Vzorkovacia frekvencia"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Zvuk"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Titulky"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Kapitoly"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Obrázok"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_Opakovať odtiaľto"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_Opakovať potiaľto"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Zastaviť opakovanie"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Rýchlosť"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "P_restaviť všetky zmeny v tomto videu"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Oneskorenie"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Bez zvuku"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_Pridať zvukový súbor…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Vypnuté"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_Druhé titulky"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_Pridať súbor s titulkami…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Výška"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Štýl…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "Pozná_mka na prúdovom riadku"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Automaticky"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Vypnuté"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Vyplniť"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "Pomer _strán"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Orezať"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Lupa"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Otočiť"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Preklopiť horizontálne"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Preklopiť vertikálne"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Preklopenie"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Jas"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Sýtosť"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gama"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Odtieň"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Späť {} s"
+msgstr[1] "Späť {} s"
+msgstr[2] "Späť {} s"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Dopredu {} s"
+msgstr[1] "Dopredu {} s"
+msgstr[2] "Dopredu {} s"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Vráť sa na hlavné okno"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Obraz v obraze"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Žiadny zvukový výstup nie je k dispozícii"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Žiadny zvuk, nepodporovaný formát zvuku ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Získajte videokódky"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Požadovaný kódex: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Nie je možné prehrávať video “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Udržujte okno v rovnakých pomeroch ako video"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Žiadne čierne pruhy, pokiaľ okno nie je ohraničené, maximalizované alebo v "
+"režime plnej obrazovky"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Vyžadované predĺženie PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Jasnosť vonkajších monitorov"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Inštalovať…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Požadovaný softvér ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Upravuje sa pomocou ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Nemôžem pristupovať k monitoru. Skúste restartovať počítač."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Otváracie videá"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Otvorte súbory v nových oknách"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Keď sa už prehráva video"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Pridať celý priečinok do frontu"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Otvorenie videa pridá aj ostatné videá do toho istého priečinka"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Videá, ktoré ste predtým videli"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Pýtať sa"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Pokračovať"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Spustiť znovu"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Ak ste sledovali viac ako minútu, ale nedokončili ste video"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Pamätajte si nastavenia pre každé video"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Napríklad ošetrenie obrázkov, farby a oneskorenie titulkov"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Opätovne otvorte posledné videá"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Obnovte prehrávací zoznam pri spustení aplikácie"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Uloženie histórie prehrávania videa"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Okno"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Prednostné jazyky (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Vyrovnať hlasitosť"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "Zvýšte hlasitosť tichého prejavu a znížte hlasnosť hlasných scén"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Hardvérové dekódovanie"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Tento výber vypnite, ak má video vizuálne chyby"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Kvalita videa na internete"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Zdieľajte rozlíšenie obrazovky"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Najlepšia"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Videá nižšej kvality sa začínajú hrať rýchlejšie"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Vložte titulky do obrazovky"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Myš a menu"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Kliknutie"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Nerobiť nič"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Hrať alebo zastaviť"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Dvakrát kliknite na režim plnej obrazovky"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Správny kliknutí myšou"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Voľby zobrazenia"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Viditeľné možnosti"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Jednoduchá"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Stredná"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "V menu možnosti prehrávania"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Prečítajte si video"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Prečítajte horizontálne, aby ste zmenili pozíciu prehrávania. Prečítajte "
+"vertikálne, aby ste nastavili hlasitosť alebo jas na pravej polovici videa."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Tlačidlá"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Kľúčy dopredu a dozadu"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Ukryť sa, keď je prehrávací zoznam"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Vždy ukázať"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Nikdy sa neukáže"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Predchádzajúce a nasledujúce tlačidlá"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Ukázané v prípade, že existuje prehrávací zoznam"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Kľúč na preskočenie úvodu"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Pre epizódy s názvami kapitol"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Zmena pozície prehrávania"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Časový interval"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Sekundy na preskočenie pomocou tlačidiel alebo klávesov šíp"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Predbežné zobrazenie na stupni postupu"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Vyhľadať rámec videa pod ukazovateľom myši"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Kapitole na stupni postupu"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Malé medzery na začiatku každej kapitoly"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Umiestnenie"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME potrebuje rozšírenie na to, aby boli okná na vrchole, na všetkých "
+"pracovných priestoroch alebo v rohu"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Nainstalujte rozšírenie PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Podieľané s inými aplikáciami prostredníctvom rozšírenia PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Hore, vľavo"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Hore, vpravo"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Dole, vľavo"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Dole, vpravo"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Vždy navrchu"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Na všetkých pracoviskách"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Uhol obrazovky"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Vzdialenosť od okraje"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Okno s obrázkom v obrázku"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Šírka"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Použite posledný rozmer okna"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Ukazovateľ priebehu"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "tlačidlo obrázok v obrázku"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "V rohu hlavného okna"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Predvoľby"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Všeobecné"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Prehrávanie"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Ovládacie prvky"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Titulky"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Zmenený prehrávací zoznam"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Pridané do prehrávacieho zoznamu"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Videá pridané do prehrávacieho zoznamu ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Odstránené “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Hrací zoznam vyčistený"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Vrátiť späť"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Front prehrávania"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Náhodne"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Pridať do frontu…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Vymazať front"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Opakovať toto video"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Opakovať celý front"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Neopakovať"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Ďalej ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} h {} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Presunul sa na pozíciu {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "Pres_unúť nahor"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "Presunúť na_dol"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Odstrániť"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Viac volieb"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Zlyhanie sa zlyhalo"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Práve sa prehráva"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Dnes"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Včera"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "História sledovania"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Vymazať…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Žiadne záznamy"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Video, ktoré prehráte, sa zobrazí tu"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Vymazať z histórie"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "Zostáva {} minút"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Jasná história prehrávania?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Video súbory nebudú vymazané."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Vymazať"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Stlmené"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Percentuálny podiel pôvodnej veľkosti"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Obnoviť"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Písmo"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Tieň"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Farba tieňa"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Obnoviť vzhľad"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Vzhľad"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Okraj"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Hranica okolo každého písma"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Farba obrysu"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Pozadie"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Vytvorte krabicu namiesto tieňa"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Farba pozadia"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Tučné"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Kurzíva"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Odstup medzi písmenami"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Subtitly s vlastným formátovaním"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Udržujte pôvodné formátovanie"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Použite môj font a farby"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Odstraňte všetky formátovanie a uplatniť svoj vlastný štýl"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Podtitulácie založené na obrázkoch, ako sú napríklad tie na DVD, vždy "
+"udávajú svoj pôvodný vzhľad"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Jazyk"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Zobraziť titulky, ak sú dostupné"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Predbežný prehľad titulkov"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Takto budú vyzerať titulky"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
 #, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
@@ -87,296 +1409,513 @@ msgstr[0] "Nerozpoznaný, {} kanálov"
 msgstr[1] "Nerozpoznaný, {} kanál"
 msgstr[2] "Nerozpoznaný, {} kanály"
 
-#: bioscope/widgets/options.py:89
-msgid "Undetermined"
-msgstr "Nerozpoznaný"
-
-#: bioscope/widgets/options.py:102
-msgid "No Audio"
-msgstr "Bez zvuku"
-
-#: bioscope/widgets/options.py:107
-msgid "None"
-msgstr "Žiadne"
-
-#: bioscope/widgets/options.py:115
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Nerozpoznaný jazyk"
 
-#: bioscope/widgets/options.py:128
-msgid "Add Subtitle File…"
-msgstr "Pridať súbor s titulkami…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Titulky — Vypnuté"
 
-#: bioscope/widgets/window.py:710 bioscope/gtk/window.blp:166
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Druhé titulky — Vypnuté"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Bez titulkov"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Titulky {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Tento audio súbor nie je možné prečítať"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Nie je možné prečítať tento súbor titulkov"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Opakovať od {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Neopakovať"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "výška titulkov"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "vyplniť"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "orezať"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "preklopenie"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "oneskorenie zvuku"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "oneskorenie titulkov"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "pomer strán"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "lupa"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "otočenie"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "jas"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "kontrast"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "sýtosť"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gama"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "odtieň"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Prehrať"
 
-#: bioscope/widgets/window.py:710
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Pozastaviť"
 
-#: bioscope/widgets/window.py:842
-msgid "Details copied"
-msgstr "Podrobnosti boli skopírované"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Otvoriť priečinok"
 
-#: bioscope/widgets/window.py:844
-msgid "Copy Technical Details"
-msgstr "Skopírovať technické podrobnosti"
-
-#: bioscope/widgets/window.py:847
-msgid "Try Again"
-msgstr "Skúsiť znovu"
-
-#: bioscope/widgets/window.py:896
-msgid "No plugin available for this media type"
-msgstr "Pre tento typ médií nie je k dispozícii žiadny zásuvný modul"
-
-#: bioscope/widgets/window.py:904
-msgid "Unable to install the required plugin"
-msgstr "Požadovaný zásuvný modul nie je možné nainštalovať"
-
-#: bioscope/widgets/window.py:911
-msgid "Installing…"
-msgstr "Inštaluje sa…"
-
-#: bioscope/widgets/window.py:915
-#, python-brace-format
-msgid "“{}” codecs are required to play this video"
-msgstr "Na prehranie tohto videa sú vyžadované kodeky „{}“"
-
-#: bioscope/widgets/window.py:918
-msgid "Install Plugin"
-msgstr "Nainštalovať zásuvný modul"
-
-#: bioscope/widgets/window.py:924
-#, python-brace-format
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "Nenašli sa kodeky „{}“, ktoré sú potrebné na prehranie tohto videa"
-
-#: bioscope/widgets/window.py:934
-msgid "Try Anyway"
-msgstr "Skúsiť aj tak"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1150
-msgid "translator-credits"
-msgstr ""
-"Jose Riha <jose1711@gmail.com>\n"
-"Dušan Kazik <prescott66@gmail.com>"
-
-#: bioscope/widgets/window.py:1207
-msgid "Screenshot captured"
-msgstr "Zachytená snímka obrazovky"
-
-#: bioscope/widgets/window.py:1209
-msgid "Show in Files"
-msgstr "Zobraziť v aplikácii Súbory"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Jazyk"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Titulky"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "Op_akovať"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Otočiť"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Rýchlosť prehrávania"
-
-# tooltip
-#: bioscope/gtk/options.blp:108
-msgid "Rotate Left"
-msgstr "Otočí doľava"
-
-# tooltip
-#: bioscope/gtk/options.blp:119
-msgid "Rotate Right"
-msgstr "Otočí doprava"
-
-#: bioscope/gtk/options.blp:129
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Možnosti prehrávania"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Všeobecné"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Zobraziť skratky"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Otvoriť video"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Voľby videa"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Urobiť snímku obrazovky"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Nové okno"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Zatvoriť okno"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Ukončiť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Hlasitosť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Zvýšiť hlasitosť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Znížiť hlasitosť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:25
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Stlmiť/zrušiť stlmenie"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Zobraziť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:450
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Prepnúť režim na celú obrazovku"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Ukončiť režim na celú obrazovku"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Prehrávanie"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Prehrať/pozastaviť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:147
-msgid "Go Back 10 Seconds"
-msgstr "Prejsť o 10 sekúnd dozadu"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Späť"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:183
-msgid "Go Forward 10 Seconds"
-msgstr "Prejsť o 10 sekúnd dopredu"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Vyhľadávať dopredu"
 
-#: bioscope/gtk/shortcuts-dialog.blp:96
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Playback Speed"
 msgstr "Znížiť rýchlosť prehrávania"
 
-#: bioscope/gtk/shortcuts-dialog.blp:101
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Playback Speed"
 msgstr "Zvýšiť rýchlosť prehrávania"
 
-#: bioscope/gtk/sound-options.blp:49
-msgid "Adjust Volume"
-msgstr "Upraviť hlasitosť"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Predchádzajúci videokrása"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Ďalšia snímka"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Opakovať úsek"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Preskočiť úvod / Preskočiť záverečné titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Predchádzajúca kapitola"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Ďalšia kapitola"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Zobraziť front prehrávania"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Predchádzajúce video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Ďalšie video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Odstraňte poslednú zmenu v zozname prehrávania"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Posun videa hore alebo dole"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Odstráňte video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Zvuk a titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Ďalšia zvuková stopa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Predchádzajúca zvuková stopa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Ukázať alebo skryť titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Vytvorte titulky skôr"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Zobraziť titulky neskôr"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Ďalšie titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Predchádzajúce titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Prepnúť druhé titulky"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Obrázok"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Zväčší"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Zmenší"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Obnoví priblíženie"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Zníženie kontrastu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Zvýšenie kontrastu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Zníženie jasnosti"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Zvýšenie jasnosti"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Zníženie gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Zvýšenie gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Zníženie nasýtenosti farbami"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Zvýšenie nasýtenia farbami"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Stlmiť"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_Nové okno"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Otvoriť…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Zobraziť v aplikácii _Súbory"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Otvoriť priečinok…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Otvoriť _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_História sledovania"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Pridať do frontu…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Zobraziť v ap_likácii Súbory"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Informácia o médiu"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Obraz v obraze"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "Zachytiť _snímku obrazovky"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Klávesové skratky"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "_O aplikácii Prehrávač videí"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Predvoľby"
 
-#: bioscope/gtk/window.blp:57
-msgid "Drop Video to Play"
-msgstr "Pustite sem video na prehratie"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "O apli_kácii Bioscope"
 
-#: bioscope/gtk/window.blp:72 bioscope/gtk/window.blp:490
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Hlavná ponuka"
 
-#: bioscope/gtk/window.blp:81
-msgid "Watch Videos"
-msgstr "Sledujte videá"
-
-#: bioscope/gtk/window.blp:82
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Pretiahnite a pustite videá sem"
 
-#: bioscope/gtk/window.blp:85
-msgid "Open…"
-msgstr "Otvoriť…"
-
-#: bioscope/gtk/window.blp:98
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Nie je možné prehrať video"
 
-#: bioscope/gtk/window.blp:103
-msgid "Missing Plugin"
-msgstr "Chýbajúci zásuvný modul"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Chýba kodek"
 
 # tooltip
-#: bioscope/gtk/window.blp:274
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Prepne medzi celkovým trvaním a zostávajúcim časom"
 
-#: bioscope/gtk/window.blp:325
-msgid "Resume"
-msgstr "Pokračovať"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Pridať zvukový súbor"
 
-#: bioscope/gtk/window.blp:365
-msgid "Start Again"
-msgstr "Spustiť znovu"
+#~ msgid "Video Player"
+#~ msgstr "Prehrávač videí"
 
-#: bioscope/gtk/window.blp:552
-msgid "Video"
-msgstr "Video"
+#~ msgid "Watch without distraction"
+#~ msgstr "Sledujte bez rozptyľovania"
 
-#: bioscope/gtk/window.blp:562
-msgid "Subtitles"
-msgstr "Titulky"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Prehrávajte svoje obľúbené filmy a video súbory bez problémov. Prehrávač "
+#~ "videa ponúka jednoduché ovládacie prvky prehrávania, ktoré vám pri sledovaní"
+#~ " nebudú prekážať, režim na celú obrazovku, nastaviteľnú rýchlosť "
+#~ "prehrávania, viacjazyčné stopy a titulky a snímky obrazovky — všetko, čo "
+#~ "potrebujete pre priamy zážitok zo sledovania."
 
-#~ msgid "File"
-#~ msgstr "Súbor"
+#~ msgid "The GNOME Project"
+#~ msgstr "Projekt GNOME"
 
-#~ msgid "Window"
-#~ msgstr "Okno"
+#~ msgid "The app playing a video"
+#~ msgstr "Aplikácia prehrávajúca video"
+
+#~ msgid "Undetermined"
+#~ msgstr "Nerozpoznaný"
+
+#~ msgid "None"
+#~ msgstr "Žiadne"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Pridať súbor s titulkami…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Pre tento typ médií nie je k dispozícii žiadny zásuvný modul"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Požadovaný zásuvný modul nie je možné nainštalovať"
+
+#~ msgid "Installing…"
+#~ msgstr "Inštaluje sa…"
+
+#, python-brace-format
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "Na prehranie tohto videa sú vyžadované kodeky „{}“"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Nainštalovať zásuvný modul"
+
+#, python-brace-format
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "Nenašli sa kodeky „{}“, ktoré sú potrebné na prehranie tohto videa"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Skúsiť aj tak"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Zachytená snímka obrazovky"
+
+#~ msgid "_Language"
+#~ msgstr "_Jazyk"
+
+#~ msgid "_Repeat"
+#~ msgstr "Op_akovať"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Rýchlosť prehrávania"
+
+# tooltip
+#~ msgid "Rotate Left"
+#~ msgstr "Otočí doľava"
+
+# tooltip
+#~ msgid "Rotate Right"
+#~ msgstr "Otočí doprava"
+
+#~ msgid "Video Options"
+#~ msgstr "Voľby videa"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Prejsť o 10 sekúnd dozadu"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Prejsť o 10 sekúnd dopredu"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Upraviť hlasitosť"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Zobraziť v aplikácii _Súbory"
+
+#~ msgid "_About Video Player"
+#~ msgstr "_O aplikácii Prehrávač videí"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Pustite sem video na prehratie"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Sledujte videá"
+
+#~ msgid "Open…"
+#~ msgstr "Otvoriť…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Chýbajúci zásuvný modul"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "Klávesové skratky"
 
 #~ msgid "Help"
 #~ msgstr "Pomocník"
-
-#~ msgid "Bioscope"
-#~ msgstr "Bioscope"
-
-#~ msgid "_About Bioscope"
-#~ msgstr "O apli_kácii Bioscope"

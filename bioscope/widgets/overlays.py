@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Coordinate control visibility, pointer activity and buffering feedback."""
 
 from typing import TYPE_CHECKING
 
@@ -12,6 +13,8 @@ if TYPE_CHECKING:
 
 
 class Overlays:
+    """Show controls on activity and hide them when playback can continue unaided."""
+
     def __init__(self, window: "Window") -> None:
         self._window = window
         self.overlay_widgets = (
@@ -32,7 +35,7 @@ class Overlays:
         self._prev_motion_xy = (None, None)
         window.connect("notify::is-active", self._on_active_changed)
         self._animations: dict[Gtk.Widget, Adw.Animation] = {}
-        self.overlay_motions = []
+        self.overlay_motions: list[Gtk.EventControllerMotion] = []
         for widget in (
             window.controls_box,
             window.bottom_overlay_box,
@@ -87,7 +90,7 @@ class Overlays:
             or any(button.props.active for button in self.overlay_menu_buttons)
             or self._window.options.context_menu.get_mapped()
             or not self._window.has_video
-            or self._window._at_end
+            or self._window.session.at_end
             or self._window.resume_prompt.shown
             or self._window.seeking.held
         ):
@@ -100,7 +103,7 @@ class Overlays:
         if self._window.is_active() and self._window.overlay_motion.contains_pointer():
             self._window.set_cursor_from_name("none")
 
-    def _on_active_changed(self, window: "Window", *_args) -> None:
+    def _on_active_changed(self, window: "Window", *_args: object) -> None:
         if not window.is_active():
             window.set_cursor_from_name(None)
             self._hide_overlays()

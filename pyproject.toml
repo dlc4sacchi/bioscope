@@ -1,80 +1,37 @@
 [project]
-requires-python = ">= 3.13"
+name = "bioscope"
+dynamic = ["version"]
+requires-python = ">=3.13"
 dependencies = ["python-mpv>=1.0.8"]
 
 [dependency-groups]
-dev = ["ruff"]
+dev = ["python-mpv==1.0.8", "ruff==0.17.8", "pyright==1.1.414", "typing-extensions==4.15.0"]
+# Install stub files without rebuilding the system's PyGObject and Cairo.
+gtk-stubs = ["pygobject-stubs==2.20.0"]
 
 [tool.pyright]
-exclude = ["**/__pycache__", "**/.*", "_build/**"]
+include = ["bioscope", "typings"]
+pythonVersion = "3.13"
 typeCheckingMode = "strict"
 
-reportMatchNotExhaustive = "none"
+# GI namespaces are loaded from typelibs at runtime.
 reportMissingModuleSource = "none"
-reportMissingParameterType = "none"
-reportMissingTypeStubs = "none"
-reportRedeclaration = "none"
-reportUnknownArgumentType = "none"
-reportUnknownLambdaType = "none"
-reportUnknownMemberType = "none"
-reportUnknownParameterType = "none"
-reportUnknownVariableType = "none"
-reportUntypedBaseClass = "none"
-reportUntypedFunctionDecorator = "none"
-reportUnusedImport = "none"
-reportUnusedVariable = "none"
 
 [tool.ruff]
 builtins = ["_"]
 format.preview = true
 
 [tool.ruff.lint]
-select = ["ALL"]
-ignore = [
-  "C901",
-  "COM812",
-  "COM819",
-  "D100",
-  "D104",
-  "D105",
-  "D107",
-  "D203",
-  "D206",
-  "D213",
-  "D300",
-  "E111",
-  "E114",
-  "E117",
-  "E402",
-  "ERA001",
-  "FA102",
-  "FBT",
-  "FIX",
-  "FLY002",
-  "PLC0415",
-  "PLR0904",
-  "PLR0911",
-  "PLR0912",
-  "PLR0913",
-  "PLR0914",
-  "PLR0915",
-  "PLR0916",
-  "PLR0917",
-  "Q000",
-  "Q001",
-  "Q002",
-  "Q003",
-  "S310",
-  "TC006",
-  "TD",
-  "TRY301",
-  "W191",
+select = [
+  "A", "ANN2", "ARG", "ASYNC", "B", "C4", "D100", "D101", "DTZ",
+  "E4", "E7", "E9", "EXE", "F", "FURB", "G", "I", "ICN", "ISC",
+  "LOG", "PIE", "RET", "RUF", "SIM", "SLF", "T10", "UP", "W", "YTT",
 ]
+# Translated UI strings and documentation use typographic punctuation.
+ignore = ["RUF001", "RUF002", "RUF003"]
 
-[tool.ruff.lint.flake8-annotations]
-allow-star-arg-any = true
-suppress-dummy-args = true
-suppress-none-returning = true
-
-[tool.ruff.lint.pydocstyle]
-property-decorators = ["gi.repository.GObject.Property"]
+[tool.ruff.lint.per-file-ignores]
+# gi.require_version() must run before importing the bindings.
+"bioscope/main.py" = ["E402"]
+# Source tests install GTK and package fixtures before importing the units under test.
+"tests/*" = ["ANN2", "D100", "D101", "E402", "SLF001"]

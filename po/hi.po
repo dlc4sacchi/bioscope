@@ -2,12 +2,13 @@
 # Copyright (C) 2025 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Scrambled777 <weblate.scrambled777@simplelogin.com>, 2024-2025.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2025-02-25 13:56+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2025-03-06 12:16+0700\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi <indlinux-hindi@lists.sourceforge.net>\n"
@@ -18,308 +19,1878 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 47.1\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/main.py:460
-#: bioscope/gtk/window.blp:192
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
 msgid "Bioscope"
 msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:4
-msgid "Video Player"
-msgstr "वीडियो प्लेयर"
-
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:5
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "वीडियो चलाएं"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:11
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
-msgstr "वीडियो;चलचित्र;फिल्म;क्लिप;प्लेयर;शोटाइम;"
+msgstr "वीडियो;चलचित्र;फिल्म;क्लिप;प्लेयर;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/help-overlay.blp:29
-msgid "New Window"
-msgstr "नई विंडो"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "आसानी से वीडियो देखें"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "बिना किसी व्यवधान के देखें"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Bioscope features "
-"simple playback controls that fade out of your way when you're watching, "
-"fullscreen, adjustable playback speed, multiple language and subtitle "
-"tracks, and screenshots — everything you need for a straightforward viewing "
-"experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"अपनी पसंदीदा फ़िल्में और वीडियो फाइलें बिना किसी परेशानी के चलाएं। शोटाइम में सरल प्लेबैक "
-"नियंत्रण हैं जो वीडियो देखते समय छिप जाते हैं, फुलस्क्रीन, समायोज्य प्लेबैक गति, कई भाषा और "
-"उपशीर्षक ट्रैक, और स्क्रीनशॉट - वह सब कुछ जो आपको एक सरल देखने के अनुभव के लिए चाहिए।"
+"Bioscope — प्लेबैक नियंत्रण स्वचालित रूप से छिप जाते हैं जब आप एक वीडियो "
+"देखते हैं। वीडियो फ्रेम और अध्याय का पूर्वावलोकन करने के लिए प्रगति पट्टी पर"
+" पॉइंटर को स्थानांतरित करें। प्लेलिस्ट में एपिसोडों का पूरा फ़ोल्डर जोड़ें "
+"और जहां से आपने रोक लिया था वहां से फिल्म देखना जारी रखें।"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "वीडियो चलाते समय ऐप"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"आप काम करते समय एक छोटी सी खिड़की में वीडियो देख सकते हैं। एक ही समय में दो "
+"भाषाओं में उपशीर्षक प्रदर्शित करें या वीडियो का लिंक पेस्ट करें। आप मूल "
+"फ़ाइल को बदलने के बिना चमक, घूर्णन और सिंक्रनाइज़ेशन समायोजित कर सकते हैं।"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — यह एक बीटा संस्करण है। यह एप्लिकेशन स्वतंत्र रूप से विकसित किया "
+"गया है और यह GNOME वीडियो प्लेयर शोटाइम पर आधारित है। (Showtime)।"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope के योगदानकर्ता"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr ""
+"सरल नियंत्रणों के साथ एक फिल्म देखें जो स्वचालित रूप से गायब हो जाते हैं"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"नई स्थिति में कूदने से पहले वीडियो फ्रेम और अध्याय का पूर्वावलोकन करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "प्लेलिस्ट में एक पूरा फ़ोल्डर जोड़ें और वीडियो के क्रम को बदलें"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "एक ही समय में दो भाषाओं में उपशीर्षक प्रदर्शित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "उपशीर्षक की उपस्थिति चुनें"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "वीडियो को एक छोटी सी खिड़की में देखना जारी रखें"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"स्थानीय वीडियो और ऑनलाइन स्ट्रीम खेलें। प्रगति पट्टी पर पूर्वावलोकन फ्रेम और"
+" पिछली स्थिति से प्लेबैक को फिर से शुरू करें। पहले संस्करण में पिक्चर-"
+"इन-पिक्चर मोड और दो उपशीर्षक ट्रैक भी समर्थित हैं।"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "अंत समय-चिह्न स्थिति में क्या दिखाना है"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "उदा. वीडियो की कुल अवधि या शेष समय"
 
-#: bioscope/main.py:152
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "दिखाई देने वाले प्लेबैक नियंत्रण"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "सरल, मध्यम, उन्नत"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "पहले से देखे गए वीडियो कैसे खोलें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"पूछें कि प्लेबैक को फिर से शुरू करना है, हमेशा फिर से शुरू करें या शुरुआत से"
+" शुरू करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "हाल की फ़ाइलों की सूची में स्थानीय वीडियो जोड़ें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "फ़ोल्डर में अन्य वीडियो प्लेलिस्ट में जोड़ें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "जब एक भी वीडियो खोला जाता है"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "स्क्रीनशॉट में उपशीर्षक दिखाएं"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "0 से 1 तक की मात्रा"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "वीडियो खिड़की के पहलू अनुपात रखें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"विंडो के पहलू अनुपात को बनाए रखने के लिए एक GNOME एक्सटेंशन की आवश्यकता है"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "चित्र-इन-चित्र बटन प्रदर्शित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "चित्र-इन-चित्र मोड में प्रगति पट्टी प्रदर्शित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "चित्र-इन-चित्र मोड में 16:9 वीडियो की चौड़ाई"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "अलग-अलग अनुपात के वीडियो एक ही क्षेत्र में हैं"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "आगे या पीछे जाने के लिए बटन को प्रदर्शित करने का समय"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"प्लेलिस्ट होने पर बटन छिपाएं, उन्हें हमेशा प्रदर्शित करें या उन्हें हमेशा "
+"छिपाएं"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "बटन और तीर कुंजी के साथ छोड़ने के लिए सेकंड की संख्या"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "प्लेलिस्ट होने पर पिछला और अगला बटन प्रदर्शित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "एपिसोड के परिचय और अंत क्रेडिट को छोड़ने की पेशकश करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "प्रगति पट्टी पर अध्यायों को चिह्नित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "प्रगति पट्टी के ऊपर वीडियो फ्रेम प्रदर्शित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "प्लेबैक स्थिति, मात्रा और चमक बदलने के लिए वीडियो पर स्क्रॉल करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "उपलब्ध होने पर उपशीर्षक सक्षम करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "उपशीर्षक भाषाएँ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "मूल उपशीर्षक प्रारूपण को बनाए रखें, ओवरराइड करें या हटा दें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr ""
+"उपशीर्षक फ़ॉन्ट परिवार. डिफ़ॉल्ट फ़ॉन्ट का उपयोग करने के लिए इसे खाली छोड़ "
+"दें।"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "उपशीर्षक आकार"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "उपशीर्षक का रंग"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "उपशीर्षक — गाढ़ा"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "उपशीर्षक — इटैलिक"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "उपशीर्षक में अक्षरों के बीच अंतर"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "उपशीर्षक अक्षरों के रूपरेखा की चौड़ाई"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "उपशीर्षक अक्षरों के रूपरेखा का रंग"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "उपशीर्षक के पीछे छाया की दूरी"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "उपशीर्षक छाया रंग, अस्पष्टता से शुरू"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "उपशीर्षक के पीछे एक अंधेरा बॉक्स खींचें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "उपशीर्षक पृष्ठभूमि रंग, अस्पष्टता से शुरू"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "एक वीडियो खेल रहा है जब एक नई विंडो में फ़ाइलें खोलें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"प्रत्येक वीडियो की छवि काटना, रंग और सिंक्रनाइज़ेशन सेटिंग्स को बहाल करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "एप्लिकेशन शुरू होने पर पिछले सत्र के वीडियो खोलें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"वीडियो पर क्लिक करने से कुछ नहीं होता है या रुक जाता है और प्लेबैक को फिर से"
+" शुरू करता है"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"वीडियो को दाएं क्लिक करके मेनू खुलता है, प्लेबैक रोकता है या कुछ नहीं करता "
+"है"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"ऑनलाइन वीडियो की अधिकतम ऊंचाई, स्क्रीन रिज़ॉल्यूशन या सर्वोत्तम गुणवत्ता"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "पसंदीदा ऑडियो भाषाएँ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "शांत और जोरदार दृश्यों के बीच आवाज में अंतर को कम करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ddcutil का उपयोग करके बाहरी मॉनिटरों की चमक को समायोजित करें"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "वीडियो को डिकोड करने के लिए ग्राफिक्स कार्ड का उपयोग करें"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "वीडियो चलाते समय"
 
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/main.py:435
-msgid "translator_credits"
-msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
-
-#: bioscope/mpris.py:292 bioscope/window.py:367
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "अज्ञात शीर्षक"
 
-#: bioscope/window.py:151 bioscope/gtk/window.blp:296
-msgid "Play"
-msgstr "चलाएं"
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "अध्याय {}"
 
-#: bioscope/window.py:151
-msgid "Pause"
-msgstr "रोकें"
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "सारांश छोड़ें"
 
-#: bioscope/window.py:374
-msgid "Screenshot captured"
-msgstr "स्क्रीनशॉट लिया गया"
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "परिचय छोड़ें"
 
-#: bioscope/window.py:376
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "अगला एपिसोड"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "अंतिम श्रेय छोड़ें"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Scrambled777"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL खोलें"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "वीडियो फ़ाइल या वीडियो युक्त वेब पृष्ठ का लिंक।"
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "खोलें"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "स्क्रीनशॉट सहेजा गया"
+
+#: bioscope/widgets/dialogs.py
 msgid "Show in Files"
 msgstr "फाइल्स में दिखाएं"
 
-#: bioscope/window.py:418
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "स्क्रीनशॉट को सहेजने में असमर्थ"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "विवरण कॉपी किया गया"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "पुनः प्रयास करें"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "एक और वीडियो खोलें…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "तकनीकी विवरण कॉपी करें"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}” — फ़ाइल क्षतिग्रस्त, गायब या असमर्थित प्रारूप में हो सकती है।"
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "वीडियो कोडेक स्थापित करें…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "कोडेक कैसे स्थापित करें"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — आवश्यक कोडेक: {}. कोडेक स्थापित करने के बाद एप्लिकेशन को फिर से "
+"खोलें। (Bioscope)।"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "अब प्लेबैक शुरू करें"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "कतार में जोड़ें"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "उपशीर्षक जोड़ें"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "चयनित फ़ाइलों को नहीं पढ़ सका"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "इस फ़ोल्डर में कोई वीडियो नहीं है"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "पहले एक वीडियो खोलें और फिर उपशीर्षक को उस पर खींचें"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "मोनो"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "स्टीरियो"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 सराउंड"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 सराउंड"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} चैनल"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "कलाकृति परिचय"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "फाइल"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "नाम"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "स्थान"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "अवधि"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "आकार"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "कंटेनर"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
 msgid "Video"
 msgstr "वीडियो"
 
-#: bioscope/window.py:429
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "स्थिरता"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "कोडेक"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "फ्रेम रेट"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "बिटरेट"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "रंग"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "डिकोडिंग"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "हार्डवेयर ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "सॉफ्टवेयर"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "ऑडियो"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "चैनल"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "सैंपल दर"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_ऑडियो"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "उपशीर्षक (_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_अध्याय"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_तस्वीर"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_यहाँ से दोहराएँ"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_यहाँ तक दोहराएँ"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_दोहराना रोकें"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "गति"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_इस वीडियो में सभी परिवर्तनों को रीसेट करें"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "विलंब"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "कोई ऑडियो नहीं"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_एक ऑडियो फ़ाइल जोड़ें…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_बंद"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_दूसरे उपशीर्षक"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_उपशीर्षक फ़ाइल जोड़ें…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "ऊंचाई"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_शैली…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_प्रगति पट्टी पर अंक"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "स्वचालित"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "बंद"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "भरें"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_पहलू अनुपात"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_काटें"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "जूम"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "घुमाएं"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "क्षैतिज रूप से घुमाएं"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "ऊर्ध्वाधर मोड़ें"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "छवि को घुमाएं"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "चमक"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "वैषम्य"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "संतृप्ति"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "गामा"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "रंगत"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "पीछे {} सेकंड"
+msgstr[1] "पीछे {} सेकंड"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "आगे {} सेकंड"
+msgstr[1] "आगे {} सेकंड"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "मुख्य खिड़की पर लौटें"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "चित्र में चित्र"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "कोई ऑडियो आउटपुट उपलब्ध नहीं है"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "कोई ध्वनि नहीं। असमर्थित ऑडियो प्रारूप ({})।"
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "वीडियो कोडेक प्राप्त करें"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — आवश्यक कोडेक: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "वीडियो नहीं दिखाया जा सकता है “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "खिड़की को वीडियो के समान अनुपात में रखें"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"खिड़की को टाइल, अधिकतम या पूर्ण स्क्रीन मोड में होने के अलावा कोई काला पट्टी"
+" नहीं"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "PiP Corner एक्सटेंशन आवश्यक है"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "बाहरी मॉनिटर की चमक"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "संस्थापित करें…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "ddcutil आवश्यक है"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ddcutil से बदला गया"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr ""
+"मॉनिटर तक पहुँच नहीं पा रहा है. अपने कंप्यूटर को पुनरारंभ करने का प्रयास "
+"करें।"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "उद्घाटन वीडियो"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "नई विंडो में फ़ाइलें खोलें"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "जब एक वीडियो पहले से ही खेल रहा है"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "पूरा फ़ोल्डर कतार में जोड़ें"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "एक वीडियो खोलने के साथ ही उसी फ़ोल्डर में अन्य वीडियो जोड़ता है"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "पहले देखे गए वीडियो"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "हर बार पूछो"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "पुनरारंभ करें"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "दोबारा चलाएं"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr ""
+"यदि आपने एक मिनट से अधिक समय तक वीडियो देखा है लेकिन वीडियो को पूरा नहीं "
+"किया है"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "प्रत्येक वीडियो के लिए सेटिंग्स याद रखें"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "उदाहरण के लिए, छवि काटना, रंग और उपशीर्षक देरी"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "अंतिम वीडियो फिर से खोलें"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "एप्लिकेशन शुरू होने पर प्लेलिस्ट को बहाल करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "वीडियो प्लेबैक इतिहास सहेजें"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "विंडो"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "पसंदीदा भाषाएँ (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "आवाज़ का स्तर बराबर करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "चुपचाप बोलने की मात्रा बढ़ाएं और जोरदार दृश्यों की मात्रा कम करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "हार्डवेयर डिकोडिंग"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "यदि वीडियो में दृश्य दोष है तो इस विकल्प को अक्षम करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "ऑनलाइन वीडियो गुणवत्ता"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "स्क्रीन रिज़ॉल्यूशन से मेल खाता है"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "श्रेष्ठ"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "कम गुणवत्ता वाले वीडियो तेजी से प्ले होने लगते हैं"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "स्क्रीनशॉट में उपशीर्षक शामिल करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "माउस और मेनू"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "क्लिक"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "कुछ मत करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "खेलें या रुकें"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "पूर्ण स्क्रीन मोड में स्विच करने के लिए डबल क्लिक करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "माउस दाएं क्लिक करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "विकल्प दिखाएं"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "दृश्यमान विकल्प"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "सरल"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "मध्यम"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "उन्नत"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "प्लेबैक विकल्प मेनू में"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "वीडियो पर स्क्रॉल करें"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"प्लेबैक की स्थिति बदलने के लिए क्षैतिज रूप से स्क्रॉल करें। वीडियो के दाएं "
+"भाग में मात्रा या चमक को समायोजित करने के लिए ऊर्ध्वाधर स्क्रोल करें।"
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "बटन्स"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "आगे और पीछे के बटन"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "प्लेलिस्ट होने पर छिपें"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "हमेशा दिखाओ"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "कभी नहीं दिखाएं"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "पिछला और अगला बटन"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "प्लेलिस्ट होने पर प्रदर्शित किया जाता है"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "परिचय को छोड़ने के लिए बटन"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "अध्यायों के शीर्षक वाले एपिसोड के लिए"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "प्लेबैक की स्थिति बदलना"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "समय अंतराल"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "बटन या तीर कुंजी का उपयोग करके छोड़ने के लिए सेकंड"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "प्रगति पट्टी पर पूर्वदृश्य"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "माउस पॉइंटर के नीचे वीडियो फ्रेम प्रदर्शित करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "प्रगति पट्टी पर अध्याय"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "प्रत्येक अध्याय की शुरुआत में एक छोटा सा अंतर"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "प्लेसमेंट"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME को विंडो को शीर्ष पर, सभी कार्यस्थानों पर या एक कोने में रखने के लिए "
+"एक एक्सटेंशन की आवश्यकता है"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "PiP Corner प्राप्त करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "PiP Corner एक्सटेंशन के ज़रिए अन्य ऐप्स के साथ साझा किया जाता है"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "ऊपरी बाएं"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "ऊपर दाएँ"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "निचला बाएं"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "नीचे दाएँ"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "हमेशा शीर्ष पर"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "सभी कार्यस्थलों पर"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "स्क्रीन कोने"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "किनारे से दूरी"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "चित्र-इन-चित्र खिड़की"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "चौड़ाई"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "अंतिम विंडो आकार का उपयोग करें"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "प्रगति पट्टी"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "चित्र-इन-चित्र बटन"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "मुख्य खिड़की के कोने में"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "प्राथमिकताएं"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "सामान्य"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "प्लेबैक"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "नियंत्रण"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
 msgid "Subtitles"
 msgstr "उपशीर्षक"
 
-#. Translators: The variable is the number of channels in an audio track
-#: bioscope/window.py:478
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "प्लेलिस्ट प्रतिस्थापित"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — प्लेलिस्ट में जोड़ा गया"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "प्लेलिस्ट में वीडियो जोड़ा गया ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "हटाया गया “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "प्लेलिस्ट साफ"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "कतार"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "मिश्रण"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "कतार में जोड़ें…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "कतार साफ़ करें"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "यह वीडियो दोहराएँ"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "पूरी कतार दोहराएँ"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "दोहराना बंद करें"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "अगला ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} घंटे {} मिनट"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} मिनट"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "स्थिति {} पर ले जाया गया"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_ऊपर जाएं"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_नीचे जाएं"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_हटाएं"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "अधिक विकल्प"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "प्लेबैक विफल"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "अभी बज रहा है"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "आज"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "बिता कल"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "देखने का इतिहास"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "खाली करें…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "कोई प्लेबैक इतिहास नहीं"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "आपके द्वारा खेले गए वीडियो यहां दिखाई देंगे"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "इतिहास से हटाएँ"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "शेष {} मिनट"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "स्पष्ट प्लेबैक इतिहास?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "वीडियो फ़ाइलों को हटाया नहीं जाएगा।"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "खाली करें"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "मूक"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "मूल आकार का प्रतिशत"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "रीसेट करें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "फॉन्ट"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "छाया"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "परछाई रंग"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "रूप रीसेट करें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "दिखावट"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "रूपरेखा"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "प्रत्येक अक्षर के चारों ओर सीमा"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "रंग को रेखांकित करें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "छाया के बजाय एक बॉक्स प्रदर्शित करें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "पृष्ठभूमि रंग"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "गाढ़ा"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "इटैलिक"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "पत्र अंतर"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "अपने स्वयं के प्रारूपण के साथ उपशीर्षक"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "मूल स्वरूपण बनाए रखें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "मेरे फ़ॉन्ट और रंगों का उपयोग करें"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "सभी स्वरूपण हटा दें और मेरी अपनी शैली लागू"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"चित्र आधारित उपशीर्षक, जैसे कि डीवीडी पर, हमेशा अपनी मूल उपस्थिति बनाए रखते "
+"हैं"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "भाषा"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "उपलब्ध होने पर उपशीर्षक दिखाएं"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "उपशीर्षक पूर्वावलोकन"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "उपशीर्षक इस तरह दिखेंगे"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "अनिर्धारित, {} चैनल"
 msgstr[1] "अनिर्धारित, {} चैनल"
 
-#: bioscope/window.py:483
-msgid "Undetermined"
-msgstr "अनिर्धारित"
-
-#: bioscope/window.py:496
-msgid "No Audio"
-msgstr "कोई ऑडियो नहीं"
-
-#: bioscope/window.py:501
-msgid "None"
-msgstr "कोई नहीं"
-
-#: bioscope/window.py:507
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "अनिर्धारित भाषा"
 
-#: bioscope/window.py:518
-msgid "Add Subtitle File…"
-msgstr "उपशीर्षक फाइल जोड़ें…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "उपशीर्षक — बंद"
 
-#: bioscope/window.py:946
-msgid "Details copied"
-msgstr "विवरण कॉपी किया गया"
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "दूसरे उपशीर्षक — बंद"
 
-#: bioscope/window.py:948
-msgid "Copy Technical Details"
-msgstr "तकनीकी विवरण कॉपी करें"
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "कोई उपशीर्षक नहीं"
 
-#: bioscope/window.py:970
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "इस वीडियो को चलाने के लिए आवश्यक “{}” कोडेक नहीं मिले"
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "उपशीर्षक {}"
 
-#: bioscope/window.py:991
-msgid "No plugin available for this media type"
-msgstr "इस मीडिया प्रकार के लिए कोई प्लगइन उपलब्ध नहीं है"
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "इस ऑडियो फ़ाइल को नहीं पढ़ सका"
 
-#: bioscope/window.py:997
-msgid "Unable to install the required plugin"
-msgstr "आवश्यक प्लगइन स्थापित करने में असमर्थ"
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "इस उपशीर्षक फ़ाइल को नहीं पढ़ सका"
 
-#: bioscope/window.py:1000
-msgid "Install Plugin"
-msgstr "प्लगइन स्थापित करें"
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "{} से दोहराएं"
 
-#: bioscope/window.py:1008
-msgid "Installing…"
-msgstr "स्थापना की जा रही है…"
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "दोहराना बंद करें"
 
-#: bioscope/window.py:1016
-msgid "“{}” codecs are required to play this video"
-msgstr "इस वीडियो को चलाने के लिए “{}” कोडेक की आवश्यकता है"
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "उपशीर्षक ऊंचाई"
 
-#: bioscope/gtk/help-overlay.blp:11
-msgid "General"
-msgstr "सामान्य"
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "भरें"
 
-#: bioscope/gtk/help-overlay.blp:14
-msgid "Show Shortcuts"
-msgstr "शॉर्टकट दिखाएं"
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "काटें"
 
-#: bioscope/gtk/help-overlay.blp:19
-msgid "Open Video"
-msgstr "वीडियो खोलें"
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "छवि को घुमाएं"
 
-#: bioscope/gtk/help-overlay.blp:24
-msgid "Take Screenshot"
-msgstr "स्क्रीनशॉट लें"
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "ऑडियो विलंब"
 
-#: bioscope/gtk/help-overlay.blp:34
-msgid "Close Window"
-msgstr "विंडो बंद करे"
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "उपशीर्षक विलंब"
 
-#: bioscope/gtk/help-overlay.blp:39
-msgid "Quit"
-msgstr "बंद करें"
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "पहलू अनुपात"
 
-#: bioscope/gtk/help-overlay.blp:45
-msgid "Volume"
-msgstr "आवाज़"
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "जूम"
 
-#: bioscope/gtk/help-overlay.blp:48
-msgid "Increase Volume"
-msgstr "आवाज़ बढ़ाएं"
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "घूर्णन"
 
-#: bioscope/gtk/help-overlay.blp:53
-msgid "Decrease Volume"
-msgstr "आवाज़ घटाएं"
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "चमक"
 
-#: bioscope/gtk/help-overlay.blp:58 bioscope/gtk/window.blp:166
-msgid "Mute/Unmute"
-msgstr "मूक/अमूक"
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "वैषम्य"
 
-#: bioscope/gtk/help-overlay.blp:64
-msgid "View"
-msgstr "देखें"
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "संतृप्ति"
 
-#: bioscope/gtk/help-overlay.blp:67 bioscope/gtk/window.blp:620
-msgid "Toggle Fullscreen"
-msgstr "पूर्णस्क्रीन टॉगल करें"
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "गामा"
 
-#: bioscope/gtk/help-overlay.blp:72
-msgid "Exit Fullscreen"
-msgstr "पूर्णस्क्रीन से बाहर निकलें"
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "रंगत"
 
-#: bioscope/gtk/help-overlay.blp:78
-msgid "Playback"
-msgstr "प्लेबैक"
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
+msgid "Play"
+msgstr "चलाएं"
 
-#: bioscope/gtk/help-overlay.blp:81
-msgid "Play/Pause"
-msgstr "चलाएं/रोकें"
+#: bioscope/widgets/window.py
+msgid "Pause"
+msgstr "रोकें"
 
-#: bioscope/gtk/help-overlay.blp:86 bioscope/gtk/window.blp:277
-msgid "Go Back 10 Seconds"
-msgstr "10 सेकंड पीछे जाएं"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "फोल्डर खोलें"
 
-#: bioscope/gtk/help-overlay.blp:91 bioscope/gtk/window.blp:312
-msgid "Go Forward 10 Seconds"
-msgstr "10 सेकंड आगे जाएं"
-
-#: bioscope/gtk/window.blp:6
-msgid "_Open…"
-msgstr "खोलें (_O)…"
-
-#: bioscope/gtk/window.blp:11
-msgid "Show in _Files"
-msgstr "फाइल्स में दिखाएं (_F)"
-
-#: bioscope/gtk/window.blp:19
-msgid "Take _Screenshot"
-msgstr "स्क्रीनशॉट लें (_S)"
-
-#: bioscope/gtk/window.blp:26
-msgid "_Keyboard Shortcuts"
-msgstr "कीबोर्ड शॉर्टकट (_K)"
-
-#: bioscope/gtk/window.blp:27
-msgid "_About Bioscope"
-msgstr "शोटाइम के बारे में (_A)"
-
-#: bioscope/gtk/window.blp:39
-msgid "Rotate"
-msgstr "घुमाएं"
-
-#: bioscope/gtk/window.blp:53
-msgid "_Language"
-msgstr "भाषा (_L)"
-
-#: bioscope/gtk/window.blp:57
-msgid "_Subtitles"
-msgstr "उपशीर्षक (_S)"
-
-#: bioscope/gtk/window.blp:62
-msgid "_Repeat"
-msgstr "दोहराएं (_R)"
-
-#: bioscope/gtk/window.blp:81
-msgid "Playback Speed"
-msgstr "प्लेबैक गति"
-
-#: bioscope/gtk/window.blp:132
-msgid "Rotate Left"
-msgstr "बाएं घुमाएं"
-
-#: bioscope/gtk/window.blp:143
-msgid "Rotate Right"
-msgstr "दाएं घुमाएं"
-
-#: bioscope/gtk/window.blp:212 bioscope/gtk/window.blp:650
-msgid "Main Menu"
-msgstr "मुख्य मेनू"
-
-#: bioscope/gtk/window.blp:221
-msgid "Watch Videos"
-msgstr "वीडियो देखें"
-
-#: bioscope/gtk/window.blp:222
-msgid "Drag and drop videos here"
-msgstr "वीडियो को यहां खींचें और छोड़ें"
-
-#: bioscope/gtk/window.blp:225
-msgid "Open…"
-msgstr "खोलें…"
-
-#: bioscope/gtk/window.blp:238
-msgid "Unable to Play Video"
-msgstr "वीडियो चलाने में असमर्थ"
-
-#: bioscope/gtk/window.blp:243
-msgid "Missing Plugin"
-msgstr "अनुपलब्ध प्लगइन"
-
-#: bioscope/gtk/window.blp:351
-msgid "Adjust Volume"
-msgstr "आवाज़ समायोजित करें"
-
-#: bioscope/gtk/window.blp:369
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "प्लेबैक विकल्प"
 
-#: bioscope/gtk/window.blp:426
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Shortcuts"
+msgstr "शॉर्टकट दिखाएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Open Video"
+msgstr "वीडियो खोलें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Take Screenshot"
+msgstr "स्क्रीनशॉट लें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "नई विंडो"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Close Window"
+msgstr "विंडो बंद करे"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Quit"
+msgstr "बंद करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
+msgid "Volume"
+msgstr "आवाज़"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Volume"
+msgstr "आवाज़ बढ़ाएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Volume"
+msgstr "आवाज़ घटाएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Mute/Unmute"
+msgstr "मूक/अमूक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "View"
+msgstr "देखें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Toggle Fullscreen"
+msgstr "पूर्णस्क्रीन टॉगल करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Exit Fullscreen"
+msgstr "पूर्णस्क्रीन से बाहर निकलें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Play/Pause"
+msgstr "चलाएं/रोकें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "पीछे"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "आगे"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "प्लेबैक गति को कम करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "प्लेबैक गति बढ़ाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "पिछला वीडियो फ्रेम"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "अगला वीडियो फ्रेम"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "एक भाग दोहराएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "परिचय छोड़ें / अंतिम श्रेय छोड़ें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "पिछला अध्याय"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "अगला अध्याय"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "कतार दिखाएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "पिछला वीडियो"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "अगला वीडियो"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "प्लेलिस्ट में अंतिम परिवर्तन को रद्द करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "वीडियो को ऊपर या नीचे ले जाएं"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "वीडियो हटाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "ऑडियो और उपशीर्षक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "अगला ऑडियो ट्रैक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "पिछला ऑडियो ट्रैक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "उपशीर्षक दिखाएँ या छिपाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "उपशीर्षक पहले प्रदर्शित करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "उपशीर्षक बाद में प्रदर्शित करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "अगला उपशीर्षक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "पिछला उपशीर्षक"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "दूसरा उपशीर्षक बदलें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "तस्वीर"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "बड़ा करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "छोटा करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "ज़ूम रीसेट करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "विपरीत को कम करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "कंट्रास्ट बढ़ाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "चमक कम करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "चमक बढ़ाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "गामा घटाना"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "गामा बढ़ाएँ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "रंग संतृप्ति को कम करें"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "रंग संतृप्ति बढ़ाएं"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "मूक"
+
+#: bioscope/resources/ui/window.blp
+msgid "_New Window"
+msgstr "_नई विंडो"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Open…"
+msgstr "खोलें (_O)…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_फोल्डर खोलें…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL खोलें…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_देखने का इतिहास"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_कतार में जोड़ें…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_फाइल्स में दिखाएं"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_कलाकृति परिचय"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_चित्र में चित्र"
+
+#: bioscope/resources/ui/window.blp
+msgid "Take _Screenshot"
+msgstr "स्क्रीनशॉट लें (_S)"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Keyboard Shortcuts"
+msgstr "कीबोर्ड शॉर्टकट (_K)"
+
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_प्राथमिकताएं"
+
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "Bioscope के बारे में (_A)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Main Menu"
+msgstr "मुख्य मेनू"
+
+#: bioscope/resources/ui/window.blp
+msgid "Drag and drop videos here"
+msgstr "वीडियो को यहां खींचें और छोड़ें"
+
+#: bioscope/resources/ui/window.blp
+msgid "Unable to Play Video"
+msgstr "वीडियो चलाने में असमर्थ"
+
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "कोडेक उपलब्ध नहीं है"
+
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "अवधि/शेष टॉगल करें"
 
-#: bioscope/gtk/window.blp:495
-msgid "Resume"
-msgstr "पुनरारंभ करें"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "एक ऑडियो फ़ाइल जोड़ें"
 
-#: bioscope/gtk/window.blp:535
-msgid "Start Again"
-msgstr "दोबारा चलाएं"
+#~ msgid "Video Player"
+#~ msgstr "वीडियो प्लेयर"
+
+#~ msgid "Watch without distraction"
+#~ msgstr "बिना किसी व्यवधान के देखें"
+
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Bioscope features "
+#~ "simple playback controls that fade out of your way when you're watching, "
+#~ "fullscreen, adjustable playback speed, multiple language and subtitle "
+#~ "tracks, and screenshots — everything you need for a straightforward viewing "
+#~ "experience."
+#~ msgstr ""
+#~ "अपनी पसंदीदा फ़िल्में और वीडियो फाइलें बिना किसी परेशानी के चलाएं। शोटाइम "
+#~ "में सरल प्लेबैक नियंत्रण हैं जो वीडियो देखते समय छिप जाते हैं, फुलस्क्रीन, "
+#~ "समायोज्य प्लेबैक गति, कई भाषा और उपशीर्षक ट्रैक, और स्क्रीनशॉट - वह सब कुछ "
+#~ "जो आपको एक सरल देखने के अनुभव के लिए चाहिए।"
+
+#~ msgid "The app playing a video"
+#~ msgstr "वीडियो चलाते समय ऐप"
+
+#~ msgid "translator_credits"
+#~ msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "स्क्रीनशॉट लिया गया"
+
+#~ msgid "Undetermined"
+#~ msgstr "अनिर्धारित"
+
+#~ msgid "None"
+#~ msgstr "कोई नहीं"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "उपशीर्षक फाइल जोड़ें…"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "इस वीडियो को चलाने के लिए आवश्यक “{}” कोडेक नहीं मिले"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "इस मीडिया प्रकार के लिए कोई प्लगइन उपलब्ध नहीं है"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "आवश्यक प्लगइन स्थापित करने में असमर्थ"
+
+#~ msgid "Install Plugin"
+#~ msgstr "प्लगइन स्थापित करें"
+
+#~ msgid "Installing…"
+#~ msgstr "स्थापना की जा रही है…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "इस वीडियो को चलाने के लिए “{}” कोडेक की आवश्यकता है"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "10 सेकंड पीछे जाएं"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "10 सेकंड आगे जाएं"
+
+#~ msgid "Show in _Files"
+#~ msgstr "फाइल्स में दिखाएं (_F)"
+
+#~ msgid "_Language"
+#~ msgstr "भाषा (_L)"
+
+#~ msgid "_Repeat"
+#~ msgstr "दोहराएं (_R)"
+
+#~ msgid "Playback Speed"
+#~ msgstr "प्लेबैक गति"
+
+#~ msgid "Rotate Left"
+#~ msgstr "बाएं घुमाएं"
+
+#~ msgid "Rotate Right"
+#~ msgstr "दाएं घुमाएं"
+
+#~ msgid "Watch Videos"
+#~ msgstr "वीडियो देखें"
+
+#~ msgid "Open…"
+#~ msgstr "खोलें…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "अनुपलब्ध प्लगइन"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "आवाज़ समायोजित करें"

@@ -2,12 +2,13 @@
 # Copyright (C) 2024 bioscope's authors
 # This file is distributed under the same license as the bioscope package.
 # Ekaterine Papava <papava.e@gtu.ge>, 2024-2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-07-27 15:58+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
@@ -18,348 +19,1893 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "ვიდეოდამკვრელი"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "ვიდეოების დაკვრა"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Movie;Film;Clip;Player;Bioscope;ვიდეო;ფილმი;კლიპი;დამკვრელი;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "ახალი ფანჯარა"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "უყურეთ ვიდეოებს მარტივად"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "ჩვენება შეწუხების გარეშე"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"დაუკარით საყვარელი ფილმები და ვიდეოფაილები შეწუხების გარეშე. Bioscope-ს "
-"მარტივი მართვის ელემენტები აქვს, რომლებიც მინავლება, როცა უყურებთ. სრულ "
-"ეკრანზე გაშვება, მორგებადი დაკვრის სიჩქარე, ენებისა და სუბტრიტრების არჩევა "
-"და ეკრანის ანაბეჭდები - ყველაფერი, რაც ფილმის კომფორტულად საყურებლად "
-"გჭირდებათ."
+"bioscope — Ოპერატორები ავტომატურად იფარებიან, როდესაც ვიდეოს უყურებთ. "
+"Გადაიტანეთ მანიშნავი პროგრესის ზოლზე ვიდეოს ჩარჩოსა და თავის წინასწარი "
+"ნახვა. Მთელ ეპიზოდების საქაღალდე შეამატეთ პლეილისტზე და განაგრძეთ ფილმის "
+"ყურება იქიდან, სადაც შეწყვიტე."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "პროექტი „GNOME“"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"შეგიძლია ვიდეო ნახო პატარა ფანჯარაში, როცა მუშაობ. Აჩვენეთ ქვეტექსტები "
+"ერთდროულად ორ ენაზე ან ჩასვით ბმული ვიდეოში. Შეგიძლია შეამოწმე მკაფიოობა, "
+"ბრუნვა და სინქრონიზაცია ორიგინალური ფაილის შეცვლის გარეშე."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "აპი ვიდეოს უკრავს"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"bioscope — Ეს ბეტა ვერსიაა. Ეს აპლიკაცია დამოუკიდებლად არის შემუშავებული და "
+"ეფუძნება GNOME ვიდეო მოთამაშე Showtime."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "მონაწილეები — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "უყურეთ ფილმს მარტივი კონტროლით, რომელიც ავტომატურად ქრება"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "ნახეთ ვიდეოს ჩარჩო და თავი ახალი პოზიციაზე გადასვლამდე"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "დაამატეთ მთელი საქაღალდე სია და შეცვალეთ ვიდეოების რიგით"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "სათაურები ერთდროულად ორი ენაზე"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "აირჩიეთ სათაურების გარეგნობა"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "განაგრძეთ ვიდეოს ყურება პატარა ფანჯარაში"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"გადმოწერეთ ადგილობრივი ვიდეოები და ონლაინ სტრიმები. Წინასწარი ჩარჩოები "
+"პროგრესის ბარზე და განაახლე გათამაშება ბოლო პოზიციადან. Პირველი ვერსია ასევე"
+" მხარს უჭერს სურათში გამოსახულების რეჟიმს და ორ ქვეტექსტური ტრეკს."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "რა ვაჩვენო ბოლო დროის შტამპის მდებარეობაზე"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "ანუ, ვიდეოს სრული ხანგრძლივობა თუ დარჩენილი დრო"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "ხილული გამთამაშების კონტროლი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "მარტივი, Საშუალო, Დამატებით"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "როგორ გახსნათ ვიდეოები, რომლებიც უკვე ნახეთ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"ჰკითხეთ, უნდა განაახლოს თუ არა გათამაშება, ყოველთვის განაახლოს, ან დაიწყოს "
+"თავიდან"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "დაამატეთ ადგილობრივი ვიდეოები ბოლო ფაილების სიაში"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "დაამატეთ სხვა ვიდეოები საქაღალდეში სია"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "როდესაც ერთი ვიდეო გაიხსნება"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "სათაურები ეკრანის გადაღებებში"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "მოცულობა 0-დან 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "შეინახეთ ვიდეო ფანჯრის ასპექტების შედარება"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"გნომის გაფართოება საჭიროა ფანჯრის ასპექტების განაპირობების შენარჩუნებისთვის"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "აჩვენეთ ღილაკი სურათში სურათი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "წარსადგინეთ პროგრესის ბარი სურათში სურათის რეჟიმში"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "16:9 ვიდეოს სიგანე სურათ-ჩანახტის რეჟიმში"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "სხვადასხვა პროპორციების ვიდეოები ერთ ტერიტორიაზე"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "როდის უნდა აჩვენოთ ღილაკები წინ ან უკან გადასასვლელად"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"დამალეთ ღილაკები, როდესაც არსებობს სია, ყოველთვის აჩვენეთ ისინი ან ყოველთვის"
+" დაფარეთ ისინი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "წამების რაოდენობა ღილაკებით და ისრების გასაღებით გადასასვლელი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "წინა და შემდეგი ღილაკების ჩვენება, როდესაც არსებობს playlist"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "შემოთავაზება, რომ გადავტოვოთ ეპიზოდების შესავალი და დასასრული"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "გაკვეთილები პროგრესის ბარზე"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "ვიდეო ჩარჩოების ჩვენება პროგრესის ზოლის ზემოთ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"გადაიხურეთ ვიდეო, რათა შეცვალოთ გათამაშების პოზიცია, ხმოვანი და მკაფიო"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "ჩართეთ ქვეტექსტები, როდესაც ხელმისაწვდომია"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "სასურველი სათაურის ენები"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "შეინარჩუნეთ, გადაამატეთ ან ამოიღეთ ორიგინალური ქვეტექსტის ფორმატირება"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr ""
+"სათაურების ფონტის ოჯახი. დატოვეთ ცარიელი, რომ გამოიყენოთ გათვალისწინებული "
+"ფონტი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "სათაურების ზომა"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "სათაურების ფერი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "სუბტიტრები — Სქელი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "სუბტიტრები — Დახრილი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "ფრაზები ასოებს შორის სათაურებში"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "სათაურების წერილების სიგანე"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "სათაურების ასოების ფერი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "სათაურების უკან ჩრდილის მანძილი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "სათაურების ჩრდილოვანი ფერი, იწყება უბრმაურობით"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "დახატეთ მუქი ყუთი ქვეტექსტების უკან"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "სათაურების ფონის ფერი, იწყება გაუმჭვირვალობით"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "გახსენით ფაილები ახალ ფანჯარაში, როდესაც ვიდეო ითამაშება"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"აღადგინეთ თითოეული ვიდეოს სურათის გადაჭრა, ფერები და სინქრონიზაციის "
+"პარამეტრები"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "გახსენით წინა სესიის ვიდეოები აპლიკაციის დაწყებისას"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "ვიდეოზე დაჭერით არაფერი ხდება ან გაჩერება და აღდგება გადაცემა"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"მარჯვენა დაჭერით ვიდეო გახსნილია მენიუ, პაუზა გათამაშება ან არ აკეთებს "
+"არაფერი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"ონლაინ ვიდეოების მაქსიმალური სიმაღლე, ეკრანის რეზოლუცია ან საუკეთესო ხარისხი"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "სასურველი აუდიო ენები"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "შეამციროთ ხმაურიანი და მშვიდი სცენებს შორის განსხვავება"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "გარე მონიტორების მკაფიოობის შეყვანა ddcutil- ით"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "გამოიყენეთ გრაფიკული ბარათი ვიდეოს დეკოდირებისთვის"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "მიმდინარეობს ვიდეოს დაკვრა"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "უცნობი სათაური"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Თავი {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "შეჯამების გამოტოვება"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "შესავლის გამოტოვება"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "შემდეგი ეპიზოდი"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "ტიტრების გამოტოვება"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "ეკატერინე პაპავა"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL-ის გახსნა"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "ბმული ვიდეო ფაილზე ან ვებგვერდზე, რომელიც შეიცავს ვიდეოს."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Გაუქმება"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Გახსნა"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "შენახული ეკრანის სურათი"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "ფაილებში ჩვენება"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "ვერ შეინახე ეკრანის სურათი"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "დეტალები დაკოპირდა"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "თავიდან ცდა"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "გახსნა კიდევ ერთი ვიდეო…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "ტექნიკური დეტალების კოპირება"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — ფაილი შეიძლება იყოს დაზიანებული, დაკარგული ან არარსებობის ფორმატში."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "დამონტაჟება ვიდეო კოდექები…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "როგორ დააინსტალიროთ კოდექები"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — საჭირო კოდექი: {}. პროგრამის გახსნა კოდექის დამონტაჟების შემდეგ "
+"(Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "დაიწყეთ გადაცემა ახლავე"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "რიგში დამატება"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "სუბტიტრების დამატება"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "არ შეუძლია წაიკითხოს არჩეული ფაილები"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "ამ საქაღალდეში არ არის ვიდეოები"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "ჯერ გახსენით ვიდეო და შემდეგ მიიყვანეთ ქვეტეტრები"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Მონო"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Სტერეო"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Სივრცული ხმა"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Სივრცული ხმა"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} არხები"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Მედიაფაილის მონაცემები"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "ფაილი"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Სახელი"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Მდებარეობა"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Ხანგრძლივობა"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Ზომა"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "კონტეინერი"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "ვიდეო"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Გარჩევადობა"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Კოდეკი"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Კადრების სიხშირე"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Სიჩქარე"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Ფერი"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "დეკოდირება"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "აპარატურა ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "პროგრამები"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Აუდიო"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Არხები"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Სემპლების სიჩქარე"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_აუდიო"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_სუბტიტრები"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_თავებად დაყოფა"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_სურათი"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_გამეორება აქედან"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_გამეორება აქამდე"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_გამეორების შეწყვეტა"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Სიჩქარე"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_ამ ვიდეოს ყველა ცვლილება გადააყენეთ"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "დაყოვნება"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "აუდიოს გარეშე"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_დაამატეთ აუდიო ფაილი…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_გამორთული"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_მეორე სუბტიტრები"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_დაამატეთ სათაურების ფაილი…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Სიმაღლე"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_სტილი…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_ნიშანი პროგრესის ბარზე"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "ავტომატური"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "გამორთული"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "შევსება"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_გვერდების თანაფარდობა"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_ჩამოჭრა"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Გადიდება"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "შემობრუნება"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Შეტრიალება თარაზულად"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Შეტრიალება შვეულად"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "გადაბრუნება"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Სიკაშკაშე"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Კონტრასტი"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Გაჯერებულობა"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "გამა"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "ჰუე"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "უკან {} წმ"
+msgstr[1] "უკან {} წმ"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "წინ {} წმ"
+msgstr[1] "წინ {} წმ"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "დაბრუნება მთავარ ფანჯარაზე"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "სურათი სურათში"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "არ არის ხელმისაწვდომი აუდიო გამოსავალი"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "ჟღერადობა. არარსებობს აუდიო ფორმატი ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "მიიღეთ ვიდეო კოდექები"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — საჭირო კოდექი: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "ვერ ჩაწერე ვიდეო “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "ფანჯარა იმავე პროპორციებში უნდა იყოს, როგორც ვიდეო"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"არანაირი შავი ბარები, თუ ფანჯარა არ არის გაფორმებული, მაქსიმალურად "
+"გაძლიერებული ან სრული ეკრანის რეჟიმში"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "საჭირო გაგრძელება PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "გარე მონიტორების მკაფიოობა"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Დაყენება…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "საჭირო პროგრამული უზრუნველყოფა ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "რეგულირდება ddcutil-ით"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "ნვ მჲდა ეა ჟვ გყპნა ოპვრთნარა."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "გახსნის ვიდეოები"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "ახალი ფანჯრების ფაილების გახსნა"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "როდესაც ვიდეო უკვე ითამაშება"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "მთელი საქაღალდის რიგში დამატება"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "ვიდეოს გახსნა ასევე ამავე საქაღალდეში სხვა ვიდეოების დამატება"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "ადრე გადაღებული ვიდეოები"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "კითხვა"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "გაგრძელება"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "თავიდან დაწყება"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "თუ ნახეთ ვიდეო 1 წუთზე მეტხანს, მაგრამ არ დაასრულეთ"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "გახსოვდეთ თითოეული ვიდეოს პარამეტრები"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "მაგალითად, გამოსახულების გადაჭრა, ფერები და ქვეტექსტების დაგვიანება"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "გახსენით ბოლო ვიდეოები"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "აღადგინეთ პლეი-ლისტა აპლიკაციის დაწყებისას"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "ვიდეოს გადაცემის ისტორია შეინახეთ"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "ფანჯარა"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "სასურველი ენები (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "ხმის დონის გათანაბრება"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "გაზრდით სიმშვიდე და შეამციროთ ხმაურიანი სცენების მოცულობა"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "ჰარდუერის დეკოდირება"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "ამ ვარიანტის გამორთვა, თუ ვიდეოს აქვს მხედველობის ხარვეზები"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "ონლაინ ვიდეოს ხარისხი"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "შეესაბამება ეკრანის რეზოლუციას"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "საუკეთესო"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "უფრო დაბალი ხარისხის ვიდეოები უფრო სწრაფად იწყება გათამაშება"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "ჩართეთ ქვეტექსტები ეკრანის გადაღებებში"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "მაუსი და მენიუ"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "წკაპი"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "არაფრის გაკეთება"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "გათამაშება ან პაუზა"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "ორჯერ დააჭირეთ ღილაკს სრული ეკრანის რეჟიმზე გადასასვლელად"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "მარჯვენა მაუსის ღილაკი"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "პარამეტრების ჩვენება"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "ხილული ვარიანტები"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "მარტივი"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "საშუალო"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Დამატებით"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "თამაშის ვარიანტების მენიუში"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "გადაიხურეთ ვიდეო"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"გადაიწიეთ ჰორიზონტალურად, რათა შეცვალოთ გამთამაშების პოზიცია. Ვიდეოს "
+"მარჯვენა ნახევარში მოცულობის ან მკაფიოობის შესწორებისთვის, წრიალეთ "
+"ვერტიკალურად."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "ღილაკები"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "წინ და უკან ღილაკები"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "დაიმალეთ, როდესაც არსებობს სია"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "ყოველთვის აჩვენეთ"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "არასოდეს გამოჩნდეს"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "წინა და შემდეგი ღილაკები"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "აჩვენება, როდესაც არსებობს playlist"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "ღილაკი შესავალიდან გადასვლისთვის"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "ეპიზოდებისთვის, რომლებსაც გათვალისწინებულია თავების სახელწოდება"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "გადაცემის პოზიციის შეცვლა"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "დროის ინტერვალი"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "წამი, რომ გადავტოვოთ ღილაკების ან ისრების გასაღებების გამოყენებით"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "წინასწარი შეხედულებები პროგრესის ბარზე"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "ვიდეოს ჩარჩო მაუსის მანიშნელის ქვეშ აჩვენეთ"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "გაკვეთილები პროგრესის ბარზე"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "თითოეული თავის დასაწყისში მცირე სივრცე"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "განლაგება"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"gNOME- ს ს სჭირდება გაფართოება, რათა ფანჯრები ზედა ნაწილში, ყველა სამუშაო "
+"სივრცეზე ან კუთხეში იყოს"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "დაყენება გაფართოება PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "გაზიარებული სხვა განაცხადებთან გაფართოების გზით PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Ზედა მარცხენა"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Ზედა მარჯვენა"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Ქვედა მარცხენა"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Ქვედა მარჯვენა"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Ყოველთვის ყველაზე ზემოთ"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "ყველა სამუშაო სივრცეზე"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "ეკრანის კუთხე"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "მანძილი კიდედან"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "ფანჯარა „სურათი სურათში“"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Სიგანე"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "გამოიყენეთ ბოლო ფანჯრის ზომა"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "მიმდინარეობის მაჩვენებელი"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "სურათში სურათის ღილაკი"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "მთავარი ფანჯრის კუთხეში"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Მორგება"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "ზოგადი"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "დაკვრა"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "მმართველები"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "piP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "სუბტიტრები"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "შეცვლილია სცენარი"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — დამატება სიაზე"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "ვიდეოების დამატება სიაზე ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "წაშლილია “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "გადაცემის სია გაწმენდა"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Დაბრუნება"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "რიგი"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Არეულად"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "რიგში დამატება…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "რიგის გასუფთავება"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "ამ ვიდეოს გამეორება"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "მთელი რიგის გამეორება"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "გამეორების გარეშე"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "შემდეგი ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} სთ {} წთ"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} წთ"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "გადაყვანილია {}-ე ადგილზე"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_აწევა"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_ჩამოწევა"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_წაშლა"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Მეტი პარამეტრი"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "დაკვრა ვერ მოხერხდა"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "ახლა გაშვებულია"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Დღეს"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Გუშინ"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "ნახვის ისტორია"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Გასუფთავება…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "არანაირი გადაცემის ისტორია"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "ვიდეოები, რომლებიც გადაიღებთ, აქ გამოჩნდება"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "ისტორიიდან ამოღება"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} წუთი დარჩა"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "მკაფიო წარსული?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "ვიდეო ფაილები არ წაშლილია."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Გასუფთავება"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "ხმა გამორთული"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "ორიგინალური ზომის პროცენტი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Ჩამოყრა"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Შრიფტი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "ჩრდილი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "ჩრდილის ფერი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "გარეგნობის აღდგენა"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Გარემოს იერსახე"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "კონტური"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "ყოველ ასოს გარშემო საზღვარი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "ტექსტის ფერი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Ფონი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "აჩვენეთ ყუთი ჩრდილის ნაცვლად"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Ფონის ფერი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "სქელი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Დახრილი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "წერილების განშორება"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "სათაურები საკუთარი ფორმატებით"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "შეინარჩუნეთ ორიგინალური ფორმატირება"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "გამოიყენეთ ჩემი ფონტი და ფერები"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "ამოიღე ყველა ფორმატაცია და გამოიყენე ჩემი საკუთარი სტილი"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"სურათებზე დაფუძნებული ქვეტایتლები, როგორიცაა DVD-ები, ყოველთვის ინარჩუნებენ "
+"თავიანთ ორიგინალურ სახეს"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Ენა"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "სუბტიტრების ჩვენება, თუ ხელმისაწვდომია"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "სათაურების წინასწარი ნახვა"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "აი, როგორ გამოიყურებიან ქვეტეტრები"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "დაუდგენელია, {} არხი"
 msgstr[1] "დაუდგენელია, {} არხი"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "დაუდგენელია"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "აუდიოს გარეშე"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "არაფერი"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "დაუდგენელი ენა"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "სუბტიტრის ფაილის დამატება…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "სუბტიტრები — Გამორთული"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "მეორე სუბტიტრები — Გამორთული"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "სუბტიტრების გარეშე"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "სუბტიტრები {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "ვერ ვკითხულობთ ამ აუდიო ფაილს"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "ვერ ვკითხულობთ ამ ქვეტატი ფაილს"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "გამეორება პოზიციიდან {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "გამეორების გარეშე"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "სათაურების სიმაღლე"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "შევსება"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "ჩამოჭრა"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "გადაბრუნება"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "ხმის დაყოვნება"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "ქვეწარწერების დაყოვნება"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "გვერდების თანაფარდობა"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "გადიდება"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "შემობრუნება"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "სიკაშკაშე"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "კონტრასტი"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "გაჯერებულობა"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "გამა"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "ჰუე"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "დაკვრა"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "შეჩერება"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "დეტალები დაკოპირდა"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Საქაღალდის გახსნა"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "ტექნიკური დეტალების კოპირება"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "თავიდან ცდა"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "ამ მედიის ტიპისთვის დამატება აღმოჩენილი არაა"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "აუცილებელი დამატების დაყენება შეუძლებელია"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "დაყენება…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "ამ ვიდეოს დასაკრავად აუცილებელია \"{}\" კოდეკი"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "დამატების დაყენება"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "ვიდეოს დასაკრავად აუცილებელი \"{}\" კოდეკები აღმოჩენილი არაა"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "მაინც ცდა"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "ეკატერინე პაპავა"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "ეკრანის ანაბეჭდი დათრეულია"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "ფაილებში ჩვენება"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_ენა"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_სუბტიტრები"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_გამეორება"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "შემობრუნება"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "დაკვრის სიჩქარე"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "მარცხნივ შებრუნება"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "მარჯვნივ შებრუნება"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "დაკვრის პარამეტრები"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "ზოგადი"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "მალსახმობების ჩვენება"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "ვიდეოს გახსნა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "ვიდეოს მორგება"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "ეკრანის ანაბეჭდის გადაღება"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "ახალი ფანჯარა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "ფანჯრის დახურვა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "გასვლა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "ხმის სიმაღლე"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "ხმის აწევა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "ხმის დაწევა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "ხმის დადუმება/ხმის აწევა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "ხედი"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "მთელ ეკრანზე გატანის ჩართ/გამორთ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "სრული ეკრანიდან გასვლა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "დაკვრა"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "დაკვრა/პაუზა"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "10 წამით უკან გადასვლა"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "უკან"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "10 წამით წინ გადასვლა"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Წინ მოძიება"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "ხმის მორგება"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "შეამცირეთ გათამაშების სიჩქარე"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "გაზრდის playback სიჩქარე"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "წინა ვიდეო ჩარჩო"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Მომდევნო კადრი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "მონაკვეთის გამეორება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "შესავლის გამოტოვება / ტიტრების გამოტოვება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Წინა თავი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Შემდეგი თავი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "რიგის ჩვენება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "წინა ვიდეო"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "შემდეგი ვიდეო"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "გადაღების სიის ბოლო ცვლილება გაუქმდეს"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "გადაიტანეთ ვიდეო ზემოთ ან ქვემოთ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "ამოიღეთ ვიდეო"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "ხმა და ქვეწარწერები"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "შემდეგი აუდიობილიკი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "წინა აუდიობილიკი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "სათაურების ჩვენება ან დამალვა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "სათაურები ადრე"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "სათაურები შემდგომ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "შემდეგი სუბტიტრები"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "წინა სუბტიტრები"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "მეორე სუბტიტრების შეცვლა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "სურათი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Გადიდება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Დაპატარავება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Გადიდების ჩამოყრა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "კონტრასტის შემცირება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "კონტრასტის გაზრდა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "მკაფიოობის შემცირება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "გაზრდი სიკაშკაშა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "გამამას შემცირება"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "გაზრდილი გამა"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "შეამციროს ფერის სიმსხვრეტი"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "გაზრდილ ფერების სიმკვრივე"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Დადუმება"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_ახალი ფანჯარა"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "გახსნა…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "ფაილებში _ჩვენება"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_საქაღალდის გახსნა…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL-ის გახსნა…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_ნახვის ისტორია"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_რიგში დამატება…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_ფაილებში ჩვენება"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_მედიაფაილის მონაცემები"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_სურათი სურათში"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "ეკრანის ანაბეჭდის გადაღება"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_კლავიატურის მალსახმობები"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "ვიდეოდამკვრელის შეს_ახებ"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_მორგება"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "დააგდეთ ვიდეო დასაკრავად"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "Bioscope-ის _შესახებ"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "მთავარი მენიუ"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "უყურეთ ვიდეოებს"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "გადმოათრიეთ და დაყარეთ ვიდეოები აქ"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "გახსნა…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "ვიდეოს დაკვრა შეუძლებელია"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "მცდარი მოდული"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "კოდეკი აკლია"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "ხანგრძლივობის/დარჩენილის გადართვა"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "გაგრძელება"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "დაამატეთ აუდიო ფაილი"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "თავიდან დაწყება"
+#~ msgid "Video Player"
+#~ msgstr "ვიდეოდამკვრელი"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "ვიდეო"
+#~ msgid "Watch without distraction"
+#~ msgstr "ჩვენება შეწუხების გარეშე"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "სუბტიტრები"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "დაუკარით საყვარელი ფილმები და ვიდეოფაილები შეწუხების გარეშე. Bioscope-ს "
+#~ "მარტივი მართვის ელემენტები აქვს, რომლებიც მინავლება, როცა უყურებთ. სრულ "
+#~ "ეკრანზე გაშვება, მორგებადი დაკვრის სიჩქარე, ენებისა და სუბტრიტრების არჩევა "
+#~ "და ეკრანის ანაბეჭდები - ყველაფერი, რაც ფილმის კომფორტულად საყურებლად "
+#~ "გჭირდებათ."
 
-#~ msgid "File"
-#~ msgstr "ფაილი"
+#~ msgid "The GNOME Project"
+#~ msgstr "პროექტი „GNOME“"
 
-#~ msgid "Window"
-#~ msgstr "ფანჯარა"
+#~ msgid "The app playing a video"
+#~ msgstr "აპი ვიდეოს უკრავს"
+
+#~ msgid "Undetermined"
+#~ msgstr "დაუდგენელია"
+
+#~ msgid "None"
+#~ msgstr "არაფერი"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "სუბტიტრის ფაილის დამატება…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "ამ მედიის ტიპისთვის დამატება აღმოჩენილი არაა"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "აუცილებელი დამატების დაყენება შეუძლებელია"
+
+#~ msgid "Installing…"
+#~ msgstr "დაყენება…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "ამ ვიდეოს დასაკრავად აუცილებელია \"{}\" კოდეკი"
+
+#~ msgid "Install Plugin"
+#~ msgstr "დამატების დაყენება"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "ვიდეოს დასაკრავად აუცილებელი \"{}\" კოდეკები აღმოჩენილი არაა"
+
+#~ msgid "Try Anyway"
+#~ msgstr "მაინც ცდა"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "ეკრანის ანაბეჭდი დათრეულია"
+
+#~ msgid "_Language"
+#~ msgstr "_ენა"
+
+#~ msgid "_Repeat"
+#~ msgstr "_გამეორება"
+
+#~ msgid "Playback Speed"
+#~ msgstr "დაკვრის სიჩქარე"
+
+#~ msgid "Rotate Left"
+#~ msgstr "მარცხნივ შებრუნება"
+
+#~ msgid "Rotate Right"
+#~ msgstr "მარჯვნივ შებრუნება"
+
+#~ msgid "Video Options"
+#~ msgstr "ვიდეოს მორგება"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "10 წამით უკან გადასვლა"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "10 წამით წინ გადასვლა"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "ხმის მორგება"
+
+#~ msgid "Show in _Files"
+#~ msgstr "ფაილებში _ჩვენება"
+
+#~ msgid "_About Video Player"
+#~ msgstr "ვიდეოდამკვრელის შეს_ახებ"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "დააგდეთ ვიდეო დასაკრავად"
+
+#~ msgid "Watch Videos"
+#~ msgstr "უყურეთ ვიდეოებს"
+
+#~ msgid "Open…"
+#~ msgstr "გახსნა…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "მცდარი მოდული"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "კლავიატურის მალსახმობები"
 
 #~ msgid "Help"
 #~ msgstr "დახმარება"
-
-#~ msgid "Bioscope"
-#~ msgstr "Bioscope"
-
-#~ msgid "_About Bioscope"
-#~ msgstr "Bioscope-ის _შესახებ"

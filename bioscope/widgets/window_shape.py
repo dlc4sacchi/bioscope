@@ -3,7 +3,7 @@
 """The size of a new window, and the shape it should keep after that."""
 
 from math import sqrt
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, cast
 
 from gi.repository import Gdk, Gio, GLib, Gtk
 
@@ -66,6 +66,8 @@ class WindowShape:
     stutters while a video loads. `wanted` tells GNOME extensions which shape to keep.
     """
 
+    source_size: tuple[int, int, float]
+
     def __init__(self, window: "Window") -> None:
         self._window = window
         self.ratio: float | None = None
@@ -78,10 +80,37 @@ class WindowShape:
         )
         self._covering = False
         self._resize_source = SourceId()
+        self._restore_source = SourceId()
         self._map = Connection("map", self._size_window)
 
     def teardown(self) -> None:
         self.cancel_resize()
+        self.cancel_fullscreen_restore()
+
+    def remember_size(self, width: int, height: int) -> None:
+        if (
+            width > 0
+            and height > 0
+            and not self._window.pip.active
+            and self.is_floating
+            and not self._restore_source.added
+        ):
+            self.windowed_size = (width, height)
+
+    def cancel_fullscreen_restore(self) -> None:
+        self._restore_source.remove()
+
+    def on_fullscreened(self, window: "Window", _spec: object) -> None:
+        self.cancel_resize()
+        if window.props.fullscreened:
+            self.cancel_fullscreen_restore()
+        elif not window.pip.active:
+            # Give the compositor time to apply the windowed state.
+            self._restore_source.add_timeout(100, self.restore_windowed_size)
+        for controls in (window.window_controls_start, window.window_controls_end):
+            controls.set_visible(
+                not window.props.fullscreened and not controls.get_empty()
+            )
 
     def cancel_resize(self) -> None:
         self._map.disconnect()
@@ -94,8 +123,8 @@ class WindowShape:
         return (
             not window.props.fullscreened
             and not window.props.maximized
-            and isinstance(surface, Gdk.Toplevel)
-            and not surface.get_state() & FIXED
+            and surface is not None
+            and not cast(Gdk.Toplevel, surface).get_state() & FIXED
         )
 
     @property
@@ -103,7 +132,7 @@ class WindowShape:
         window = self._window
         surface = window.get_surface()
         if surface and (
-            monitor := window.props.display.get_monitor_at_surface(surface)
+            monitor := surface.get_display().get_monitor_at_surface(surface)
         ):
             rect = monitor.get_geometry()
             return rect.width, rect.height
@@ -159,11 +188,11 @@ class WindowShape:
         else:
             self.publish()
 
-    def _size_window(self, *_args) -> None:
+    def _size_window(self, *_args: object) -> None:
         self._map.disconnect()
         window = self._window
         if self.is_floating and not window.pip.active:
-            scale = window.get_surface().props.scale_factor
+            scale = window.get_scale_factor()
             window.set_gravity(Gtk.WindowGravity.CENTER)
             window.set_default_size(*initial_size(self._video, self.screen, scale))
             window.set_gravity(Gtk.WindowGravity.TOP_START)

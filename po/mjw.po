@@ -2,12 +2,13 @@
 # Copyright (C) 2026 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Jor Teron <jor.teron@gmail.com>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-04-04 07:19+0000\n"
 "Last-Translator: Jor Teron <jor.teron@gmail.com>\n"
 "Language-Team: Karbi <mjw@li.org>\n"
@@ -17,325 +18,1811 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr ""
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
-msgstr ""
+msgstr "Lun-Arjan kerot"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
-msgstr ""
+msgstr "Lun-Arjan;Video;Film;Movie;Clip;Player;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr ""
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Lun-Arjan kelang joi"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr ""
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
+"Bioscope long Lun-Arjan rot bom le controls matu lap po. Seek bar athak "
+"pointer bi le frame lapen chapter thek long po. Folder isi a kadokawe "
+"episode Queue long thap long, lapen film phan pasang tang adim pen rot thu "
+"long."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "The GNOME Project"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
 msgstr ""
+"Kaprek akam klem bom le Window aso long Lun-Arjan lang long. Lam hini a "
+"Subtitles paklang long mate video link paste long. Original file lar lepin "
+"Atur, arjan tewar lapen seh apor lar long."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Laso ke beta version. GNOME a video player Showtime pen Bioscope phan si "
+"semar, bonta Bioscope ke kaprek si semar bom."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope kerap atum"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Film kelang ahut controls matu lap po"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "Adim lar lepin frame lapen chapter lang noi"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "Folder isi a kadokawe Lun-Arjan thapdet aphi adim lar noi"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Lam hini a Subtitles paklang rap"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Subtitles amen-arjan chongvai"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Window aso long lang bom"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Computer long kedo Lun-Arjan lapen web stream rot noi. Seek bar long frame "
+"lang long, pasang tang adim pen rot thu long. Laso aphrangsi version long "
+"Picture-in-Picture lapen Subtitles track hini ta do."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
-msgstr ""
+msgstr "Kejut apor adim long kopi paklang nangji"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
-msgstr ""
+msgstr "Lapuson Lun-Arjan a kadokawe apor mate kedo lang apor"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Kepaklang ji a Kerot controls"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Ajoi, angbong mate Advanced"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Kelang tang Lun-Arjan phan kopi klem nangji"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Pasang tang adim pen rot thu nangji ma arju, rot thu vek, mate pangcheng thu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Computer long kedo Lun-Arjan phan Nonlom ot files long kethap"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Folder along kaprek Lun-Arjan phan Queue long kethap"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Lun-Arjan isi kangpu ahut"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Screenshot long Subtitles paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Aseh 0 pen 1 an"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Window arpan lapen kangtui Lun-Arjan ason bi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Window a arpan lapen kangtui lason bi ji phan GNOME extension nangji"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Picture-in-Picture button paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Picture-in-Picture long seek bar paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Picture-in-Picture long 16:9 Lun-Arjan a arpan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Kaprek apun a Lun-Arjan ta adim homan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Mentu se Lun-Arjan athak seek buttons paklang nangji"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr "auto le Queue do ahut matu, always le paklang vek, never le matu vek"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Seek button lapen arrow key pen ko-an second dam nangji"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Queue do le Aphi lapen Dunthu buttons paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Episode a intro lapen credits skip long ji"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Seek bar long chapter adim paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Seek bar angsong frame paklang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "Lun-Arjan athak scroll pen adim, aseh lapen atur kelar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Subtitles do le kangpu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Subtitles phan chongvai tang alam"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Subtitles along kedo style bi, lar mate than"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Subtitles font amen, default phan angse bi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Subtitles apun"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Subtitles alir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Subtitles amek kethe"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Subtitles amek italic"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Subtitles amek angbong adim"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Subtitles amek border arpan"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Subtitles amek border alir"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Subtitles shadow adim"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Subtitles shadow alir, opacity aphrang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Subtitles anung arjan ki-ik bi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Subtitles nung-arjan alir, opacity aphrang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Lun-Arjan rot bom le File phan Window kimi long kangpu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "Abangphutin Lun-Arjan a crop, alir lapen delay van thu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Pangcheng ahut aphisi session a Lun-Arjan kangpu"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "Lun-Arjan athak click le kopi ta klem kle mate rot/pasang"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Lun-Arjan athak ar-eh click le menu paklang, rot/pasang mate kopi ta klem "
+"kle"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "Web Lun-Arjan a kangtui kethe-nei, screen mate best"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Seh phan chongvai tang alam"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Aseh kethe pen aseh aso angbong aprek pabi"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ddcutil pen external monitor atur kelar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Graphics card pen Lun-Arjan decode klem"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Lun-Arjan rot bom"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Title Chinine"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
-msgid "Undetermined, {} Channel"
-msgid_plural "Undetermined, {} Channels"
-msgstr[0] ""
-msgstr[1] ""
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Chapter {}"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Puthekthe"
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Recap kepon"
 
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Aseh Awe"
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Intro kepon"
 
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "None"
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Dunthu Episode"
 
-#: bioscope/widgets/options.py:122
-msgid "Undetermined Language"
-msgstr ""
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Credits kepon"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr ""
-
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
-msgid "Play"
-msgstr "Kerot"
-
-#: bioscope/widgets/window.py:189
-msgid "Pause"
-msgstr "Pasang"
-
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr ""
-
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr ""
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr ""
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr ""
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr ""
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Installing…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr ""
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr ""
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr ""
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr ""
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
 msgid "translator-credits"
 msgstr "Jor Teron"
 
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Screenshot Nep At Lo"
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
 
-#: bioscope/widgets/window.py:1116
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL Kangpu"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Lun-Arjan file mate Lun-Arjan kedo page a link."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Cancel"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Kangpu"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Screenshot rai ed-lo"
+
+#: bioscope/widgets/dialogs.py
 msgid "Show in Files"
 msgstr "Files long paklang"
 
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Language"
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Screenshot rai un-eh"
 
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Subtitles"
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Details copy ed-lo"
 
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Repeat"
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Klem thu noi"
 
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Tewar"
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Kaprek Lun-Arjan kangpu…"
 
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Technical Details copy klem"
 
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}” ke heno, longle mate format support pe."
 
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Codec kethap…"
 
-#: bioscope/gtk/options.blp:128
-msgid "Playback Options"
-msgstr ""
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Codec kopi son thap nangji"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "General"
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr "“{}” phan {} codec nangji. Thapdet aphi Bioscope ingpu thu noi."
 
-#: bioscope/gtk/shortcuts-dialog.blp:9
-msgid "Show Shortcuts"
-msgstr ""
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Non rot noi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
-msgid "Open Video"
-msgstr "Video Kangpu"
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Queue long kethap"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Lun-Arjan Options"
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Subtitles kethap"
 
-#: bioscope/gtk/shortcuts-dialog.blp:24
-msgid "Take Screenshot"
-msgstr "Screenshot Kenep"
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Chongvai tang files porhi un-eh"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
-msgid "Close Window"
-msgstr "Window Kanghap"
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Laso Folder long Lun-Arjan awe"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
-msgid "Quit"
-msgstr "Kanghap"
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Aphrang Lun-Arjan ingpu tha, aphi Subtitles thap noi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
-msgid "Volume"
-msgstr "Aseh"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
-msgid "Increase Volume"
-msgstr "Aseh Pathe"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
-msgid "Decrease Volume"
-msgstr "Aseh Pabi"
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Aseh isi"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
-msgid "Mute/Unmute"
-msgstr "Mute/Unmute"
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Aseh hini"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
-msgid "View"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Aseh surround"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
-msgid "Toggle Fullscreen"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Aseh surround"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
-msgid "Exit Fullscreen"
-msgstr "Fullscreen Ketet"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} aseh channel"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Kerot"
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Media aputhak"
 
-#: bioscope/gtk/shortcuts-dialog.blp:81
-msgid "Play/Pause"
-msgstr "Kerot/Pasang"
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "FILE"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Men"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr ""
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Adim"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Aseh Adjust"
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Duration"
 
-#: bioscope/gtk/window.blp:6
-msgid "_New Window"
-msgstr "Window Kimi"
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Apun"
 
-#: bioscope/gtk/window.blp:7
-msgid "_Open…"
-msgstr "Kangpu…"
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "File amuluk"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "_Files long paklang"
-
-#: bioscope/gtk/window.blp:20
-msgid "Take _Screenshot"
-msgstr "_Screenshot Kenep"
-
-#: bioscope/gtk/window.blp:27
-msgid "_Keyboard Shortcuts"
-msgstr "_Keyboard Shortcuts"
-
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "_About Video Player"
-
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Dak thap noi, Lun kerot phan"
-
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
-msgid "Main Menu"
-msgstr "Main Menu"
-
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Videos Kelang"
-
-#: bioscope/gtk/window.blp:86
-msgid "Drag and drop videos here"
-msgstr ""
-
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Kangpu…"
-
-#: bioscope/gtk/window.blp:102
-msgid "Unable to Play Video"
-msgstr "Lun-Arjan rot un-eh"
-
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Plugin Awe"
-
-#: bioscope/gtk/window.blp:269
-msgid "Toggle Duration/Remaining"
-msgstr ""
-
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Resume"
-
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Pangcheng thu"
-
-#: bioscope/gtk/window.blp:551
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
 msgid "Video"
 msgstr "Lun-Arjan"
 
-#: bioscope/gtk/window.blp:561
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Arjan apun"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Codec"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Frame Rate"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitrate"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Alir"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Decode klem bom"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Hardware ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Software"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Seh"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Channels"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Sample Rate"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Seh"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Subtitles"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Chapter atum"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Arjan"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_Lapen rot thu"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_Lapusan rot thu"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Kerot thu khang"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Speed"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Laso Lun-A_rjan a kelar tang reset noi"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Apor kelat"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Aseh Awe"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Seh _File kethap…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Kanghap"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "Hini a Subtitl_es"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "Subtitles _File kethap…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Kangtui"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Ason…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "Seek bar long adi_m paklang"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Automatic"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Kanghap"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Adim pachepleng"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_Arpan pen kangtui"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Arjan kethaprai"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Pathe-bi"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Tewar"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Ar-vi pen ar-eh nat tewar"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Angsong pen aber nat tewar"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Arjan tewar"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Brightness"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Contrast"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Saturation"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Alir ason"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "{} second aphi"
+msgstr[1] "{} second aphi"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "{} second aphrang"
+msgstr[1] "{} second aphrang"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Window long dam thu"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Arjan long arjan"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Seh output awe"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} pen {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Aseh awe. {} support pe."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Codec kethap"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” phan {} nangji"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "“{}” rot un-eh"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Window Lun-Arjan apun ason bi"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "Tiled, maximized mate fullscreen kali le ki-ik border awe"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "PiP Corner extension nangji"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "External Monitor atur"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Install…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "ddcutil nangji"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ddcutil pen kelar"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Monitor long chepho un-eh. Computer restart thu noi."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Lun-Arjan kangpu"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "File phan Window kimi long kangpu"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Lun-Arjan rot bom ahut"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Folder a kadokawe Queue long kethap"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Lun-Arjan isi ingpu le Folder along kaprek an ta thap lap po"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Kelang tang Lun-Arjan"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Arju noi"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Resume"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Pangcheng thu"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Minute isi apar lang tang, kejut an langle lang"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Lun-Arjan abangphutin a kelar tang kerai"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Crop, alir lapen Subtitles apor ason"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Aphisi Lun-Arjan kangpu thu"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Bioscope pangcheng ahut Queue van thu"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Kelang tang Phurkimo kerai"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Window"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Chongvai tang lam, “en, pl” ason"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Aseh pache-homan"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "Aseh aso pathe, aseh kethe pabi"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Hardware pen decode"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Lun-Arjan chokche le hap noi"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Web Lun-Arjan a quality"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Screen apun ason"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Keme-nei"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Quality kom le pangcheng prang"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Screenshot long Subtitles"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Mouse lapen Menu"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Click"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Kopi ta klem kle"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Kerot mate Pasang"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Phong hini click le Fullscreen vek"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Ar-eh click"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Options paklang"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Kepaklang tang Options"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Ajoi"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Angbong"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Advanced"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "Kerot Options menu long"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Lun-Arjan athak scroll klem"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Ar-vi ar-eh pen adim lar, angsong aber pen aseh lar, ar-eh adang long atur "
+"lar"
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Buttons"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Adim kelar buttons"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Queue do le matu"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Paklang vek"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Matu vek"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Aphi lapen Dunthu buttons"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Queue do le paklang"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Intro kepon button"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Chapter amen kedo episode phan"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Adim kelar"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Apor ko-an"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Seek buttons lapen arrow keys phan ko-an second"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Seek bar long arjan paklang"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Pointer atherok frame paklang"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Seek bar long chapter"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Chapter pangcheng adim long angse bi"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Kebi adim"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"Window phan angsong, kadokawe workspace long mate corner long bi ji phan "
+"GNOME extension nangji"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "PiP Corner kethap"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "PiP Corner extension pen kaprek Apps long ta kipi"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Angsong ar-vi"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Angsong ar-eh"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Aber ar-vi"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Aber ar-eh"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Angsong ver nangji"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Kadokawe Workspaces long"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Angki"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Arlo pen adim"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Arjan long arjan a Window"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Arpan-Kethe"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Aphisi Window apun ason"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Adim kelar bar"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Arjan long arjan a button"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "Window angki long"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Preferences"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "General"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Kerot"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Controls"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
 msgid "Subtitles"
 msgstr "Subtitles"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Queue lar ed-lo"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” Queue long thap ed-lo"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Lun-Arjan {} Queue long thap ed-lo"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "“{}” than ed-lo"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Queue musi ed-lo"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Undo"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Kerot Queue"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Pangre-re"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Queue long kethap…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Queue Musi"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Laso Lun-Arjan rot thu"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Kadokawe Queue rot thu"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Rot thu nangne"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Dunthu {}"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} h {} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Adim {} long pon ed-lo"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "Angsong parl_u"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Aber pasun"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Remove"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Options dolang"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Rot un-eh"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Non rot bom"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Pini"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Tumi"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Kelang tang Phurkimo"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Clear…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Phurkimo awe"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Nangli kerot Lun-Arjan lasi paklang po"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Phurkimo pen kethan"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "Minute {} dolang"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Kelang tang Phurkimo musi nang?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Lun-Arjan file ke do lang po."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Clear"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Aseh kanghap"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Apun binong a percent"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Reset"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Font"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Shadow"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Shadow alir"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Appearance pangcheng thu"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Appearance"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Amek border"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Amek abangphutin a border"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Border alir"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Nung-arjan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Shadow adim long box bi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Nung-arjan alir"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Amek kethe"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Italic"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Amek angbong adim"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Style kedo Subtitles"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Lason bi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Ne font lapen alir"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Style than lap, ne ason bi"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr "Disc ason arjan a Subtitles ke style bi vek"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Lam"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Subtitles do le paklang"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Subtitles kelang"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Subtitles lason si klang po"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "Chinine, {} aseh channel"
+msgstr[1] "Chinine, {} aseh channel"
+
+#: bioscope/widgets/track_labels.py
+msgid "Undetermined Language"
+msgstr "Lam chinine"
+
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Subtitles kanghap"
+
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Hini a Subtitles kanghap"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Subtitles awe"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Subtitles {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Laso Seh File porhi un-eh"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Laso Subtitles File porhi un-eh"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "{} pen rot thu"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Kerot thu kanghap"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "subtitles kangtui"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "adim pachepleng"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "arjan kethaprai"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "arjan tewar"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "aseh apor kelat"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "subtitles apor kelat"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "arpan pen kangtui"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "pathe-bi"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "ketewar"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "brightness"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "contrast"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "saturation"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "alir ason"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
+msgid "Play"
+msgstr "Kerot"
+
+#: bioscope/widgets/window.py
+msgid "Pause"
+msgstr "Pasang"
+
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Folder Kangpu"
+
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback Options"
+msgstr "Kerot Options"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Shortcuts"
+msgstr "Shortcuts paklang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Open Video"
+msgstr "Video Kangpu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Take Screenshot"
+msgstr "Screenshot Kenep"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Window Kimi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Close Window"
+msgstr "Window Kanghap"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Quit"
+msgstr "Kanghap"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
+msgid "Volume"
+msgstr "Aseh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Volume"
+msgstr "Aseh Pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Volume"
+msgstr "Aseh Pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Mute/Unmute"
+msgstr "Mute/Unmute"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "View"
+msgstr "Kelang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Toggle Fullscreen"
+msgstr "Fullscreen kelar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Exit Fullscreen"
+msgstr "Fullscreen Ketet"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Play/Pause"
+msgstr "Kerot/Pasang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Aphi dam thu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Aphrang dam"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Kerot speed pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Kerot speed pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Aphi frame"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Dunthu frame"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Adang isi rot thu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Intro mate credits kepon"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Aphi Chapter"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Dunthu Chapter"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Queue paklang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Aphi Lun-Arjan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Dunthu Lun-Arjan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Aphisi Queue kelar Undo"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Lun-Arjan angsong mate aber pon"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Lun-Arjan kethan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Seh lapen Subtitles"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Dunthu Seh track"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Aphi Seh track"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Subtitles paklang mate matu"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Subtitles aphrang paklang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Subtitles aphi paklang"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Dunthu Subtitles"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Aphi Subtitles"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Hini a Subtitles dunthu track"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Arjan"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Pathe-bi Reset"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Contrast pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Contrast pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Atur pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Atur pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Gamma pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Gamma pathe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Saturation pabi"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Saturation pathe"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Aseh kanghap"
+
+#: bioscope/resources/ui/window.blp
+msgid "_New Window"
+msgstr "Window Kimi"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Open…"
+msgstr "Kangpu…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Folder Kangpu…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL Kangpu…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "Kelang tang P_hurkimo"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Queue long kethap…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Fi_les long paklang"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "Med_ia aputhak"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Arjan long arjan"
+
+#: bioscope/resources/ui/window.blp
+msgid "Take _Screenshot"
+msgstr "_Screenshot Kenep"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Keyboard Shortcuts"
+msgstr "_Keyboard Shortcuts"
+
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Preferences"
+
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "Bioscope _aputhak"
+
+#: bioscope/resources/ui/window.blp
+msgid "Main Menu"
+msgstr "Main Menu"
+
+#: bioscope/resources/ui/window.blp
+msgid "Drag and drop videos here"
+msgstr "Lun-Arjan lasi van si thap noi"
+
+#: bioscope/resources/ui/window.blp
+msgid "Unable to Play Video"
+msgstr "Lun-Arjan rot un-eh"
+
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Codec awe"
+
+#: bioscope/resources/ui/window.blp
+msgid "Toggle Duration/Remaining"
+msgstr "Apor lapen kedo lang apor kelar"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Seh File kethap"
+
+#~ msgid "The GNOME Project"
+#~ msgstr "The GNOME Project"
+
+#~ msgid "Undetermined"
+#~ msgstr "Puthekthe"
+
+#~ msgid "None"
+#~ msgstr "None"
+
+#~ msgid "Installing…"
+#~ msgstr "Installing…"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Screenshot Nep At Lo"
+
+#~ msgid "_Language"
+#~ msgstr "_Language"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Repeat"
+
+#~ msgid "Video Options"
+#~ msgstr "Lun-Arjan Options"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Aseh Adjust"
+
+#~ msgid "Show in _Files"
+#~ msgstr "_Files long paklang"
+
+#~ msgid "_About Video Player"
+#~ msgstr "_About Video Player"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Dak thap noi, Lun kerot phan"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Videos Kelang"
+
+#~ msgid "Open…"
+#~ msgstr "Kangpu…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Plugin Awe"

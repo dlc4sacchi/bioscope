@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 The Sushi authors
+"""Track a GLib source so its owner can replace or cancel it."""
 
 # Adapted from https://gitlab.gnome.org/GNOME/sushi/-/tree/main/src/util/source.js
 

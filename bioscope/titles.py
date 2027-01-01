@@ -6,19 +6,20 @@ import re
 # File names have at most 255 bytes, only web titles are longer
 MAX_LENGTH = 300
 
-_EXTENSION = re.compile(r"\.(?=[a-z0-9]*[a-z])[a-z0-9]{2,4}$", re.I)
+_EXTENSION = re.compile(r"\.(?=[a-z0-9]*[a-z])[a-z0-9]{2,4}$", re.IGNORECASE)
 _EPISODE = re.compile(
-    r"\b(?:s(\d{1,2})[ ._-]*e|(\d{1,2})x)(\d{1,3})((?:-?[ex]\d{1,3}|-\d{1,3})*)\b", re.I
+    r"\b(?:s(\d{1,2})[ ._-]*e|(\d{1,2})x)(\d{1,3})((?:-?[ex]\d{1,3}|-\d{1,3})*)\b",
+    re.IGNORECASE,
 )
-_EXTRA = re.compile(r"(-?)[ex]?(\d{1,3})", re.I)
+_EXTRA = re.compile(r"(-?)[ex]?(\d{1,3})", re.IGNORECASE)
 _YEAR = re.compile(r"[\s(\[]+((?:19|20)\d\d)[\s)\]]*$")
 _RELEASE_TAG = re.compile(
     r"[\s(\[]+\b(?:480p|576p|720p|1080[pi]|1440p|2160p|4k|uhd|hdr(?:10)?|10-?bit|"
     r"web[ -]?(?:dl|rip)|blu[ -]?ray|b[dr]rip|dvd(?:rip)?|hdtv|(?:bd)?remux|proper|repack|"
     r"x26[45]|h[ .]?26[45]|hevc|avc|av1|xvid)\b",
-    re.I,
+    re.IGNORECASE,
 )
-_GENERIC = re.compile(r"(?:video|audio|title|track|untitled)[\s_-]*\d*", re.I)
+_GENERIC = re.compile(r"(?:video|audio|title|track|untitled)[\s_-]*\d*", re.IGNORECASE)
 _GROUP = re.compile(r"^\[[^\]]+\]\s*")
 _SUFFIX = re.compile(r"(?:\s*\[(?!(?:19|20)\d\d\])[^\]]*\])+$")
 _SPACES = re.compile(r"\s+")
@@ -26,7 +27,7 @@ _DOTS = re.compile(r"\.+(?!\s)")
 _DATE = re.compile(r"\b((?:19|20)\d\d)[. _-](\d\d)[. _-](\d\d)\b")
 
 
-def _episode(match: re.Match) -> str:
+def _episode(match: re.Match[str]) -> str:
     season = int(match[1] or match[2])
     extra = _EXTRA.sub(lambda m: f"{m[1]}E{int(m[2]):02}", match[4])
     return f"S{season:02}E{int(match[3]):02}{extra}"

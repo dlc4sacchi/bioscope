@@ -1,11 +1,13 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Read and persist local state, validate addresses and discover videos."""
+
 import os
 import re
-from collections.abc import Callable, Iterable
+from collections.abc import Iterable
 from pathlib import Path
-from threading import Lock, Thread
-from typing import TYPE_CHECKING, Any
+from threading import Event, Lock
+from typing import TYPE_CHECKING, Any, TypeGuard
 from urllib.parse import unquote, urlparse
 
 from gi.repository import Gio, GLib
@@ -28,13 +30,23 @@ _blocked: set[Path] = set()
 _writer: "ThreadPoolExecutor | None" = None
 
 
+def is_json_object(value: object) -> TypeGuard[dict[str, object]]:
+    """Narrow a decoded JSON value without assuming the types of its fields."""
+    return isinstance(value, dict)
+
+
+def is_json_array(value: object) -> TypeGuard[list[object]]:
+    """Check that the decoded value is a JSON array."""
+    return isinstance(value, list)
+
+
 def _load_state(path: Path) -> dict[str, Any]:
     import json
     from time import time_ns
 
     try:
         state = json.loads(path.read_text(encoding="utf-8"))
-        if not isinstance(state, dict):
+        if not is_json_object(state):
             raise ValueError("Expected an object")
         if path.name == "playback_history.json":
             return {k: v for k, v in state.items() if type(v) is int and 0 <= v < 2**63}
@@ -123,6 +135,19 @@ def media_uri(uri: str) -> str | None:
     return None
 
 
+def shareable_uri(uri: str) -> bool:
+    """Keep credentials and opaque URL parameters inside the player."""
+    try:
+        address = urlparse(uri)
+    except ValueError:
+        return False
+    return (
+        address.scheme in MEDIA_SCHEMES
+        and address.username is None
+        and not (address.query or address.fragment or address.params)
+    )
+
+
 def media_name(uri: str) -> str:
     try:
         return Path(unquote(urlparse(uri).path)).name
@@ -130,7 +155,9 @@ def media_name(uri: str) -> str:
         return ""
 
 
-def videos_in(folder: Gio.File, *, recursive: bool = True) -> list[Gio.File]:
+def videos_in(
+    folder: Gio.File, *, recursive: bool = True, cancelled: Event | None = None
+) -> list[Gio.File]:
     """List videos in natural order, limiting recursive folder imports."""
 
     def order(name: str) -> list[tuple[int, int | str]]:
@@ -143,12 +170,16 @@ def videos_in(folder: Gio.File, *, recursive: bool = True) -> list[Gio.File]:
     if not (top := folder.get_path()):
         return found
     for path, folders, names in os.walk(top):
+        if cancelled and cancelled.is_set():
+            return []
         folders[:] = (
             sorted((f for f in folders if not f.startswith(".")), key=order)
             if recursive
             else []
         )
         for name in sorted(names, key=order):
+            if cancelled and cancelled.is_set():
+                return []
             if name.startswith("."):
                 continue
             kind = Gio.content_type_guess(GLib.filename_display_name(name), None)[0]
@@ -162,38 +193,26 @@ def videos_in(folder: Gio.File, *, recursive: bool = True) -> list[Gio.File]:
     return found
 
 
-def expand_folders(gfiles: Iterable[Gio.File]) -> tuple[list[Gio.File], bool]:
+def expand_folders(
+    gfiles: Iterable[Gio.File], *, cancelled: Event | None = None
+) -> tuple[list[Gio.File], bool]:
     """Replace folders by the videos inside. Also tells whether one had none."""
     files: list[Gio.File] = []
     nothing_inside = False
     for gfile in gfiles:
+        if cancelled and cancelled.is_set():
+            return [], False
         if (
             not gfile.is_native()
             or gfile.query_file_type(Gio.FileQueryInfoFlags.NONE)
             != Gio.FileType.DIRECTORY
         ):
             files.append(gfile)
-        elif videos := videos_in(gfile):
+        elif videos := videos_in(gfile, cancelled=cancelled):
             files += videos
         else:
             nothing_inside = True
     return files, nothing_inside
-
-
-def in_background[T](function: Callable[[], T], done: Callable[[T], object]) -> None:
-    """Run something that may wait for a disk, and hand the result to the main loop."""
-
-    def deliver(result: T) -> bool:
-        done(result)
-        return GLib.SOURCE_REMOVE
-
-    def run() -> None:
-        try:
-            GLib.idle_add(deliver, function())
-        except Exception:
-            logger.exception("Background task failed")
-
-    Thread(target=run, daemon=True).start()
 
 
 def nanoseconds_to_timestamp(ns: int, *, hours: bool = False) -> str:
@@ -221,11 +240,9 @@ def get_title(media_info: "MediaInfo") -> str:
     return clean_title(name) if name else title
 
 
-def lookup_action(action_map: object, name: str) -> Gio.SimpleAction | None:
+def lookup_action(action_map: Gio.ActionMap, name: str) -> Gio.SimpleAction | None:
     """Look up an action in `action_map` with type checking."""
-    if isinstance(action_map, Gio.ActionMap) and isinstance(
-        action := action_map.lookup_action(name), Gio.SimpleAction
-    ):
+    if isinstance(action := action_map.lookup_action(name), Gio.SimpleAction):
         return action
 
     return None

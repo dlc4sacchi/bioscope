@@ -5,14 +5,20 @@
 """Expose the active window to desktop media controls."""
 
 from math import isfinite
+from typing import TYPE_CHECKING
 
 from gi.repository import Gio, GLib
 
 from bioscope import APP_ID
+from bioscope.diagnostics import redact
 from bioscope.play import PlayState
 from bioscope.playback_state import MAX_RATE, MIN_RATE, PlaybackState
 from bioscope.util.connection import Connection
-from bioscope.utils import MEDIA_SCHEMES, media_uri
+from bioscope.utils import MEDIA_SCHEMES, media_uri, shareable_uri
+
+if TYPE_CHECKING:
+    from bioscope.main import Application
+    from bioscope.widgets.window import Window
 
 ROOT = "org.mpris.MediaPlayer2"
 PLAYER = ROOT + ".Player"
@@ -82,16 +88,19 @@ def _string(text: str) -> GLib.Variant:
 class MPRIS:
     """GDBus handles introspection, property access and signature validation."""
 
-    def __init__(self, app) -> None:
+    _state: PlaybackState
+
+    def __init__(self, app: "Application") -> None:
         self._app = app
-        self._bus = app.get_dbus_connection()
-        if self._bus is None:
+        bus = app.get_dbus_connection()
+        if bus is None:
             return
+        self._bus = bus
 
         self._track = 0
         self._uri = None
-        self._signals = []
-        self._values = {}
+        self._signals: list[Connection] = []
+        self._values: dict[str, GLib.Variant] = {}
         self._root = {
             "CanQuit": GLib.Variant("b", True),
             "CanSetFullscreen": GLib.Variant("b", False),
@@ -116,21 +125,22 @@ class MPRIS:
             self._bus, f"{ROOT}.{APP_ID}", Gio.BusNameOwnerFlags.NONE, None, None
         )
 
-    def _shutdown(self, *_args) -> None:
+    def _shutdown(self, *_args: object) -> None:
         for connection in self._app_signals + self._signals:
             connection.disconnect()
         for registration in self._objects:
             self._bus.unregister_object(registration)
         Gio.bus_unown_name(self._owner)
-        self._win = self._state = None
+        self._win = None
+        del self._state
 
-    def _removed(self, _app, win) -> None:
+    def _removed(self, _app: "Application", win: "Window") -> None:
         if win is self._win:
             self._switch(removed=win)
 
-    def _switch(self, *_args, removed=None) -> None:
+    def _switch(self, *_args: object, removed: "Window | None" = None) -> None:
         win = self._app.win
-        if win is removed or not getattr(win, "play", None):
+        if win is removed or win is None or win.closed:
             win = None
         if self._values and win is self._win:
             return
@@ -158,7 +168,7 @@ class MPRIS:
     def _track_id(self) -> str:
         return f"/{APP_ID.replace('.', '/')}/Track/{self._track}"
 
-    def _metadata(self) -> dict:
+    def _metadata(self) -> dict[str, GLib.Variant]:
         info = self._state.media_info
         if not info:
             self._uri = None
@@ -168,14 +178,15 @@ class MPRIS:
             self._uri = info.uri
         metadata = {
             "mpris:trackid": GLib.Variant("o", self._track_id),
-            "xesam:url": _string(info.uri),
-            "xesam:title": _string(info.title or _("Unknown Title")),
+            "xesam:title": _string(redact(info.title or _("Unknown Title"))),
         }
+        if shareable_uri(info.uri):
+            metadata["xesam:url"] = _string(info.uri)
         if info.length is not None and info.length >= 0:
             metadata["mpris:length"] = GLib.Variant("x", info.length // 1000)
         return metadata
 
-    def _update(self, *_args) -> None:
+    def _update(self, *_args: object) -> None:
         win, state = self._win, self._state
         loaded = state.media_info is not None
         status = "Stopped"
@@ -208,7 +219,7 @@ class MPRIS:
         if changed:
             self._changed(PLAYER, changed)
 
-    def _changed(self, interface, changed) -> None:
+    def _changed(self, interface: str, changed: dict[str, GLib.Variant]) -> None:
         self._bus.emit_signal(
             None,
             PATH,
@@ -217,26 +228,41 @@ class MPRIS:
             GLib.Variant("(sa{sv}as)", (interface, changed, [])),
         )
 
-    def _seeked(self, _state, position) -> None:
+    def _seeked(self, _state: PlaybackState, position: int) -> None:
         self._bus.emit_signal(
             None, PATH, PLAYER, "Seeked", GLib.Variant("(x)", (position // 1000,))
         )
 
-    def _get(self, _bus, _sender, _path, interface, name):
+    def _get(
+        self,
+        _bus: Gio.DBusConnection,
+        _sender: str | None,
+        _path: str,
+        interface: str,
+        name: str,
+    ) -> GLib.Variant:
         if interface == ROOT:
             return self._root[name]
         if name == "Position":
             return GLib.Variant("x", self._state.position // 1000)
         return self._values[name]
 
-    def _set(self, _bus, _sender, _path, _interface, name, variant) -> bool:
+    def _set(
+        self,
+        _bus: Gio.DBusConnection,
+        _sender: str | None,
+        _path: str,
+        _interface: str,
+        name: str,
+        variant: GLib.Variant,
+    ) -> bool:
         win = self._win
-        if not win or not win.play:
+        if not win or win.closed:
             return False
         value = variant.unpack()
         match name:
             case "Rate" if value == 0:
-                win.pause()
+                win.session.pause()
             case "Rate" if MIN_RATE <= value <= MAX_RATE:
                 win.audio.set_rate(value)
             case "Volume" if isfinite(value):
@@ -253,24 +279,28 @@ class MPRIS:
         if not self._values["CanGo" + method].unpack():
             return
         win = self._win
-        paused = self._state.state in (PlayState.PAUSED, PlayState.STOPPED)
+        if win is None:
+            return
+        autoplay = self._state.state not in (PlayState.PAUSED, PlayState.STOPPED)
         if method == "Next":
-            win.queue_controls.play_next()
+            win.queue_controls.play_next(autoplay=autoplay)
         else:
-            win.queue_controls.play_previous()
-        # The window resumes asynchronously when the new media info arrives.
-        if paused:
-            win._autoplay = False
-            if self._state.is_playing():
-                win.pause()
+            win.queue_controls.play_previous(autoplay=autoplay)
 
     def _call(
-        self, _bus, _sender, _path, _interface, method, params, invocation
+        self,
+        _bus: Gio.DBusConnection,
+        _sender: str | None,
+        _path: str,
+        _interface: str,
+        method: str,
+        params: GLib.Variant,
+        invocation: Gio.DBusMethodInvocation,
     ) -> None:
         win = self._win
         if method == "Quit":
             self._app.quit()
-        elif not win or not win.play:
+        elif not win or win.closed:
             invocation.return_dbus_error(
                 "org.freedesktop.DBus.Error.NotSupported", "No active player"
             )
@@ -291,27 +321,29 @@ class MPRIS:
                 case "Next" | "Previous":
                     self._navigate(method)
                 case "Play" if self._state.media_info:
-                    win.unpause()
+                    win.session.unpause()
                 case "Pause" if self._state.media_info:
-                    win.pause()
+                    win.session.pause()
                 case "PlayPause" if self._state.media_info:
-                    win.toggle_play_pause()
+                    win.session.toggle_play_pause()
                 case "Stop" if self._state.media_info:
-                    win.pause()
+                    win.session.pause()
                     win.seeking.seek(0)
                     self._state.state = PlayState.STOPPED
                 case "Seek" if self._values["CanSeek"].unpack():
                     (offset,) = params.unpack()
                     target = self._state.position + offset * 1000
-                    if target > self._state.get_duration():
+                    if target > (self._state.get_duration() or 0):
                         self._navigate("Next")
                     else:
                         win.seeking.seek(max(0, target))
                 case "SetPosition" if self._values["CanSeek"].unpack():
                     track, position = params.unpack()
-                    if (
-                        track == self._track_id
-                        and 0 <= position * 1000 <= self._state.get_duration()
+                    if track == self._track_id and 0 <= position * 1000 <= (
+                        self._state.get_duration() or 0
                     ):
                         win.seeking.seek(position * 1000)
+                case _:
+                    # No-op when the requested control is unavailable.
+                    pass
         invocation.return_value(None)

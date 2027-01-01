@@ -2,6 +2,7 @@
 # SPDX-FileCopyrightText: Copyright 2023-2024 Sophie Herold
 # SPDX-FileCopyrightText: Copyright 2023 FineFindus
 # SPDX-FileCopyrightText: Copyright 2024-2025 kramo
+"""Choose a drop target from file types and the pointer position."""
 
 # Based on the drag overlay from Loupe, rewritten in PyGObject
 # https://gitlab.gnome.org/GNOME/loupe/-/blob/d66dd0f16bf45b3cd46e3a084409513eaa1c9af5/src/widgets/drag_overlay.rs
@@ -10,6 +11,7 @@ from typing import Any
 
 from gi.repository import Adw, Gdk, Gio, GObject, Gtk
 
+from bioscope.util.signals import signal
 from bioscope.util.weak import weak
 
 SUBTITLE_SUFFIXES = (".srt", ".ssa", ".ass", ".vtt", ".sub")
@@ -46,19 +48,19 @@ class DragOverlay(Adw.Bin):
     __gtype_name__ = "DragOverlay"
 
     # The files, and one of "play", "queue" or "subtitles"
-    files_dropped = GObject.Signal(name="files-dropped", arg_types=(object, str))
+    files_dropped = signal("files-dropped", object, str)
 
     # Whether there is a video to add subtitles or queue items to
     has_video = GObject.Property(type=bool, default=False)
 
-    @GObject.Property(type=Gtk.Widget)
-    def child(self) -> Gtk.Widget | None:
+    def _get_child(self) -> Gtk.Widget | None:
         """Usual content."""
         return self.overlay.props.child
 
-    @child.setter
-    def child(self, child: Gtk.Widget) -> None:
+    def _set_child(self, child: Gtk.Widget) -> None:
         self.overlay.props.child = child
+
+    child = GObject.Property(type=Gtk.Widget, getter=_get_child, setter=_set_child)
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)

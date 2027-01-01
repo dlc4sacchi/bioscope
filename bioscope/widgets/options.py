@@ -1,20 +1,20 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
 # SPDX-FileCopyrightText: Copyright 2025 Jamie Gravendeel
+"""Build playback menus and bind their controls to the current video."""
 
 from collections.abc import Callable
-from gettext import ngettext
 from typing import TYPE_CHECKING
-from urllib.parse import unquote
 
 from gi.repository import Adw, Gdk, Gio, GLib, GObject, Gtk
 
 from bioscope import PREFIX, state_settings
-from bioscope.languages import language_name
 from bioscope.play import Track
 from bioscope.playback_state import RATES_ALLOWED
-from bioscope.utils import nanoseconds_to_timestamp
+from bioscope.util.signals import signal
+from bioscope.utils import lookup_action, nanoseconds_to_timestamp
 
+from .track_labels import delay_label, track_name
 from .video_changes import CROPS, LIMITS, color_label, zoom_label
 
 if TYPE_CHECKING:
@@ -22,28 +22,6 @@ if TYPE_CHECKING:
 
 SHAPES = {"16:9": 16 / 9, "4:3": 4 / 3, "2.35:1": 2.35, "1:1": 1.0, "9:16": 9 / 16}
 MAX_NAME_LENGTH = 34
-
-
-def delay_label(seconds: float) -> str:
-    milliseconds = round(seconds * 1000)
-    return _("{:+d} ms").format(milliseconds) if milliseconds else _("0 ms")
-
-
-def track_name(track: Track) -> str:
-    """Describe an audio or subtitle track."""
-    title = unquote(track.title)
-    language = language_name(unquote(track.language))
-    channels = track.channels
-    if not language and not title:
-        return (
-            # Translators: The variable is the number of channels in an audio track
-            ngettext(
-                "Undetermined, {} Channel", "Undetermined, {} Channels", channels
-            ).format(channels)
-            if channels > 0
-            else _("Undetermined Language")
-        )
-    return " – ".join(dict.fromkeys(part for part in (language, title) if part))
 
 
 def _item(label: str, action: str) -> Gio.MenuItem:
@@ -54,7 +32,7 @@ def _item(label: str, action: str) -> Gio.MenuItem:
     return Gio.MenuItem.new(label.replace("_", "__"), action)
 
 
-def _is_typing(_keys, key: int, _code: int, state: Gdk.ModifierType) -> bool:
+def _is_typing(_keys: object, key: int, _code: int, state: Gdk.ModifierType) -> bool:
     if state & (Gtk.accelerator_get_default_mod_mask() & ~Gdk.ModifierType.SHIFT_MASK):
         return False
     character = chr(Gdk.keyval_to_unicode(key))
@@ -70,16 +48,23 @@ class Options(Adw.Bin):
     menu_button: Gtk.MenuButton = Gtk.Template.Child()
     popover: Gtk.PopoverMenu = Gtk.Template.Child()
 
-    rate_selected = GObject.Signal(arg_types=(float,))
+    rate_selected = signal("rate-selected", float)
 
     rate = GObject.Property(type=float, default=1.0)
     profile = GObject.Property(type=str, default="Simple")
 
-    window: "Window | None" = None
+    _window: "Window | None" = None
+
+    @property
+    def window(self) -> "Window":
+        """Menu builders run only between setup and teardown."""
+        if self._window is None:
+            raise RuntimeError("The menu is detached")
+        return self._window
 
     def set_up(self, window: "Window") -> None:
         """Connect the menu to the window it controls."""
-        self.window = window
+        self._window = window
         self.context_menu = Gtk.PopoverMenu(has_arrow=False, halign=Gtk.Align.START)
         self.context_menu.set_parent(window)
         self._widgets: dict[str, Gtk.Widget] = {}
@@ -107,7 +92,9 @@ class Options(Adw.Bin):
         reset = Gio.SimpleAction.new("reset", None)
         reset.connect("activate", lambda *_: window.changes.reset())
         self._actions.add_action(reset)
-        self.menu_button.set_create_popup_func(lambda *_: self.refresh(self.popover))
+        self.menu_button.set_create_popup_func(
+            lambda _button: self.refresh(self.popover)
+        )
 
     @property
     def popovers(self) -> tuple[Gtk.PopoverMenu, Gtk.PopoverMenu]:
@@ -127,7 +114,8 @@ class Options(Adw.Bin):
         self._actions.add_action(action)
 
     def _set_state(self, name: str, value: GLib.Variant) -> None:
-        self._actions.lookup_action(name).set_state(value)
+        if action := lookup_action(self._actions, name):
+            action.set_state(value)
 
     @property
     def _medium(self) -> bool:
@@ -156,15 +144,15 @@ class Options(Adw.Bin):
             popover.insert_action_group("video", None)
         self.context_menu.unparent()
         self._widgets.clear()
-        self._actions = None
-        self.window = None
+        del self._actions
+        self._window = None
 
     # The menu
 
     def refresh(self, popover: Gtk.PopoverMenu) -> None:
         """Build the menu again, so that it is never out of date."""
-        window = self.window
-        if window is None or window.play is None:
+        window = self._window
+        if window is None or window.closed:
             return
         self._widgets = {}
         menu = Gio.Menu()
@@ -224,7 +212,7 @@ class Options(Adw.Bin):
         limits: tuple[float, float],
         step: float = 1,
         describe: Callable[[float], str],
-        changed: Callable[[float], None],
+        changed: Callable[[float], object],
         wrap: bool = False,
     ) -> None:
         """Add a number with buttons to change it."""
@@ -240,7 +228,8 @@ class Options(Adw.Bin):
             update_policy=Gtk.SpinButtonUpdatePolicy.IF_VALID,
         )
         # Only for the buttons and arrow keys. They need a field that is editable.
-        number.get_delegate().set_can_target(False)
+        if isinstance(delegate := number.get_delegate(), Gtk.Widget):
+            delegate.set_can_target(False)
         keys = Gtk.EventControllerKey(propagation_phase=Gtk.PropagationPhase.CAPTURE)
         keys.connect("key-pressed", _is_typing)
         number.add_controller(keys)
@@ -254,10 +243,12 @@ class Options(Adw.Bin):
             return True
 
         number.connect("output", show)
+
         # The button itself also reports unchanged values, such as when it loses focus
-        number.get_adjustment().connect(
-            "value-changed", lambda adjustment: changed(adjustment.get_value())
-        )
+        def update(adjustment: Gtk.Adjustment) -> None:
+            changed(adjustment.get_value())
+
+        number.get_adjustment().connect("value-changed", update)
         number.update()
         row, item = Gio.Menu(), Gio.MenuItem()
         item.set_attribute_value("custom", GLib.Variant("s", name))

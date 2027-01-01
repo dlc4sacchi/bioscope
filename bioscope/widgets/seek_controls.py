@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Seeking: with the seek bar, by scrolling and by a number of seconds."""
 
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, cast
 
 from gi.repository import Gdk, Graphene, Gtk
 
@@ -150,10 +150,13 @@ class SeekControls:
         self._exact_source.remove()
         self._aim(target)
         self.show(target)
+
         # A superseded seek may never report back
-        self._give_up_source.add_timeout(
-            GIVE_UP_AFTER, lambda: self.held or self.reset()
-        )
+        def give_up() -> None:
+            if not self.held:
+                self.reset()
+
+        self._give_up_source.add_timeout(GIVE_UP_AFTER, give_up)
         self._window.play.seek(target)
 
     def seek_by(self, seconds: float, *, series: bool = False) -> None:
@@ -239,7 +242,7 @@ class SeekControls:
         kind = event.get_event_type()
         if (
             kind in {kinds.BUTTON_PRESS, kinds.BUTTON_RELEASE}
-            and event.get_button() != Gdk.BUTTON_PRIMARY
+            and cast(Gdk.ButtonEvent, event).get_button() != Gdk.BUTTON_PRIMARY
         ):
             return True
         if kind in {kinds.BUTTON_PRESS, kinds.TOUCH_BEGIN}:
@@ -294,7 +297,7 @@ class SeekControls:
             and state_settings.get_boolean("seek-previews")
             and (ratio := window.shape.ratio)
         ):
-            self.preview.load(window.play.props.uri, window.play.preview_options)
+            self.preview.load(window.play.uri, window.play.preview_options)
             self._preview_ratio = ratio
 
     def hide_preview(self) -> None:

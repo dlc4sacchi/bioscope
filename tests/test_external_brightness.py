@@ -8,12 +8,12 @@ import gi
 
 gi.require_version("Gtk", "4.0")
 
-import bioscope  # noqa: E402
+import bioscope
 
 bioscope.logger = mock.Mock()
 bioscope.state_settings = mock.Mock()
 
-from bioscope import external_brightness  # noqa: E402
+from bioscope import external_brightness
 
 DETECTED = """Invalid display
    I2C bus:          /dev/i2c-3
@@ -84,6 +84,39 @@ class ExternalBrightnessTest(unittest.TestCase):
         self.assertEqual(self.answer("")[:3], ("setvcp", "10", "64"))
         self.assertEqual(self.calls, [])
         self.assertEqual(self.brightness.level("DP-6"), 0.8)
+
+    def test_pending_writes_stay_on_their_monitor(self):
+        self.activate()
+        self.answer(DETECTED)
+        self.answer("VCP 10 C 40 80\n")
+        self.answer("VCP 10 C 25 100\n")
+        self.brightness.set_level("DP-6", 0.6)
+        self.brightness.set_level("HDMI-1", 0.8)
+        self.brightness.set_level("DP-6", 0.7)
+        self.assertEqual(self.brightness.level("HDMI-1"), 0.8)
+        writes = []
+        while self.calls:
+            command = self.answer("")
+            writes.append((command[-1], command[2]))
+        self.assertEqual(writes, [("18", "48"), ("7", "80"), ("18", "56")])
+
+    def test_slow_read_does_not_replace_a_completed_write(self):
+        self.read_monitors()
+        self.activate()
+        self.answer(DETECTED)
+        self.brightness.set_level("DP-6", 0.75)
+        written, _ = self.calls.pop()
+        written("")
+        self.answer("VCP 10 C 40 80\n")
+        self.assertEqual(self.brightness.level("DP-6"), 0.75)
+
+    def test_stale_read_cannot_restore_disabled_monitors(self):
+        self.activate()
+        self.answer(DETECTED)
+        self.enabled = False
+        self.activate()
+        self.answer("VCP 10 C 40 80\n")
+        self.assertIsNone(self.brightness.level("DP-6"))
 
     def test_unplugged_monitor_is_forgotten(self):
         self.read_monitors()

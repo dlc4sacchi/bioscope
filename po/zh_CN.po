@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-07-29 07:38+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
@@ -18,345 +18,1852 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Gtranslator 50.0\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "视频播放器"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "播放视频"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Movie;Film;Clip;Player;Bioscope;视频;电影;影片;片段;剪辑;播放器;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "新建窗口"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "轻松观看视频"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "沉浸式观看"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"无干扰播放您最爱的电影和视频文件。视频播放器提供了可以在您观看时淡出您视线的"
-"简易播放控制，具有全屏、播放速度调节、多个语言和字幕轨道以及截图等直观观看体"
-"验所需的一切功能。"
+"Bioscope "
+"的控件会自动隐藏，常用功能随手可得。将指针移到进度条上即可预览对应的画面和章节。您也可以将整个文件夹的剧集加入播放队列，或从上次停下的地方继续看电影。"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "GNOME 项目"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"您可以边做其他事边用小窗观看视频、同时显示两种语言的字幕，或粘贴视频链接来播放。如果画面太暗、方向不对或音画不同步，还可以直接调整，无需修改原文件。"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "播放视频的应用"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr "这是测试版。Bioscope 基于 GNOME 视频播放器 Showtime 独立开发。"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope 贡献者"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "用简洁、会自动隐藏的控件观看电影"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "跳转前先预览目标位置的画面和章节"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "将整个文件夹加入播放队列并调整顺序"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "同时显示两种语言的字幕"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "选择字幕外观"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "在小窗中继续观看"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr "播放本地视频和网络流媒体，在进度条上预览画面，并从上次停下的位置继续播放。首个版本还支持画中画和双字幕。"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "在时间轴末尾的位置显示什么"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "例如：视频的总计时长或剩余时间"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "播放控件显示模式"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "简单、中等或高级"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "如何处理看过的视频"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr "询问是否从上次的位置继续播放、始终继续播放或从头播放"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "将本地视频加入最近使用的文件"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "将文件夹中的其他视频加入播放队列"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "打开单个视频时"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "在截图中显示字幕"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "音量范围为 0 到 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "保持窗口与视频的宽高比一致"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "需要安装能让窗口保持指定宽高比的 GNOME 扩展"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "显示画中画按钮"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "在画中画模式下显示进度条"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "画中画模式下 16:9 视频的宽度"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "其他宽高比的视频占用相同面积"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "何时在视频上显示快进和快退按钮"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr "auto 在有播放队列时隐藏按钮，always 始终显示，never 始终隐藏"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "点击快进、快退按钮或按方向键时跳转的秒数"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "有播放队列时显示上一个和下一个按钮"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "提供跳过剧集片头和片尾的选项"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "在进度条上标记章节"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "在进度条上方显示预览画面"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "在视频上滚动以调整播放进度、音量和亮度"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "视频有字幕时自动启用"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "首选字幕语言"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "保留、覆盖或移除字幕内嵌的样式"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "字幕字体系列，留空则使用默认字体"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "字幕大小"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "字幕颜色"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "粗体字幕"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "斜体字幕"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "字幕字间距"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "字幕描边宽度"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "字幕描边颜色"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "字幕阴影距离"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "字幕阴影颜色，不透明度在前"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "在字幕后绘制深色背景框"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "字幕背景颜色，不透明度在前"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "正在播放视频时在新窗口中打开文件"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "恢复每个视频的裁剪、颜色和延迟设置"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "启动时打开上次会话中的视频"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "单击视频时不执行操作，或切换播放和暂停"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr "右键单击视频时显示菜单、切换播放和暂停或不执行操作"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "网络视频的最大高度，也可设为 screen 或 best"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "首选音频语言"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "减小安静片段和响亮片段之间的音量差异"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "使用 ddcutil 调整外接显示器亮度"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "使用显卡解码视频"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "播放视频"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "未知标题"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "第 {} 章"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "跳过前情提要"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "跳过片头"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "下一集"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "跳过片尾"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "lumingzh <lumingzh@qq.com>, 2024-2026"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "打开 URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "视频文件的链接，或含有视频的网页链接。"
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "取消"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "打开"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "截图已保存"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "在文件管理器中显示"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "无法保存截图"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "详情已复制"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "重试"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "打开其他视频…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "复制技术详情"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}”可能已损坏、丢失或格式不受支持。"
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "安装编解码器…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "如何获取编解码器"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr "“{}”需要 {} 编解码器。安装后请重新打开 Bioscope。"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "立即播放"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "加入播放队列"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "添加字幕"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "无法读取所选文件"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "此文件夹中没有视频"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "请先打开视频，再拖入字幕"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "单声道"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "立体声"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 环绕声"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 环绕声"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} 个声道"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "媒体信息"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "文件"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "名称"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "位置"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "时长"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "大小"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "封装格式"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "视频"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "分辨率"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "编码"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "帧率"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} 帧/秒"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "比特率"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "颜色"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "解码"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "硬件（{}）"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "软件"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "音频"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "声道"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "采样率"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_音频"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "字幕(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "章节(_C)"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "画面(_P)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "从此处开始循环(_L)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "循环到此处结束(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "停止循环(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "速度"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "重置对此视频的更改(_R)"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "延迟"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "无音频"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "添加音频文件(_F)…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "关闭(_O)"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "第二字幕(_E)"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "添加字幕文件(_F)…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "高度"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_样式…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "在进度条上标记(_M)"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "自动"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "关闭"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "填满"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "宽高比(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "裁剪(_C)"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "缩放"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "旋转"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "水平翻转"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "垂直倒转"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "翻转"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "亮度"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "对比度"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "饱和度"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "伽马值"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "色调"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "后退 {} 秒"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "前进 {} 秒"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "返回窗口"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "画中画"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "没有可用的音频输出"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "第 {} 个，共 {} 个"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "没有声音。不支持 {}。"
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "获取编解码器"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}”需要 {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "无法播放“{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "让窗口保持视频宽高比"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "除平铺、最大化或全屏时外，不显示黑边"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "需要 PiP Corner 扩展"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "外接显示器亮度"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "安装…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "需要 ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "使用 ddcutil 调整"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "无法访问显示器。请尝试重启计算机。"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "打开视频"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "在新窗口中打开文件"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "已有视频正在播放时"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "将整个文件夹加入队列"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "打开一个视频时将同一文件夹中的其他视频加入队列"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "看过的视频"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "询问"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "恢复"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "再次播放"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "已观看超过一分钟且尚未看完"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "记住对每个视频的更改"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "例如裁剪、颜色和字幕延迟"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "重新打开上次的视频"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "启动 Bioscope 时恢复播放队列"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "保留观看历史"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "窗口"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "首选语言，例如“zh, en”"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "均衡音量"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "提高轻声对白的音量，降低嘈杂场景的音量"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "硬件解码"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "如果画面显示异常，请关闭此选项"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "网络视频质量"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "匹配屏幕"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "最佳"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "画质越低，开始播放越快"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "截图包含字幕"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "鼠标和菜单"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "单击"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "不执行操作"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "播放或暂停"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "双击始终切换全屏"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "右键单击"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "显示选项"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "显示的选项"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "简单"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "中等"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "高级"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "在播放选项菜单中"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "在视频上滚动"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr "横向滚动可调整播放进度，纵向滚动可调整音量，在右半边纵向滚动则调整亮度"
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "按钮"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "快进和快退按钮"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "有播放队列时隐藏"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "始终显示"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "从不显示"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "上一个和下一个按钮"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "有播放队列时显示"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "跳过片头按钮"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "用于有章节标题的剧集"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "跳转"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "跳转步长"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "使用快进、快退按钮和方向键时跳转的秒数"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "进度条预览"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "显示指针所指位置的画面"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "在进度条上显示章节"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "在每一章的起点留出小间隙"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "位置"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr "GNOME 需要扩展才能让窗口保持置顶、在所有工作区显示或固定在角落"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "获取 PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "通过 PiP Corner 扩展与其他应用共享"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "上左"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "上右"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "下左"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "下右"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "常居顶端"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "在所有工作区显示"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "角落"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "与边缘的距离"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "画中画窗口"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "宽度"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "沿用上次设置的窗口大小"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "进度条"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "画中画按钮"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "位于普通窗口的角落"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "首选项"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "常规"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "播放"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "控件"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "画中画"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "字幕"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "已替换播放队列"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "已将“{}”加入播放队列"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "已将 {} 个视频加入播放队列"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "已移除“{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "已清空播放队列"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "撤消"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "播放队列"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "随机"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "加入播放队列…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "清空播放队列"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "重复播放当前视频"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "重复播放整个队列"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "关闭重复播放"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "接下来播放 {} 个视频"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} 小时 {} 分钟"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} 分钟"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "已移至第 {} 位"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "上移(_U)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "下移(_D)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_移除"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "更多选项"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "无法播放"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "正在播放"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "今天"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "昨天"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%B%-d日"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "观看历史"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "清除…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "暂无观看历史"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "您播放过的视频会显示在此处"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "从历史中移除"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "剩余 {} 分钟"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "清除观看历史？"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "视频文件会保留。"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "清除"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "已静音"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "相对于正常大小的百分比"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "重置"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "字体"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "阴影"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "阴影颜色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "重置外观"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "外观"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "描边"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "每个字符周围的边框"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "描边颜色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "背景"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "用背景框代替阴影"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "背景颜色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "粗体"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "斜体（Italic）"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "字间距"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "带有自定义样式的字幕"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "保留原样"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "使用我的字体和颜色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "移除原有格式，统一使用我的样式"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr "基于图像的字幕（如光盘字幕）始终保留原样"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "语言"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "有字幕时显示"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "字幕预览"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "字幕会这样显示"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "未确定，{} 个声道"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "未确定"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "无音频"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "无"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "未确定语言"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "添加字幕文件…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "字幕已关闭"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "第二字幕已关闭"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "无字幕"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "字幕 {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "无法读取该音频文件"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "无法读取该字幕文件"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "从 {} 开始循环"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "循环已关闭"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "字幕高度"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "填满"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "裁剪"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "翻转"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "音频延迟"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "字幕延迟"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "宽高比"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "缩放"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "旋转"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "亮度"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "对比度"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "饱和度"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "伽马值"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "色调"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "播放"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "暂停"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "详情已复制"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "打开文件夹"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "复制技术详情"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "重试"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "无可用于该媒体类型的插件"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "无法安装需要的插件"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "正在安装…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "播放该视频需要“{}”解码器"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "安装插件"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "无法找到播放该视频需要的“{}”解码器"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "仍然尝试"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "lumingzh <lumingzh@qq.com>, 2024-2026"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "已获取截图"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "在文件管理器中显示"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "语言(_L)"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "字幕(_S)"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "重复(_R)"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "旋转"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "播放速度"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "向左旋转"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "向右旋转"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "播放选项"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "常规"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "显示快捷键"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "打开视频"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "视频选项"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "截图"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "新建窗口"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "关闭窗口"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "退出"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "音量"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "增大音量"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "减小音量"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "静音/取消静音"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "视图"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "切换全屏"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "退出全屏"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "播放"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "播放/暂停"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "快退 10 秒"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "后退"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "快进 10 秒"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "前进"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "调整音量"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "降低播放速度"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "提高播放速度"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "上一帧"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "下一帧"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "循环播放片段"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "跳过片头或片尾"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "上一个章节"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "下一个章节"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "显示播放队列"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "上一个视频"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "下一个视频"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "撤销上次播放队列更改"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "向上或向下移动视频"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "移除视频"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "音频和字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "下一条音轨"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "上一条音轨"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "显示或隐藏字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "提前显示字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "延后显示字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "下一条字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "上一条字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "切换到下一条第二字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "画面"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "放大"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "缩小"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "重置缩放"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "降低对比度"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "提高对比度"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "调暗"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "调亮"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "降低伽马值"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "提高伽马值"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "降低饱和度"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "提高饱和度"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "静音"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "新建窗口(_N)"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "打开(_O)…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "在文件管理器中显示(_F)"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_打开文件夹…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "打开 _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_观看历史"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "加入播放队列(_Q)…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "在文件管理器中显示(_L)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_媒体信息"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "画中画(_P)"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "截图(_S)"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "键盘快捷键(_K)"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "关于视频播放器(_A)"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_首选项"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "拖放视频以播放"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "关于 Bioscope(_A)"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "主菜单"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "观看视频"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "拖放视频到这里"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "打开…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "无法播放视频"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "缺少插件"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "缺少编解码器"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "切换总计时长/剩余时长"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "恢复"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "添加音频文件"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "再次播放"
+#~ msgid "Video Player"
+#~ msgstr "视频播放器"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "视频"
+#~ msgid "Watch without distraction"
+#~ msgstr "沉浸式观看"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "字幕"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "无干扰播放您最爱的电影和视频文件。视频播放器提供了可以在您观看时淡出您视线的简易播放控制，具有全屏、播放速度调节、多个语言和字幕轨道以及截图等直观观看体验所需的一切功能。"
 
-#~ msgid "File"
-#~ msgstr "文件"
+#~ msgid "The GNOME Project"
+#~ msgstr "GNOME 项目"
 
-#~ msgid "Window"
-#~ msgstr "窗口"
+#~ msgid "The app playing a video"
+#~ msgstr "播放视频的应用"
+
+#~ msgid "Undetermined"
+#~ msgstr "未确定"
+
+#~ msgid "None"
+#~ msgstr "无"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "添加字幕文件…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "无可用于该媒体类型的插件"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "无法安装需要的插件"
+
+#~ msgid "Installing…"
+#~ msgstr "正在安装…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "播放该视频需要“{}”解码器"
+
+#~ msgid "Install Plugin"
+#~ msgstr "安装插件"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "无法找到播放该视频需要的“{}”解码器"
+
+#~ msgid "Try Anyway"
+#~ msgstr "仍然尝试"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "已获取截图"
+
+#~ msgid "_Language"
+#~ msgstr "语言(_L)"
+
+#~ msgid "_Repeat"
+#~ msgstr "重复(_R)"
+
+#~ msgid "Playback Speed"
+#~ msgstr "播放速度"
+
+#~ msgid "Rotate Left"
+#~ msgstr "向左旋转"
+
+#~ msgid "Rotate Right"
+#~ msgstr "向右旋转"
+
+#~ msgid "Video Options"
+#~ msgstr "视频选项"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "快退 10 秒"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "快进 10 秒"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "调整音量"
+
+#~ msgid "Show in _Files"
+#~ msgstr "在文件管理器中显示(_F)"
+
+#~ msgid "_About Video Player"
+#~ msgstr "关于视频播放器(_A)"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "拖放视频以播放"
+
+#~ msgid "Watch Videos"
+#~ msgstr "观看视频"
+
+#~ msgid "Open…"
+#~ msgstr "打开…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "缺少插件"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "键盘快捷键"
 
 #~ msgid "Help"
 #~ msgstr "帮助"
-
-#~ msgid "Bioscope"
-#~ msgstr "Bioscope"
-
-#~ msgid "_About Bioscope"
-#~ msgstr "关于 Bioscope(_A)"

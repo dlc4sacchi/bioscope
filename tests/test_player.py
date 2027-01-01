@@ -13,6 +13,7 @@ from unittest.mock import Mock, patch
 
 import gi
 from mpv import MpvEventID
+from sample import make_video
 
 gi.require_version("Gtk", "4.0")
 gi.require_version("Gdk", "4.0")
@@ -59,33 +60,7 @@ class PlayerTest(unittest.TestCase):
         self.video = Path(directory.name, "sample.mp4")
 
     def make_video(self, source="testsrc2=size=160x90:rate=24:duration=2"):
-        metadata = self.video.with_suffix(".txt")
-        metadata.write_text(
-            ";FFMETADATA1\ntitle=Sample\n[CHAPTER]\nTIMEBASE=1/1000\n"
-            "START=0\nEND=2000\ntitle=First\n"
-        )
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-loglevel",
-                "error",
-                "-f",
-                "lavfi",
-                "-i",
-                source,
-                "-i",
-                str(metadata),
-                "-map_metadata",
-                "1",
-                "-threads",
-                "2",
-                "-c:v",
-                "mpeg4",
-                "-y",
-                str(self.video),
-            ],
-            check=True,
-        )
+        make_video(self.video, source)
 
     def player(self, cls):
         player = cls()
@@ -171,7 +146,7 @@ class PlayerTest(unittest.TestCase):
         log("vd", "Error while decoding frame!\n")
         log("ffmpeg", text.format("h264"))
         log("vd", text.format("hevc"))
-        log("ad", text.format("dts"))
+        log("ad", text.format("dts").encode() + b"\xff")
         self.wait(lambda: missing.call_count == 2)
         self.assertEqual(
             [call.args[1:] for call in missing.call_args_list],

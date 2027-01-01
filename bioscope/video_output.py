@@ -2,17 +2,16 @@
 """Drawing video into GTK, and showing frames while the position keeps changing."""
 
 import ctypes
-import locale
-import os
 import re
 import time
-from typing import Any
+from typing import Any, Protocol, cast
 
 import mpv
 from gi.repository import Gdk, GLib, Gtk
-from mpv import MpvEventEndFile, MpvEventID
+from mpv import MpvEventEndFile, MpvEventID, MpvEventLogMessage
 
 from bioscope import logger
+from bioscope.mpv_config import new_player
 from bioscope.util.source import SourceId
 from bioscope.utils import media_uri
 
@@ -28,66 +27,10 @@ SCRUB_TIMEOUT = 1000
 MPV_ERRORS = (AttributeError, RuntimeError, SystemError, TypeError, ValueError)
 
 
-def _new_player(*, still_frames: bool) -> mpv.MPV:
-    # libmpv requires a decimal point even in locales that use a comma.
-    locale.setlocale(locale.LC_NUMERIC, "C")
-    if still_frames:
-        # Only decode keyframes, with a small buffer and no sound or subtitles.
-        options = {
-            "pause": True,
-            "aid": "no",
-            "sid": "no",
-            "ao": "null",
-            "ytdl": False,
-            "scale": "bilinear",
-            "cscale": "bilinear",
-            "dscale": "bilinear",
-            "sws-scaler": "fast-bilinear",
-            "panscan": 1,
-            "hr-seek": "no",
-            "vd-lavc-threads": 2,
-            "vd-lavc-fast": True,
-            "vd-lavc-skiploopfilter": "all",
-            "vd-lavc-software-fallback": 1,
-            "demuxer-readahead-secs": 0,
-            "demuxer-max-bytes": "128KiB",
-            "dither": False,
-            "linear-downscaling": False,
-            "sigmoid-upscaling": False,
-            "hdr-compute-peak": False,
-        }
-    else:
-        options = {
-            "vd-lavc-threads": 8,
-            "demuxer-max-bytes": "64MiB",
-            "demuxer-max-back-bytes": "32MiB",
-            "sub-auto": "fuzzy",
-            "audio-file-auto": "fuzzy",
-            "sub-file-paths": "sub:subs:subtitles:Subs:Subtitles",
-        }
-    return mpv.MPV(
-        vo="libmpv",
-        gpu_context="wayland" if os.environ.get("WAYLAND_DISPLAY") else "x11egl",
-        hwdec="auto-safe",
-        network_timeout=20,
-        keep_open=True,
-        video_timing_offset=0,
-        audio_client_name="Bioscope",
-        audio_fallback_to_null=True,
-        title="${media-title}",
-        msg_level="all=error",
-        # Disable the scripts and shortcuts for mpv's own window.
-        load_scripts=False,
-        load_console=False,
-        load_stats_overlay=False,
-        load_auto_profiles="no",
-        load_select=False,
-        load_positioning=False,
-        load_commands=False,
-        load_context_menu=False,
-        input_builtin_bindings=False,
-        **options,
-    )
+class _NativeDisplay(Protocol):
+    """PyGObject attaches the wrapped GObject pointer as a CPython capsule."""
+
+    __gpointer__: object
 
 
 class VideoOutput:
@@ -96,7 +39,7 @@ class VideoOutput:
     def __init__(self, *, still_frames: bool = False, **kwargs: Any) -> None:
         super().__init__(**kwargs)
         self._closed = False
-        self._mpv = _new_player(still_frames=still_frames)
+        self._mpv = new_player(still_frames=still_frames)
         self._pending_loads = 0
         self._active = False
         self._playlist_remaining = 0
@@ -146,11 +89,18 @@ class VideoOutput:
         # The event belongs to mpv's thread and expires when the callback returns.
         kind = event.event_id.value
         if kind == MpvEventID.END_FILE:
-            end = event.data
+            end = cast(MpvEventEndFile | None, event.data)
+            if end is None:
+                return
             GLib.idle_add(self._end_file, end.reason, end.playlist_insert_num_entries)
         elif kind == MpvEventID.LOG_MESSAGE:
-            message = event.data
-            if message.prefix in ("vd", "ad") and (match := NO_DECODER.search(message.text)):
+            message = cast(MpvEventLogMessage | None, event.data)
+            if message is None:
+                return
+            text = message.text
+            if isinstance(text, bytes):
+                text = text.decode(errors="replace")
+            if message.prefix in ("vd", "ad") and (match := NO_DECODER.search(text)):
                 GLib.idle_add(self._missing_codec, match[1], message.prefix == "vd")
         elif kind in (
             MpvEventID.START_FILE,
@@ -226,7 +176,8 @@ class VideoOutput:
     def get_option(self, name: str) -> str | None:
         """Read a property in mpv's raw string format, including flags and lists."""
         try:
-            return self._mpv.expand_text("${=" + name + "}") or None
+            value = self._mpv.expand_text("${=" + name + "}")
+            return value if isinstance(value, str) and value else None
         except MPV_ERRORS:
             return None
 
@@ -331,7 +282,7 @@ class VideoOutput:
         self._render_width = area.get_width() * scale
         self._render_height = area.get_height() * scale
 
-    def _on_resize(self, area: Gtk.GLArea, width: int, height: int) -> None:
+    def _on_resize(self, _area: Gtk.GLArea, width: int, height: int) -> None:
         self._render_width, self._render_height = width, height
         # GLArea can resize during a snapshot. Queue another draw once the new
         # framebuffer is in place, even when paused and mpv sends no new frame.
@@ -353,7 +304,8 @@ class VideoOutput:
                 ctypes.py_object,
                 ctypes.c_void_p,
             )
-            pointer = ctypes.pythonapi.PyCapsule_GetPointer(display.__gpointer__, None)
+            capsule = cast(_NativeDisplay, display).__gpointer__
+            pointer = ctypes.pythonapi.PyCapsule_GetPointer(capsule, None)
             gtk = ctypes.CDLL("libgtk-4.so.1")
             display_name = display.__class__.__name__
             if display_name.endswith("WaylandDisplay"):
@@ -392,7 +344,7 @@ class VideoOutput:
         self._get_integer = ctypes.CDLL("libGL.so.1").glGetIntegerv
         self._get_integer.restype = None
         try:
-            self._renderer = mpv.MpvRenderContext(
+            renderer = mpv.MpvRenderContext(
                 self._mpv,
                 "opengl",
                 opengl_init_params={"get_proc_address": self._get_proc},
@@ -401,7 +353,8 @@ class VideoOutput:
         except MPV_ERRORS:
             logger.exception("Could not create libmpv OpenGL renderer")
             return
-        self._renderer.update_cb = lambda: GLib.idle_add(
+        self._renderer = renderer
+        renderer.update_cb = lambda: GLib.idle_add(
             self._queue_render, priority=GLib.PRIORITY_HIGH_IDLE
         )
         self._render_context = context

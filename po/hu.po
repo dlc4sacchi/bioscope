@@ -4,11 +4,13 @@
 #
 # Balázs Meskó <mesko.balazs at fsf dot hu>, 2025.
 # Balázs Úr <ur.balazs at fsf dot hu>, 2024, 2025, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-09-01 22:41+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
@@ -19,330 +21,1898 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Videólejátszó"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Videók lejátszása"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Videó;Mozi;Film;Klip;Lejátszó;Műsoridő;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Új ablak"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Könnyűen megnézni a videókat"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Nézzen videókat zavartalanul"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Játssza le kedvenc filmjeit és videofájljait gond nélkül. A Videólejátszó "
-"egyszerű lejátszásvezérlőkkel rendelkezik, amelyek videónézés közben "
-"elhalványulnak és eltűnnek az útból, teljes képernyő, állítható lejátszási "
-"sebesség, több nyelvi és feliratozási sáv, valamint képernyőképek – minden, "
-"amire szüksége van az egyszerű videónézési élményhez."
+"Bioscope — A visszajátszás vezérlője automatikusan elrejtőzik, amikor egy "
+"videót nézel. A mutatót az előrehaladási sávra mozgasd a videó kerete és "
+"fejezet előzetes megjelenítéséhez. Adj egy teljes epizód mappát a "
+"lejátszólistához és nézd tovább a filmet, ahonnan megálltál."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "A GNOME projekt"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Egy kis ablakban nézhetsz egy videót, miközben dolgozol. A feliratokat "
+"egyszerre két nyelven jelenítjük meg, vagy a videóhoz csatoljuk. A "
+"fényességet, a forgást és a szinkronizációt az eredeti fájl megváltoztatása "
+"nélkül beállíthatjuk."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Az alkalmazás egy videó lejátszása közben"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Ez egy béta verzió. Ez az alkalmazás önállóan fejlesztett, és a "
+"GNOME videojátékon alapul a Showtime."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "A Bioscope közreműködői"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr ""
+"Nézz egy filmet egyszerű vezérlésekkel, amelyek automatikusan eltűnnek"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr ""
+"A videó kerete és fejezet előzetes megjelenítése, mielőtt új pozícióba "
+"ugrálsz"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr ""
+"Adjon egy egész mappát a lejátszólistához és változtassa a videók sorrendjét"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "A feliratokat két nyelven jelenítjük meg egyszerre"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Válassza ki a feliratokat"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Folytassa a videót egy kis ablakban"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Játsszon helyi videókat és online streameket. Előzetes keretek a haladási "
+"sávon, és folytatja a lejátszást az utolsó pozícióból. Az első verzió is "
+"támogatja a kép-a-kép módot és két feliratot."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Mit kell megjeleníteni a befejező időbélyeg pozíciójában"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "Például a videó teljes időtartama vagy a hátralévő idő mennyisége"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Látványos visszhangzási vezérlés"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Egyszerű, Közepes, Speciális"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Hogyan lehet megnyitni a már nézett videókat"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Kérdezze meg, hogy folytatja-e a lejátszást, mindig folytatja, vagy kezdje "
+"el a kezdetről"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "A helyi videókat adja hozzá a friss fájlok listájához"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Adja a más videókat a mappába a lejátszólistára"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Ha egy videót nyitnak"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Mutasd meg a feliratokat a képernyőfelvételekben"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Tömeg 0-tól 1-ig"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Tartsa meg a videó ablak méretát"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"A GNOME kiterjesztés szükséges az ablak megjelenési arányának fenntartásához"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Mutasd meg a képben-kép gombot"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Az előrelépési pálcát a kép-kép módban kell megjeleníteni"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "A 16:9-es videó szélessége a képen-a-képen üzemmódban"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "A különböző arányú videók ugyanazon a területet foglalják el"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Mikor kell megjeleníteni a gombokat, hogy előre vagy hátrébb ugorjon"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Elrejtse a gombokat, ha van egy lejátszólistája, mindig mutassa őket vagy "
+"mindig elrejtse őket"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "A gombok és a nyílkulcsok használatával kihagyott másodpercek száma"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr ""
+"Az előző és a következő gombok megjelenítése, ha van egy lejátszási listája"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Kívánjon, hogy kihagyja az előadást és a befejező részt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Jelölje a fejezeteket a haladási sávon"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Az előrelépési sáv felett megjelenítsen a videókereteket"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Forgatja át a videót, hogy megváltoztassa a lejátszás helyzetét, hangsúlyt "
+"és fényességét"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "A feliratokat engedélyezze, ha rendelkezésre áll"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "A preferált feliratolási nyelvek"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Tartsa, felülírja vagy távolítsa el az eredeti feliratformátumot"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "A feliratokat hagyjuk üresen, hogy a default fontot használhassuk"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "A felirat mérete"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "A feliratok színje"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Feliratok — Félkövér"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Feliratok — Dőlt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "A betűk közötti távolság a feliratokban"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "A feliratok fontossága"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "A feliratokat tartalmazó szöveg színe"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "A szubtitulák mögött a árnyék távolsága"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "A feliratok árnyék színe, kezdve a tisztasággal"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Rajzolj egy sötét dobozt a feliratok mögé"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "A feliratok háttérszínje, a tisztaságtól kezdve"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Nyissa meg a fájlt egy új ablakban, amikor egy videót játszanak"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Visszaállítsa az egyes videók képezési, színes és szinkronizációs "
+"beállításait"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr ""
+"Nyisd ki a videókat az előző ülésből, amikor az alkalmazás megkezdődik"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Ha a videóra kattintunk, nem történik semmi, vagy megáll és folytatódik a "
+"lejátszás"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"A jobb kattintással a videó megnyitja a menüt, leállítja a lejátszást vagy "
+"semmit sem tesz"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Az online videók maximális magassága, a képernyő felbontása vagy a legjobb "
+"minőség"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "A kedvenc hangnyelv"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Csökkentse a hangkülönbséget a csendes és hangos jelenetek között"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "A külső monitorok fényességét ddcutil segítségével kell módosítani"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Használd a grafikon kártyát a videó dekódításához"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Egy videó lejátszása"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Ismeretlen cím"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Fejezet {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Összefoglaló kihagyása"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Főcím kihagyása"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Következő epizód"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Stáblista kihagyása"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Úr Balázs <ur.balazs at fsf dot hu>, 2024, 2026."
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL megnyitása"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Egy link egy videófájlhoz vagy egy videót tartalmazó weboldalhoz."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Mégse"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Megnyitás"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Megtartott képernyőfelvétel"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Megjelenítés a Fájlokban"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Nem menthetjük meg a képernyőképet"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Részletek másolva"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Újrapróbálkozás"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Nyisd ki egy másik videót…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Műszaki részletek másolása"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — A fájl károsodhat, hiányolhat vagy nem támogatott formátumban lehet."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Video-kodékok telepítése…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Hogyan telepítsük a kódexeket"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Szükséges kódex: {}. Nyisd újra az alkalmazást a codec telepítés után"
+" (Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Kezdjük a lejátszást"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Hozzáadás a lejátszási sorhoz"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Felirat hozzáadása"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "A kiválasztott fájlokat nem lehet olvasni"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Ez a mappában nincsenek videók"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Először nyisd ki a videót, aztán húzd be a feliratokat"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Mono"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Sztereó"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Térhatású"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Térhatású"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} csatornák"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Médiainformációk"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "FÁJL"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Név"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Hely"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Időtartam"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Méret"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Konténer"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Videó"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Felbontás"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Kodek"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Képkockasebesség"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitsebesség"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Szín"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Dekódolás"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Hardver ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Szoftver"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Hang"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Csatornák"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Mintavételezési gyakoriság"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Hang"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Feliratok"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Fejezetek"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "Ké_p"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "Ismét_lés innen"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "Ismét_lés eddig"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "Ismét_lés leállítása"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Sebesség"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Visszaállítsa az összes változást a videó_ra"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Késleltetés"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Nincs hang"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Adjon egy hang_fájlot…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Ki"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "Második f_elirat"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_Feliratfájl hozzáadása…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Magasság"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Stílus…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_Jelölje a haladási sávon"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Automatikus"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Ki"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Kitöltés"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_Képarány"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Levágás"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Nagyítás"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Forgatás"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Vízszintes megfordítás"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Függőleges megfordítás"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Tükrözés"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Fényerő"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Kontraszt"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Telítettség"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Árnyalat"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Vissza {} mp"
+msgstr[1] "Vissza {} mp"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Előre {} mp"
+msgstr[1] "Előre {} mp"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Visszatér a fő ablakra"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Kép a képben"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Nincs hangkibocsátás"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Nincs hang, nem támogatott hangformat ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Vedd a videokódeket!"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Szükséges kódex: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "A videót nem lehet játszani “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Tartsa az ablakot ugyanazon arányban, mint a videó"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Fekete sávok, kivéve, ha az ablak csillogott, maximalizált vagy teljes "
+"képernyő módban van"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Szükséges meghosszabbítás PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "A külső monitorok fényessége"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Telepítés…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "A szükséges szoftver ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Beállítás a ddcutil segítségével"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr ""
+"Nem lehet hozzáférni a monitorhoz, próbáld újraindítani a számítógépet."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Nyitási videók"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Nyissa meg a fájlokat az új ablakokban"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Ha már egy videót játszanak"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "A teljes mappa hozzáadása a lejátszási sorhoz"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr ""
+"Egy videó megnyitása a többi videót is hozzáadja ugyanabban a mappában"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Előző videók"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Kérdezzen"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Folytatás"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Újrakezdés"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Ha több mint egy percet nézett, de nem fejezte be a videót"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Emlékezz minden videó beállításaira"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Például a képek vágása, a színek és a feliratok késedelme"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Nyisd újra az utolsó videókat"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Visszaállítsa a lejátszási listát, amikor az alkalmazás megkezdődik"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Takarítsa meg a videó lejátszás történelmét"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Ablak"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "A preferált nyelvek (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Hangerő kiegyenlítése"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr ""
+"Növeljük a csendes beszéd hangsúlyt és csökkentsük a hangsúlyos jeleneteket"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Hardveres dekódolás"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Hagyja le ezt a lehetőséget, ha a videó vizuális hibás"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Online videok minősége"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "A képernyő felbontása"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Legjobb"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Az alacsonyabb minőségű videók gyorsabban játszanak"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "A képernyőfelvételekben feliratokat kell feltüntetni"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Egér és menü"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Kattintás"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Ne tegyen semmit"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Játssz vagy állj le"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Dupla kattintás a teljes képernyőre való áttéréshez"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Jobb egér kattintása"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Megjelenítési kapcsolók"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Látható lehetőségek"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Egyszerű"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Közepes"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Speciális"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "A lejátszási lehetőségek menüjében"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Átfordítsd a videót"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Átcsúfoljon vízszintesen, hogy megváltoztassa a lejátszási pozíciót. "
+"Forogjon függőlegesen a hangerő, vagy a fényesség a videó jobb felén."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Gombok"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Előre és hátrébb gombok"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Elrejteni, ha van lejátszási listája"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Mindig mutasd meg"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Soha ne mutasd meg"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Előző és következő gombok"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "A lejátszási listán megjelenik"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Az előadást kihagyó gomb"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "A fejezet címekkel rendelkező epizódok esetében"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "A visszajátszási pozíció megváltoztatása"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Időközönség"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "A gombok vagy nyílkulcsok használatával kihagyott másodpercek"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Előzetes áttekintések a progresszónál"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Az egérjelző alatt mutassa a videókeretet"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "A progresszónál található fejezetek"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Minden fejezet kezdetén egy kis szakadék"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Elhelyezés"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"A GNOME-nak bővítésre van szüksége, hogy az ablakokat a tetején tartsák, "
+"minden munkahelyen vagy egy sarokban"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "A bővítés telepítése PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "A kiterjesztés útján más alkalmazásokkal megosztott PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Bal fentre"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Fent – jobb oldal"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Bal alulra"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Alul – jobb oldal"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Mindig felül"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "Minden munkahelyre"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "A képernyő sarka"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Távolság a széltől"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "A kép-a-kép ablak"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Szélesség"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Használd az utolsó ablakméretet"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Folyamatjelző"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "A kép-kép gomb"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "A fő ablak sarkán"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Beállítások"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Általános"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Lejátszás"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Vezérlők"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Feliratok"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "A lejátszási listát kicserélték"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — A lejátszási listára"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Videók a lejátszási listába ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Eltávolítva “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "A lejátszási listát tisztították"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Visszavonás"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Lejátszási sor"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Véletlen sorrend"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Hozzáadás a lejátszási sorhoz…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Lejátszási sor törlése"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "A videó ismétlése"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "A teljes sor ismétlése"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Nincs ismétlés"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Következő ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} ó {} perc"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} perc"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "A {}-as pozícióra"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Mozgatás felfelé"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Mozgatás lefelé"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Eltávolítás"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "További beállítások"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "A visszhangolás nem sikerült"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Most játszott"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Ma"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Tegnap"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%B %-d."
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Lejátszási előzmények"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Törlés…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Nincs visszajátszási történelem"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "A lejátszott videók itt fognak megjelenni"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "A történelemből eltávolítva"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} perc maradt"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Nyilvánvaló visszajátszási történelem?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "A videófájlokat nem töröljük."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Törlés"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Némítva"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Az eredeti méret százalékában"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Visszaállítás"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Betűkészlet"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Árnyék"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Árnyék színe"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Megjelenés visszaállítása"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Megjelenés"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Körvonal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "A határ minden betű körül"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Körvonal színe"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Háttér"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "A árnyék helyett egy doboz"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Háttérszín"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Félkövér"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Dőlt"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Szövegek közötti távolság"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "A saját formátumú feliratok"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Tartsd meg az eredeti formátumot"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Használd a fontomat és a színemet"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Vedd el az összes formátumot és alkalmazd a saját stílusomat"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"A képeken alapuló feliratok, mint például a DVD-k, mindig megtartják az "
+"eredeti megjelenésüket"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Nyelv"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Feliratok megjelenítése, ha elérhetők"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "A felirat előzetes"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Így néz ki a felirat"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Meghatározatlan, {} csatorna"
 msgstr[1] "Meghatározatlan, {} csatorna"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Meghatározatlan"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Nincs hang"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Nincs"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Meghatározatlan nyelv"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "Feliratfájl hozzáadása…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Feliratok — Ki"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Második felirat — Ki"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Nincs felirat"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Feliratok {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Ezt a hangfájlot nem lehet olvasni"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "A feliratokat nem lehet olvasni"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Ismétlés innen: {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Nincs ismétlés"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "a feliratok magassága"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "kitöltés"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "levágás"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "tükrözés"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "hang késleltetése"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "felirat késleltetése"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "képarány"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "nagyítás"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "forgatás"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "fényerő"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "kontraszt"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "telítettség"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "árnyalat"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Lejátszás"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Szüneteltetés"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "Részletek másolva"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Mappa megnyitása"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "Műszaki részletek másolása"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Újrapróbálkozás"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "Nem érhető el bővítmény ehhez a médiatípushoz"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "Nem lehet telepíteni a szükséges bővítményt"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Telepítés…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "A(z) „{}” kodekek szükségesek a videó lejátszásához"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "Bővítmény telepítése"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "A videó lejátszásához szükséges „{}” kodekek nem találhatók"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "Próbálkozás mindenképp"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "Úr Balázs <ur.balazs at fsf dot hu>, 2024, 2026."
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Képernyőkép rögzítve"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Megjelenítés a Fájlokban"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Nyelv"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Feliratok"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Ismétlés"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Forgatás"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Lejátszási sebesség"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Forgatás balra"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Forgatás jobbra"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Lejátszási lehetőségek"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Általános"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Gyorsbillentyűk megjelenítése"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Videó megnyitása"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Videóbeállítások"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Képernyőkép készítése"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Új ablak"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Ablak bezárása"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Kilépés"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Hangerő"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Hangerő növelése"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Hangerő csökkentése"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Némítás vagy visszahangosítás"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Nézet"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Teljes képernyő be- és kikapcsolása"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Kilépés a teljes képernyőből"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Lejátszás"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Lejátszás vagy szüneteltetés"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "Ugrás vissza 10 másodpercet"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Vissza"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "Ugrás előre 10 másodpercet"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Tekerés előre"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Hangerő beállítása"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Csökkentse a visszajátszási sebességet"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "A lejátszási sebesség növelése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Előző videókeret"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Következő képkocka"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Részlet ismétlése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Főcím kihagyása / Stáblista kihagyása"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Előző fejezet"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Következő fejezet"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Lejátszási sor megjelenítése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Előző videó"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Következő videó"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "A lejátszólistában történt utolsó módosítást töröljük"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "A videót fel- vagy le kell mozgatni"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Vedd el a videót"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Hang és feliratok"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Következő hangsáv"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Előző hangsáv"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "A feliratok megjelenítése vagy elrejtése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Előző feliratok"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "A feliratokat később mutassa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Következő felirat"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Előző felirat"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Második felirat váltása"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Kép"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Nagyítás"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Kicsinyítés"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Nagyítás visszaállítása"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "A kontraszt csökkentése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "A kontraszt növelése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Csökkentő fény"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Fejleszteni a fényességet"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Gamma csökkentés"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Gamma növelése"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Csökkentse a színteljesítést"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "A színteljesítés növelése"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Némítás"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "Ú_j ablak"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Megnyitás…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Megjelenítés a _Fájlokban"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Mappa megnyitása…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL megnyitása…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Lejátszási előzmények"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Hozzáadás a lejátszási sorhoz…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Megje_lenítés a Fájlokban"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Médiainformációk"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "Ké_p a képben"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "_Képernyőkép készítése"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Gyorsbillenytűk"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "A Videólejátszó _névjegye"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Beállítások"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Ejtsen ide videót a lejátszáshoz"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_Névjegy Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Főmenü"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Videók megtekintése"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Fogjon meg és ejtsen videókat ide"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Megnyitás…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Nem lehet lejátszani a videót"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Hiányzó bővítmény"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Hiányzó kodek"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Időtartam vagy hátralévő idő átváltása"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Folytatás"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Adjon egy hangfájlot"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Újrakezdés"
+#~ msgid "Video Player"
+#~ msgstr "Videólejátszó"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Videó"
+#~ msgid "Watch without distraction"
+#~ msgstr "Nézzen videókat zavartalanul"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "Feliratok"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Játssza le kedvenc filmjeit és videofájljait gond nélkül. A Videólejátszó "
+#~ "egyszerű lejátszásvezérlőkkel rendelkezik, amelyek videónézés közben "
+#~ "elhalványulnak és eltűnnek az útból, teljes képernyő, állítható lejátszási "
+#~ "sebesség, több nyelvi és feliratozási sáv, valamint képernyőképek – minden, "
+#~ "amire szüksége van az egyszerű videónézési élményhez."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "A GNOME projekt"
+
+#~ msgid "The app playing a video"
+#~ msgstr "Az alkalmazás egy videó lejátszása közben"
+
+#~ msgid "Undetermined"
+#~ msgstr "Meghatározatlan"
+
+#~ msgid "None"
+#~ msgstr "Nincs"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Feliratfájl hozzáadása…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Nem érhető el bővítmény ehhez a médiatípushoz"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Nem lehet telepíteni a szükséges bővítményt"
+
+#~ msgid "Installing…"
+#~ msgstr "Telepítés…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "A(z) „{}” kodekek szükségesek a videó lejátszásához"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Bővítmény telepítése"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "A videó lejátszásához szükséges „{}” kodekek nem találhatók"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Próbálkozás mindenképp"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Képernyőkép rögzítve"
+
+#~ msgid "_Language"
+#~ msgstr "_Nyelv"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Ismétlés"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Lejátszási sebesség"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Forgatás balra"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Forgatás jobbra"
+
+#~ msgid "Video Options"
+#~ msgstr "Videóbeállítások"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Ugrás vissza 10 másodpercet"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Ugrás előre 10 másodpercet"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Hangerő beállítása"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Megjelenítés a _Fájlokban"
+
+#~ msgid "_About Video Player"
+#~ msgstr "A Videólejátszó _névjegye"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Ejtsen ide videót a lejátszáshoz"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Videók megtekintése"
+
+#~ msgid "Open…"
+#~ msgstr "Megnyitás…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Hiányzó bővítmény"

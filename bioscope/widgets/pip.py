@@ -8,7 +8,7 @@ those the window closes and opens again instead of shrinking in place.
 
 from collections.abc import Callable
 from math import sqrt
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 from gi.repository import Gio, GLib
 
@@ -16,6 +16,8 @@ from bioscope import logger, state_settings
 from bioscope.util.source import SourceId
 
 from .window_shape import Size, fit_size
+
+type ExtensionInfo = dict[str, Any]
 
 if TYPE_CHECKING:
     from bioscope.widgets.window import Window
@@ -54,7 +56,7 @@ class PictureInPicture:
         self._reopens = False
         find_extension(self._found_extension)
 
-    def _found_extension(self, info: dict | None) -> None:
+    def _found_extension(self, info: ExtensionInfo | None) -> None:
         self._reopens = info is not None and not info.get(FOLLOWS_TITLE)
 
     @property
@@ -121,7 +123,7 @@ class PictureInPicture:
     def _change(self) -> None:
         window = self._window
         self._transition.remove()
-        window._fullscreen_restore_source.remove()
+        window.shape.cancel_fullscreen_restore()
         window.shape.cancel_resize()
         window.close_popups()
         change = self._close if self._reopens else self._show
@@ -157,7 +159,7 @@ class PictureInPicture:
             self._transition.add_timeout(RESTORING_TIME, window.maximize)
 
 
-def find_extension(found: Callable[[dict | None], None]) -> None:
+def find_extension(found: Callable[[ExtensionInfo | None], None]) -> None:
     """Look for an extension that places picture-in-picture windows."""
     try:
         bus = Gio.bus_get_sync(Gio.BusType.SESSION)
@@ -196,7 +198,7 @@ def find_extension(found: Callable[[dict | None], None]) -> None:
     look()
 
 
-def extension_settings(info: dict) -> Gio.Settings | None:
+def extension_settings(info: ExtensionInfo) -> Gio.Settings | None:
     """Get the settings of an extension."""
     try:
         source = Gio.SettingsSchemaSource.new_from_directory(

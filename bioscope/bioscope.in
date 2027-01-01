@@ -21,11 +21,14 @@ signal.signal(signal.SIGINT, signal.SIG_DFL)
 os.environ.setdefault("GSK_RENDERER", "gl")
 
 if system() == "Linux":
+    # GTK, gettext.ngettext and the installed _ function use separate bindings.
     locale.bindtextdomain("@BIN_NAME@", localedir)
     locale.textdomain("@BIN_NAME@")
+    gettext.bindtextdomain("@BIN_NAME@", localedir)
     gettext.install("@BIN_NAME@", localedir)
 else:
     gettext.install("@BIN_NAME@")
+gettext.textdomain("@BIN_NAME@")
 
 if __name__ == "__main__":
     import gi

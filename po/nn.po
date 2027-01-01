@@ -2,12 +2,13 @@
 # Copyright (C) 2025 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Sunniva Løvstad <damnedlies@turtle.garden>,  2025.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-09-10 23:20+0200\n"
 "Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
 "Language-Team: Norwegian Nynorsk <nn@li.org>\n"
@@ -18,341 +19,1887 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.7\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Videoavspelar"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Spel av videoar"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Video;Film;Klipp;Spelar;Avspelar;Bioscope;Movie;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Nytt vindauga"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Sjå enkelt på videoar"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Sjå på videoar utan distraksjonar"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Spel av dine yndlingsfilmar og -videoar utan styr. Videoavspelar har enkle "
-"avspelingskontrollar som kverv når du ser på noko, fullskjermmodus, "
-"tilpasseleg avspelingsfart, fleirspråklege audio- og undertekstspor og "
-"skjermbilete – alt du treng for ei beintfram sjåaroppleving."
+"Bioscope — Speilkontrollen skjuler seg automatisk når du ser på ein video. "
+"Flytta pointeren over progress bar for å sjå fram videoen ram og kapittel. "
+"Legg til ein hel mappe med episode på playlisten og fortsett å sjå film frå "
+"der du slutta."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "GNOME-prosjektet"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Du kan sjå på ein video i eit lite vindu medan du arbeider. Vis undertekster"
+" på to språk på same tid eller legg ein lenke til ein video. Du kan laga "
+"lysstyrka, rotasjon og synkronisering utan å endra den originale filen."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Appen medan han spelar av ein video"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Dette er ein beta-versjon. Denne applikasjonen er utvikla "
+"sjølvstendig og er basert på GNOME video player Showtime."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Medarbeidar — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Sjå på ein film med enkle styringar som forsvinner automatisk"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "Sjå fram videoen og kapittel før du hoppar til ein ny posisjon"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "Legg til ein hel mappe i spellistan og endra ordninga på videoane"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Vis undertekster på to språk på same tid"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Velg utseendet til undertekstane"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Sjå på videoen i eit lite vindu"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Speil lokale videoar og streamer på nett. Forhandsramar på framgangsgraden "
+"og gjenføra avspilling frå den siste posisjonen. Den første versjonen "
+"støttar òg bild-i-bilde-modus og to underteksttråkar."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Kva som skal synast i sluttidsstempelplasseringa"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "T.d. lengda av videoen eller mengda tid att"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Sjåbare rekksjonskontrollar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Enkelt, Middels, Avansert"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Korleis kan du opna videoar du har sett"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Spør om du vil starte på nytt, alltid på nytt eller byrja frå byrjinga"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Legg til lokale videoar til lista over nylegaste filer"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Legg til dei andre videoane i mappa til playlist"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Når ein enkelt video blir opna"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Visa undertekstane i skjermbilder"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Volumen frå 0 til 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Behold aspektforholdet til videovinduet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr ""
+"Ein GNOME-utbygging er nødvendig for å halde fram til aspektforholdet til "
+"vinduet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Vis på-bilde-knappen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Vis framgangsbalken i bilde-i-bilde-modus"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Breidd av ein 16:9-video i bilde-i-bilde-modus"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Videoar med ulike proporsjonar okkuperar det same området"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Når skal du visa knappane til å hoppa fram eller bakover"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Skjul knappa når det er ein spelliste, alltid visa dei eller alltid skjul "
+"dei"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Talet på sekundar til å hoppa med knappar og pilknappar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Vis dei forrige og neste knappene når det er ein spelliste"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Tilbiet til å hoppa over innføringa og sluttkredittene til episode"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Markera kapittel på progress baren"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Visa videoarammar over framgangsgraden"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Skroll over videoen for å endra oppspillingsposisjon, volum og lysstyrke"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Legg til undertekster når dei er tilgjengelege"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Foredrage undertekstspråk"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Behalda, override eller fjerna den originale undertekstformatet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Legg det tomt for å bruka standardt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Størrelse av undertekst"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Farge undertekst"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Undertekstar — Feit"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Undertekstar — Kursiv"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Avstand mellom bokstaver i undertekster"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Breidd av omsetninga til undertekst"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Farge på omsetningen av undertekstletrane"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Avstanden mellom skuggan bak undertekstane"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Undertekst skuggekleur, byrja med opacitet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Ta ein mørk boks bak undertekster"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Undertekst bakgrunnsfarge, byrja med opacitet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Opna filer i eit nytt vindu når ein video spelar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Återoppretta bildekopping, fargar og synkronisering innstillingar av kvar "
+"video"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Åpne videoane frå den forrige sesjonen når applikasjonen startar"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Om du klikkar på videoen gjer det ikkje noko eller pauser og reknar "
+"oppspilling"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Høyreklikk på videoen opna menyet, stoppar oppspilling eller gjer ikkje noko"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "Maksimal høgd av nettvideoar, skjermupplýsing eller beste kvalitet"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Foredrage lydspråk"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Redusere kløfta mellom stille og harde scener"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Legg til lysstyrken på eksterne skjermar med ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Bruk grafikkortet til å dekode videoen"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Spelar av ein video"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Ukjend tittel"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Kapittel {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Hopp over samandraget"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Hopp over introen"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Neste episode"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Hopp over rulleteksten"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Sunniva Løvstad <damnedlies@turtle.garden>"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Opna URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr ""
+"Ein lenke til ein videofil eller ei nettside som inneholder ein video."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Opne"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Skjermbild lagra"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Syn i Filer"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Kan ikkje lagra skjermbildet"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Detaljar kopierte"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Prøv att"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Åpne ein annan video…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Kopier tekniske detaljar"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}” — Dateien kan vera skadd, sakna eller i eit ikkje-støttt format."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Installere video codecs…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Korleis å installere codecs"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Krav på kodek: {}. Åpne applikasjonen på nytt etter å ha installert "
+"codec (Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Start opp oppspilling no"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Legg til i køen"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Legg til undertekstar"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Kan ikkje lese dei utvalde filane"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Denne mappa inneheld inga videoar"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Åpna ein video først og slepp så undertekstane inn på den"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Mono"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Stereo"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "Kringljud 5.1"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "Kringljud 7.1"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} kanalar"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Medieinformasjon"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "Fil"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Namn"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Stad"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Tid"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Storleik"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Behaldar"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Video"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Oppløysing"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Kodek"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Bilethastigheit"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Bitfrekvens"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Farge"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Dekoding"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Maskinvare ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Programvare"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Lyd"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Kanalar"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Samplerate"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Lyd"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Undertekster"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Kapittel"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Bilete"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_Gjenta herfrå"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_Gjenta hit"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Stopp gjentaking"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Fart"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "Setti alle end_ringar på denne videoen"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Forsinking"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Ingen audio"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "Legg til ein lyd_fil…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Av"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "Andr_e undertekstspor"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "Legg til undertekst_fil…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Høgd"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Stil…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_Merke på utviklingsbalken"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Automatisk"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Av"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Fyll"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_Sideforhold"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Skjer til"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Forstørring"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Roter"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Vend vassrett"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Vend loddrett"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Spegl"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Lysstyrke"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Fargemetting"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Fargetone"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Attende {} s"
+msgstr[1] "Attende {} s"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Fram {} s"
+msgstr[1] "Fram {} s"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Kom tilbake til hovudvenstra"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Bilete i bilete"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Ingen lydutgang er tilgjengeleg"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Ingen lyd. Ustøydt lydformat ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Ta video codecs"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Krav på kodek: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Ikkje kan spelte videoen “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Legg vinduet i same proporsjon som videoen"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Ingen svarte barar, med mindre vinduet er fliskert, maksimert eller i "
+"fullskjermstilstand"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Forlenging som kreves PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Helderta på eksterne skjermar"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Installer…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Trengd programvare ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Justert med ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Ikkje kan få tilgang til skjermen. Prøv å starte datamaskina om."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Åpne videoar"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Åpne filer i nye vinda"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Når ein video er i gang"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Legg heile mappa i køen"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Åpne ein video legg til òg dei andre videoane i same mappa"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Tidlegare sett videoar"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Spør"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Attopptak"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Start på nytt"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Om du har sett videoen mer enn ein minutt, men ikkje fullført den"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Minns settinga for kvar video"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Til dømes, bilder, fargar og undertekster"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Åpne dei siste videoane på nytt"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Legg på nytt leist når applikasjonen startar"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Spear opp rekordskipa for videoen"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Vindauga"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Foredrage språk (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Jamn ut lydstyrken"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "Størr stillta tal og reduser lydet av høge scener"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Maskinvaredekoding"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Deaktivera dette om videoen har visuelle feil"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Kvalitet av video på nett"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Match skjerm oppløsning"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Bedre kvalitet"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Videoar av dårleg kvalitet spelar fortare"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Inkluderer undertekster i skjermbilder"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Mus og meny"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Klikk"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Gjer ingenting"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Speil eller pause"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Dubbelklikk for å bytte til fullskjerm-modus"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Rett museklikk"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Vis val"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Sjåbare alternativ"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Enkelt"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Middels"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Avansert"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "I menyet for oppspilling"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Skroll over videoen"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Skroll horisontalt for å endra rekningsposisjonen. Skroll vertikalt for å "
+"justera volumet, eller lysstyrken på høgre sida av videoen."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Knappar"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Knappar fram og bak"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Skjul når det er ein spelliste"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Sjå alltid"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Ikkje sjå"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Tidlegare og neste knappar"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Visa når det er ein spelliste"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Knappen for å sleppa innføring"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "For episode med kapittel"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Endring av rekksemda"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Tidsintervall"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Sekundar til å hoppa med knappar eller pilknappar"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Forhandsvisningar på framgangsbalken"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Visa videoen ram under musen pekar"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Kapitler på framgangsbalken"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Ein liten kløft ved byrjinga av kvar kapittel"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Vinduleg stilling"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME treng ei utviding for å halde vinduar oppe, på alle arbeidsrom eller i"
+" ein hjørne"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Installera utvidinga PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Delte med andre applikasjonar via utvidinga PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Øvst til venstre"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Øvst til høgre"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Nedst til venstre"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Nedst til høgre"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Alltid øvst"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "På alle arbeidsplassen"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Korn på skjermen"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Avstand frå kanten"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Bild-i-bild-vindu"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Breidd"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Bruk den siste vinduet størrelse"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Framdriftsvisar"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Knappen Bilde i bilde"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "I hjørnet av hovudvinduet"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Innstillingar"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Ålment"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Avspeling"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Kontrollar"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Undertekstar"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Speillista bytte ut"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Legg til på playlist"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Videoar lagd til playlist ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Fjerna “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Speillista reinsetta"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Angre"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Kø"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Bland"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Legg til i køen…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Tøm køen"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Gjenta denne videoen"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Gjenta heile køen"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Inga gjentaking"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Neste ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} t {} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Flytta til posisjon {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Flytt opp"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Flytt ned"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Fjern"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Fleire val"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Spela opp ikkje"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Spelar no"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "I dag"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "I går"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Avspelingshistorikk"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Tøm…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Ingen rekvisjonshistorie"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Videoane du spelar opp kjem her"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Ta bort frå historia"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} minuttar kvar"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Klar historie for å spelte?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Videoane vert ikkje sletta."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Tøm"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Dempa"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "prosentandel av den opprinnelege storleiken"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Tilbakestill"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Skrifttype"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Skygge"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Skuggefarge"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Tilbakestill utsjånaden"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Utsjånad"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Oversikt"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Grensa rundt kvar bokstav"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Omrissfarge"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Vis ein boks i staden for ein skugga"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Bakgrunnsfarge"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Feit"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Kursiv"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Brev mellomrom"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Undertekster med eigen formatering"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Behold den originale formateringen"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Bruk skriftene og farga mine"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Ta bort alle formateringar og bruk min eigen stil"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Bildbaserte undertekster, som dei på DVD, held alltid opp det originale "
+"utseendet"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Språk"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Vis undertekstar når dei er tilgjengelege"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Undertekstforhandling"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Slik skal undertekstane sjå ut"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Ukjend, {} kanal"
 msgstr[1] "Ukjend, {} kanalar"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Ukjend"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Ingen audio"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Ingenting"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Ukjent språk"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "Legg til undertekstfil…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Undertekstar — Av"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Andre undertekstspor — Av"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Ingen undertekstar"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Undertekstar {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Kan ikkje lese denne lydfilen"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Kan ikkje lese denne undertekstfilen"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Gjenta frå {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Inga gjentaking"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "undertekst høgd"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "fyll"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "skjer til"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "spegl"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "lydforseinking"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "undertekst-forseinking"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "sideforhold"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "forstørring"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "rotasjon"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "lysstyrke"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "kontrast"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "fargemetting"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "fargetone"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Spel"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Set på pause"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "Detaljar kopierte"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Opna mappe"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "Kopier tekniske detaljar"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Prøv att"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "Ingen tillegg tilgjengeleg for denne typen medium"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "Kan ikkje installera påkravt tillegg"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Installerer…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "«{}»-kodekar krevst for å spela av denne videoen"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "Installer tillegg"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "«{}»-kodekane som krevst for å spela av denne videoen vart ikkje funne"
-
-#: bioscope/widgets/window.py:861
-#| msgid "Try Again"
-msgid "Try Anyway"
-msgstr "Prøv likevel"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-#| msgid "translator_credits"
-msgid "translator-credits"
-msgstr "Sunniva Løvstad <damnedlies@turtle.garden>"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Skjermbilete teke"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Syn i Filer"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Språk"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Undertekster"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Gjentakingsmodus"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Roter"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Avspelingsfart"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Roter åt venstre"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Roter åt høgre"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Avspelingsval"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Ålment"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Syn snarvegar"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Opna video"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Videoval"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Tak skjermbilete"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Nytt vindauga"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Lukk vindauga"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Avslutt"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Volum"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Auk volum"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Senk volum"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Demp/avdemp"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Vising"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Veksle fullskjermmodus"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Forlat fullskjermmodus"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Avspeling"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Spel/set på pause"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "Spol 10 sekund attende"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Attende"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "Spol 10 sekund framover"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Søk framover"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Juster volum"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Reduser avspillingshastighet"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Høyere rekningshastighet"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Tidlegare video ram"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Neste bilete"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Gjenta eit utsnitt"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Hopp over introen / Hopp over rulleteksten"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Førre kapittel"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Neste kapittel"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Vis kø"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Tidlegare video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Neste video"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Å fjerne siste endringa i playlisten"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Flyt videoen opp eller ned"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Ta bort videoen"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Lyd og undertekstar"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Neste lydspor"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Førre lydspor"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Visa eller skjul undertekster"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Visa undertekster tidlegare"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Vis undertekster seinare"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Neste undertekst"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Førre undertekst"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Byt andre undertekstspor"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Bilete"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Forstørr"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Forminsk"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Tilbakestill forstørring"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Minder kontrast"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Øk kontrasten"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Reduser lysstyrka"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Høyere lysstyrke"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Reduksjon av gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Større gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Reduser fargesaturasjon"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Høyere matning av fargar"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Demp"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_Nytt vindauga"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Opna…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Syn i _Filer"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Opna mappe…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Opna _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Avspelingshistorikk"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Legg til i køen…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "Syn i Fi_ler"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Medieinformasjon"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Bilete i bilete"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "Tak _skjermbilete"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Tastatursnarvegar"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "Om _Videoavspelar"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Innstillingar"
 
-#: bioscope/gtk/window.blp:61
-#| msgid "Video Player"
-msgid "Drop Video to Play"
-msgstr "Slepp video for å spele av"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_Om Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Hovudmeny"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Sjå på videoar"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Drag og slepp videoar her"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Opna…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Kan ikkje spela av video"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Manglande tillegg"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Manglar kodek"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Veksle lengd/tid att"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Attopptak"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Legg til ein lydfil"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Start på nytt"
+#~ msgid "Video Player"
+#~ msgstr "Videoavspelar"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Video"
+#~ msgid "Watch without distraction"
+#~ msgstr "Sjå på videoar utan distraksjonar"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "Undertekstar"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Spel av dine yndlingsfilmar og -videoar utan styr. Videoavspelar har enkle "
+#~ "avspelingskontrollar som kverv når du ser på noko, fullskjermmodus, "
+#~ "tilpasseleg avspelingsfart, fleirspråklege audio- og undertekstspor og "
+#~ "skjermbilete – alt du treng for ei beintfram sjåaroppleving."
 
-#~ msgid "File"
-#~ msgstr "Fil"
+#~ msgid "The GNOME Project"
+#~ msgstr "GNOME-prosjektet"
 
-#~ msgid "Window"
-#~ msgstr "Vindauga"
+#~ msgid "The app playing a video"
+#~ msgstr "Appen medan han spelar av ein video"
+
+#~ msgid "Undetermined"
+#~ msgstr "Ukjend"
+
+#~ msgid "None"
+#~ msgstr "Ingenting"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Legg til undertekstfil…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Ingen tillegg tilgjengeleg for denne typen medium"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Kan ikkje installera påkravt tillegg"
+
+#~ msgid "Installing…"
+#~ msgstr "Installerer…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "«{}»-kodekar krevst for å spela av denne videoen"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Installer tillegg"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr ""
+#~ "«{}»-kodekane som krevst for å spela av denne videoen vart ikkje funne"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Prøv likevel"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Skjermbilete teke"
+
+#~ msgid "_Language"
+#~ msgstr "_Språk"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Gjentakingsmodus"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Avspelingsfart"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Roter åt venstre"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Roter åt høgre"
+
+#~ msgid "Video Options"
+#~ msgstr "Videoval"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Spol 10 sekund attende"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Spol 10 sekund framover"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Juster volum"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Syn i _Filer"
+
+#~ msgid "_About Video Player"
+#~ msgstr "Om _Videoavspelar"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Slepp video for å spele av"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Sjå på videoar"
+
+#~ msgid "Open…"
+#~ msgstr "Opna…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Manglande tillegg"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "Tastatursnarvegar"

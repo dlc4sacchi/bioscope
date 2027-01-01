@@ -3,12 +3,13 @@
 # This file is distributed under the same license as the bioscope package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # Flynn Peck <cirilla@tuta.io>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-05-29 17:34+0100\n"
 "Last-Translator: Flynn Peck <cirilla@tuta.io>\n"
 "Language-Team: kw\n"
@@ -17,333 +18,1878 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-DL-VCS-Web: https://github.com/dlc4sacchi/bioscope\n"
-"X-DL-Lang: kw\n"
-"X-DL-Module: bioscope\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
+"X-DL-Lang: kw\n"
+"X-DL-Module: bioscope\n"
 "X-DL-State: Translating\n"
+"X-DL-VCS-Web: https://github.com/dlc4sacchi/bioscope\n"
 "X-Generator: Gtranslator 50.0\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Gwarier Gwydhyow"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Gwari gwydhyowyow"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr "Gwydhyow;Fylm;Klypp;Gwarier;Bioscope;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Fenester Nowydh"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Gwelwgh gwydhyowyow yn es"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Mires orth gwydhyowyow heb godorrow"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"Gwari agas fylmys ha restrennow gwydhyow drudh heb goderransow. Yn Gwarier "
-"Gwydhyow, yma routyansow senans sempel ow tisliwa pan yth esowgh ow mires, "
-"leun-skrin, tooth senans chanjyadow, skoodhyans rag yethow hag istitlow "
-"liesek, ha skrin-skeusennow — puptra yma edhom dhywgh rag klewans diflows."
+"Bioscope a gudh an routyansow ha gul an taklow dhe les es dhe gavos. Gorr an"
+" resell war an barr termyn rag gweles an skeusen hag an chaptra, keworr "
+"restrenva leun a rannow dhe'n rol senans ha pes sewya an fylm a-dhia'n "
+"tyller may hwer'sta astel."
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "An app ow kwari gwydhyow"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Gwel an gwydhyow yn fenester vyghan ha ty ow kul neppyth aral, diskwedh "
+"istitlow yn diw yeth war unn dro po glus unn kevren dhe wydhyow. Mar yw an "
+"gwydhyow re dewl po war y denewen, po ma'n son hag an skeusen heb omglota, "
+"ty a yll ewnhe an pyth heb chanjya an restren."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Hemm yw dyllans beta. Bioscope yw selys war Showtime, gwarier gwydhyow "
+"GNOME, hag yw displegys yn anserhek."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Kevrannoryon Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Gwel fylm gans routyansow sempel a sev dh'y omgudha"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "Gwel an skeusen hag an chaptra kyns mos di"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "Keworr restrenva dien ha chanj an aray"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Diskwedh istitlow yn diw yeth war unn dro"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Dewis furv an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Pes gweles yn fenester vyghan"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Gwari gwydhyowyow leel ha frothow a'n gwias, gwel skeusennow war an barr "
+"termyn ha dalleth arta a-dhia'n tyller may hwer'sta astel. An dyllans kynsa "
+"a skoodh ynwedh skeusen yn skeusen ha diw hyns istitlow."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "An pyth dhe dhiskwedhes y'n tyller gorfen"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "R.e. termyn kowal a'n gwydhyow po an myns a dermyn remenant"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Profil an routyansow senans gweladow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Sempel, Kres po Avonsys"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Pyth dhe wul gans gwydhyowyow gwelys kyns oll"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Govyn mar mynn'ta pesya a-dhia'n tyller diwettha, pesya prest po dalleth "
+"arta"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Keworra gwydhyowyow leel dhe'n restrennow a-dhiwedhes"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Keworra an gwydhyowyow erell a'n restrenva dhe'n rol senans"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Pan yw ygerys unn gwydhyow hepken"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Diskwedhes an istitlow yn skrin-skeusennow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Ughelder son a 0 dhe 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Gwitha an fenester yn furv an gwydhyow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Res yw ystynnans GNOME dhe witha fenestri y'n furv govynnys"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Diskwedhes boton skeusen yn skeusen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Diskwedhes an barr termyn yn skeusen yn skeusen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Lester gwydhyow 16:9 yn skeusen yn skeusen"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Gwydhyowyow a furvow erell a gemmer an keth spas"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Pan dhe dhiskwedhes botonyow termyn war an gwydhyow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"auto a gudh an botonyow mar y eus rol senans, always a dhiskwedh aga prest "
+"ha never aga kudh prest"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Eylennow dhe skyppya gans an botonyow hag an alhwedhow seth"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Diskwedhes botonyow kyns ha nessa mar y eus rol senans"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Profya skyppya an dalleth hag an titlow diwettha a'n rannow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Merkya chaptrys war an barr termyn"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Diskwedhes skeusennow a-wartha dhe'n barr termyn"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Leesenna war an gwydhyow rag chanjya an termyn, ughelder an son ha'n "
+"golewder"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Bywhe an istitlow mars eus re"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Yethow dewisys rag an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Gwitha, chanjya po remova an gis gorhemmyn a'n istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "Teulu font an istitlow, po gwag rag an font defowt"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Braster istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Liw istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Istitlow tew"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Istitlow italek"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Spas ynter lytherennow an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Lester an amal a-dro dhe lytherennow an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Liw an amal a-dro dhe lytherennow an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Pelder goskes an istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Liw goskes an istitlow, gans an diglerder kynsa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Treysa kist dewl a-dryv dhe'n istitlow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Liw kilva an istitlow, gans an diglerder kynsa"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Ygeri restrennow yn fenester nowydh pan yw gwydhyow ow kwari"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "Daskavos an tregh, an liwyow ha'n tardyansow rag pub gwydhyow"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Ygeri gwydhyowyow an esedhek diwettha dhe'n dalleth"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "Pyth a wra unn glyck war an gwydhyow, mann po gwari ha powes"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr "Pyth a wra klyck dyghow war an gwydhyow, rol, gwari ha powes po mann"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "Ughelder moyha gwydhyowyow an gwias, po screen po best"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Yethow dewisys rag an son"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Lehe an dyffrans ynter an rannow kosel hag an rannow uhel"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Chanjya golewder skrinyow diaves gans ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Digodya gwydhyow gans an garten grafek"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Ow kwari gwydhyow"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Titel Ankoth"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Chaptra {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Skyppya an berrskrif"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Skyppya an dalleth"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Rann nessa"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Skyppya an titlow diwettha"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Flynn"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Ygeri URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Kevren dhe restren gwydhyow po dhe folen gans gwydhyow."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Hedhi"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Ygeri"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Skrin-skeusen gwithys"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Diskwedhes yn Restrennow"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Ny yllir gwitha an skrin-skeusen"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Manylyon kopys"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Assaya Arta"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Ygeri gwydhyow aral…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Kopia Manylyon Teknogel"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "«{}» a yll bos shyndys, fyllel po yn furvas heb skoodhyans."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Lea kodekow…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Fatel dhe gavos kodekow"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr "«{}» a rekwir an kodek {}. Ygor Bioscope arta wosa y lea."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Gwari lemmyn"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Keworra dhe'n rol senans"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Keworra istitlow"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Ny yllir redya an restrennow dewisys"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "Gwydhyow vyth y'n restrenva ma"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Ygor gwydhyow kynsa ha dropp an istitlow wosa henna"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Son unn ganol"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Son diw ganol"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 Son a-dro"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 Son a-dro"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} kanol"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Kedhlow media"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "RESTREN"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Hanow"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Tyller"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Termyn"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Braster"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Dalghyer"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Gwydhyow"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Klerder"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Kodek"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Tooth skeusennow"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} skeusen/e"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Tooth bytow"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Liw"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Digodyans"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Kaletweyth ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Medhelweyth"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Son"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Kanolyow"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Tooth samplys"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Son"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Istitlow"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Chaptrys"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Skeusen"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "Daswu_l a-dhia omma"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "Daswu_l bys dhe omma"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "Aste_l an daswrians"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Tooth"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_Dassettya chanjyow dhe'n gwydhyow ma"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Tardyans"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Son Vyth"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_Keworra restren son…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "Mar_ow"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "N_essa istitlow"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_Keworra restren istitlow…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Ughelder"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Gis…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_Merkya war an barr termyn"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Awtomatek"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Marow"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Lenwel"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "Komparriv bra_ster"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Treghi"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Zoom"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Rosella"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Treylya a gleth dhe dhyghow"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Treylya an gwartha dhe'n goles"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Treylya"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Golewder"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Gorthwedh"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Lenwans liw"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Gamma"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Arliw"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Dehweles {} eylenn"
+msgstr[1] "Dehweles {} eylennow"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Mos yn-rag {} eylenn"
+msgstr[1] "Mos yn-rag {} eylennow"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Dehweles dhe'n fenester"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Skeusen yn skeusen"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Eskorrans son vyth kavadow"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} a {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Son vyth. Ny skoodhir {}."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Kavos kodekow"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "«{}» a res dhe'n kodek {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Ny yllir gwari «{}»"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Gwitha an fenester yn furv an gwydhyow"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "Heb barrys du saw yn fenestri teylhes, kowlvoghhys po leun-skrin"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Res yw an ystynnans PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Golewder skrinyow diaves"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Lea…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Res yw ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Chanjys gans ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "Hedhas vyth dhe'n skrin. Assay dalleth an amontyell arta."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Ow ygeri gwydhyowyow"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Ygeri restrennow yn fenestri nowydh"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Pan yw gwydhyow ow kwari seulabrys"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Keworra an restrenva dien dhe'n rol senans"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Ygeri unn gwydhyow a geworr an re erell y'n keth restrenva"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Gwydhyowyow gwelys kyns"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Govyn"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Daskemeres"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Dalleth Arta"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Moy ages mynysen, mes nyns yw bys dhe'n diwedh"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Perthi kov a chanjyow dhe bub gwydhyow"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Kepar ha tregh, liwyow ha tardyans an istitlow"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Ygeri an gwydhyowyow diwettha arta"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Daskavos an rol senans pan dhalleth Bioscope"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Gwitha istori gweles"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Fenester"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Yethow dewisys, kepar ha «kw, en»"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Gwruthyl ughelder an son kehaval"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "Uhelhe kows kosel hag iselhe an rannow re uhel"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Digodyans gans kaletweyth"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Mar y hwelir kammow y'n gwydhyow, difywhawgh hemma"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Kwalita gwydhyowyow an gwias"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Omglota gans an skrin"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "An gwella"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "An re a gwalita isella a dhalleth yn uskissa"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Istitlow yn skrin-skeusennow"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Logosen ha rol"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Klyck"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Gul mann"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Gwari po powes"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Klyck doubl a dhiskwedh leun-skrin prest"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Klyck dyghow"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Diskwedhes dewisyow"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Dewisyow diskwedhys"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Sempel"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Kres"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Avonsys"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "Yn rol dewisyow senans"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Leesenna war an gwydhyow"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Dhe'n denewen rag chanjya termyn, yn ban hag yn nans rag ughelder son, po "
+"rag golewder war an hanter dyghow"
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Botonyow"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Botonyow termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Kudha mar y eus rol senans"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Diskwedhes prest"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Kudha prest"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Botonyow kyns ha nessa"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Diskwedhys mar y eus rol senans"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Boton skyppya an dalleth"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Rag rannow gans chaptrys henwys"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Chanjya termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Kamm termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Eylennow rag an botonyow termyn hag an alhwedhow seth"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Ragwelyow war an barr termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Diskwedhes an skeusen yn-dann an resell"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Chaptrys war an barr termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Spasyow byghan dhe dhalleth pub chaptra"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Le fenester"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME a res dhe ystynnans rag gwitha fenestri a-wartha, war bub spas ober po"
+" yn kornel"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Kavos PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Kevrennys gans appys erell dre'n ystynnans PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "A-wartha a-gleth"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "A-wartha a-dhyghow"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "A-woles a-gleth"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "A-woles a-dhyghow"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "A-Wartha Prest"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "War bub spas ober"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Kornel"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Pelder a'n amal"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Fenester skeusen yn skeusen"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Lester"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Devnydhya an braster diwettha a'n fenester"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Barr termyn"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Boton skeusen yn skeusen"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "Yn kornel an fenester reyth"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Settyansow"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Ollgemmyn"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Senans"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Routyansow"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Istitlow"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Rol senans asleys"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "«{}» keworrys dhe'n rol senans"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "{} gwydhyow keworrys dhe'n rol senans"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "«{}» removys"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Rol senans dileys"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Digelmi"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Rol senans"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Kemmyska"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Keworra dhe'n rol senans…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Dilea an rol senans"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Daswul an gwydhyow ma"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Daswul an rol senans dien"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Heb daswul"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "An {} nessa"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} h {} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} min"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Gwayys dhe dyller {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Gwaya yn ban"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Gwaya yn nans"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Remova"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Moy Dewisyow"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Ny yllir gwari"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Ow kwari lemmyn"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Hedhyw"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "De"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Istori gweles"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Hedhi…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Istori vyth"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "An gwydhyowyow a wre'ta gwari a vydh diskwedhys omma"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Remova dhyworth an istori"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "{} mynysen remenant"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Dilea istori gweles?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "An gwydhyowyow aga honan a vydh gwithys."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Hedhi"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Tawhes"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Kansran a'n braster reyth"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Dassettya"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Font"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Goskes"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Liw goskes"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Dassettya gwel"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Gwel"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Amal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "An amal a-dro dhe bub lytheren"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Liw amal"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Kilva"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Kist yn le goskes"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Liw kilva"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Tew"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Italek"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Spas ynter lytherennow"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Istitlow gans aga gis aga honan"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Gwitha an gis"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Ow font ha'm liwyow"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Remova an gis ha devnydhya ow hini pub le"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Istitlow gwrys a skeusennow, kepar ha war blasen, a with aga gis prest"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Yeth"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Diskwedhes istitlow mars eus re"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Ragwel an istitlow"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Ytho y hwelir an istitlow"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Andetermys, {} Chanel"
 msgstr[1] "Andetermys, {} Chanels"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Andetermys"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Son Vyth"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Vyth"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Yeth Andetermys"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "Keworra Restren Istitlow…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Istitlow marow"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Nessa istitlow marow"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Istitlow vyth"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Istitlow {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Ny yllir redya an restren son na"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Ny yllir redya an restren istitlow na"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Daswul a-dhia {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Heb daswul"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "ughelder istitlow"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "lenwel"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "treghi"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "treylya"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "tardyans son"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "tardyans istitlow"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "komparriv braster"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "zoom"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "troans"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "golewder"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "gorthwedh"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "lenwans liw"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "gamma"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "arliw"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Gwari"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Powes"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "Manylyon kopys"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Ygeri restrenva"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "Kopia Manylyon Teknogel"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Assaya Arta"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "Nyns eus ystynnans kavadow rag an eghen vedia ma"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "Ny yllir lea an ystynnans a res"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Ow Lea…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "Kodekys “{}” a res rag gwari an gwydhyow ma"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "Lea Ystynnans"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "Nyns o kevys an kodekys “{}” a res rag gwari an gwydhyow ma"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "Assaya Yn Neb Kas"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "Flynn"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Skrin-skeusen degemerys"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Diskwedhes yn Restrennow"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Yeth"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Istitlow"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Dasleverel"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Rosella"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Tooth Senans"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Rosella A-Gledh"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Rosella A-Dhyghow"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Dewisyow Senans"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Ollgemmyn"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Diskwedhes Kesunyansow Bysowek"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Ygeri Gwydhyow"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Dewisyow Gwydhyow"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Degemeres Skrin-Skeusen"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Fenester Nowydh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Degea Fenester"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Kwytya"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Ughelder"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Kressya Ughelder"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Iselhe Ughelder"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Tawhe/Distawhe"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Gwel"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Dewis Leun-Skrin"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Kwitya Leun-Skrin"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Senans"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Gwari/Powes"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "Dehweles 10 Eylennow"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Dehweles"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "Mos Yn-Rag 10 Eylennow"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Mos yn-rag"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Desedha Ughelder"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Iselhe tooth senans"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Kressya tooth senans"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Skeusen gyns"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Skeusen nessa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Daswul rann"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Skyppya an dalleth po an titlow diwettha"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Chaptra gyns"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Chaptra nessa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Diskwedhes an rol senans"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Gwydhyow kyns"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Gwydhyow nessa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Digelmi an chanj diwettha dhe'n rol senans"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Gwaya gwydhyow yn ban po yn nans"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Remova gwydhyow"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Son hag istitlow"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Hyns son nessa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Hyns son kyns"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Diskwedhes po kudha istitlow"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Diskwedhes istitlow yn kens"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Diskwedhes istitlow diwettha"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Istitlow nessa"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Istitlow kyns"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Hyns nessa an nessa istitlow"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Skeusen"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Moghhe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Lehe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Dassettya zoom"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Le gorthwedh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Moy gorthwedh"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Tewlla"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Golewhe"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Le gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Moy gamma"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Le lenwans liw"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Moy lenwans liw"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Koselhe"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "Fenester _Nowydh"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Ygeri…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Diskwedhes yn _Restrennow"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Ygeri restrenva…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Ygeri _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Istori gweles"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Keworra dhe'n rol senans…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_Diskwedhes yn Restrennow"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "Kedhlow med_ia"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Skeusen yn skeusen"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "Degemeres _Skrin-Skeusen"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Kesunyans Bysowek"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "_A-dro dhe Warier Gwydhyow"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Settyansow"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Droppyewgh Gwydhyow rag Gwari"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_A-dro dhe Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Pennrol"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Mires orth Gwydhyowyow"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Draylyewgh ha droppyewgh gwydhyowyow omma"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Ygeri…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Ny yllir Gwari Gwydhyow"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Ystynnans Fyllis"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Kodek a fyll"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Dewis Termyn/Remenant"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Daskemeres"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Keworra restren son"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Dalleth Arta"
+#~ msgid "Video Player"
+#~ msgstr "Gwarier Gwydhyow"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Gwydhyow"
+#~ msgid "Watch without distraction"
+#~ msgstr "Mires orth gwydhyowyow heb godorrow"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "Istitlow"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Gwari agas fylmys ha restrennow gwydhyow drudh heb goderransow. Yn Gwarier "
+#~ "Gwydhyow, yma routyansow senans sempel ow tisliwa pan yth esowgh ow mires, "
+#~ "leun-skrin, tooth senans chanjyadow, skoodhyans rag yethow hag istitlow "
+#~ "liesek, ha skrin-skeusennow — puptra yma edhom dhywgh rag klewans diflows."
+
+#~ msgid "The app playing a video"
+#~ msgstr "An app ow kwari gwydhyow"
+
+#~ msgid "Undetermined"
+#~ msgstr "Andetermys"
+
+#~ msgid "None"
+#~ msgstr "Vyth"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Keworra Restren Istitlow…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Nyns eus ystynnans kavadow rag an eghen vedia ma"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Ny yllir lea an ystynnans a res"
+
+#~ msgid "Installing…"
+#~ msgstr "Ow Lea…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "Kodekys “{}” a res rag gwari an gwydhyow ma"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Lea Ystynnans"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "Nyns o kevys an kodekys “{}” a res rag gwari an gwydhyow ma"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Assaya Yn Neb Kas"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Skrin-skeusen degemerys"
+
+#~ msgid "_Language"
+#~ msgstr "_Yeth"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Dasleverel"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Tooth Senans"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Rosella A-Gledh"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Rosella A-Dhyghow"
+
+#~ msgid "Video Options"
+#~ msgstr "Dewisyow Gwydhyow"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Dehweles 10 Eylennow"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Mos Yn-Rag 10 Eylennow"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Desedha Ughelder"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Diskwedhes yn _Restrennow"
+
+#~ msgid "_About Video Player"
+#~ msgstr "_A-dro dhe Warier Gwydhyow"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Droppyewgh Gwydhyow rag Gwari"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Mires orth Gwydhyowyow"
+
+#~ msgid "Open…"
+#~ msgstr "Ygeri…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Ystynnans Fyllis"

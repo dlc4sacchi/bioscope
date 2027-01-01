@@ -10,13 +10,13 @@ gi.require_version("Gdk", "4.0")
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 
-from gi.repository import Gdk, GLib  # noqa: E402
+from gi.repository import Gdk, GLib
 
-import bioscope  # noqa: E402
+import bioscope
 
 bioscope.state_settings = SimpleNamespace(get_boolean=lambda _name: True)
 
-from bioscope.widgets import scroll  # noqa: E402
+from bioscope.widgets import scroll
 
 Direction = Gdk.ScrollRelativeDirection
 

@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Handle file selection, links, screenshots and playback error dialogs."""
 
 from collections.abc import Callable, Sequence
 from functools import partial
@@ -11,6 +12,7 @@ from bioscope import (
     APP_ID,
     PREFIX,
     VERSION,
+    diagnostics,
     install,
     log_file,
     logger,
@@ -18,13 +20,10 @@ from bioscope import (
 )
 from bioscope.play_queue import QueueEntry
 from bioscope.utils import (
-    expand_folders,
-    in_background,
     media_uri,
     nanoseconds_to_timestamp,
 )
 
-from .drag_overlay import is_subtitle
 from .recent_videos import WatchHistory
 
 if TYPE_CHECKING:
@@ -42,9 +41,12 @@ def show_media_details(window: "Window") -> None:
 
 def show_history(window: "Window") -> None:
     history = WatchHistory()
-    history.connect(
-        "opened", lambda _history, gfile: window.play and window.play_video(gfile)
-    )
+
+    def opened(_history: WatchHistory, gfile: Gio.File) -> None:
+        if not window.closed:
+            window.play_video(gfile)
+
+    history.connect("opened", opened)
     history.present(window)
 
 
@@ -55,17 +57,7 @@ def on_open_folder(
         folder = dialog.select_folder_finish(result)
     except GLib.Error:
         return
-    in_background(lambda: expand_folders([folder]), partial(_on_folder_read, window))
-
-
-def _on_folder_read(window: "Window", found: tuple[list[Gio.File], bool]) -> None:
-    videos, _nothing_inside = found
-    if window.play is None:
-        return
-    if videos:
-        window.play_files(videos, queue_folder=False)
-    else:
-        window.queue_controls.show_toast(_("No videos in this folder"))
+    window.opener.open([folder])
 
 
 def _choose_track(
@@ -81,7 +73,7 @@ def _choose_track(
             gfile = dialog.open_finish(result)
         except GLib.Error:
             return
-        if window.play and window.has_video and window.playing_gfile is video:
+        if not window.closed and window.has_video and window.playing_gfile is video:
             add([gfile])
 
     dialog.open(window, callback=chosen)
@@ -115,7 +107,7 @@ def present_about_dialog(window: "Window") -> None:
     about.props.translator_credits = _("translator-credits")
 
     try:
-        about.props.debug_info = log_file.read_text(encoding="utf-8", errors="replace")
+        about.props.debug_info = diagnostics.debug_info(log_file)
     except OSError:
         pass
     else:
@@ -171,7 +163,7 @@ def ask_for_url(window: "Window") -> None:
             entry.select_region(0, -1)
 
     def responded(_dialog: Adw.AlertDialog, response: str) -> None:
-        if window.play and response == "open" and (url := get_url()):
+        if not window.closed and response == "open" and (url := get_url()):
             window.play_video(Gio.File.new_for_uri(url))
 
     dialog.connect("response", responded)
@@ -204,7 +196,7 @@ def _on_screenshot_chosen(
         gfile = dialog.save_finish(result)
     except GLib.Error:
         return
-    if window.play and window.has_video:
+    if not window.closed and window.has_video:
         save_screenshot(window, gfile)
 
 
@@ -234,59 +226,25 @@ def _chosen_files(dialog: Gtk.FileDialog, result: Gio.AsyncResult) -> list[Gio.F
 def on_open_video(
     window: "Window", dialog: Gtk.FileDialog, res: Gio.AsyncResult
 ) -> None:
-    if window.play and (gfiles := _chosen_files(dialog, res)):
+    if not window.closed and (gfiles := _chosen_files(dialog, res)):
         window.play_files(gfiles)
 
 
 def on_add_to_queue(
     window: "Window", dialog: Gtk.FileDialog, res: Gio.AsyncResult
 ) -> None:
-    if window.play and (gfiles := _chosen_files(dialog, res)):
-        window.add_to_queue(gfiles)
-
-
-def use_dropped_files(
-    window: "Window",
-    usable: list[Gio.File],
-    nothing_inside: bool,
-    zone: str,
-    *,
-    originals: list[Gio.File] | None = None,
-) -> None:
-    if window.play is None:
-        return
-    if nothing_inside:
-        window.queue_controls.show_toast(_("No videos in this folder"))
-    subtitles = [gfile for gfile in usable if is_subtitle(gfile)]
-    videos = [gfile for gfile in usable if gfile not in subtitles]
-    if not videos:
-        if subtitles and window.has_video:
-            window.tracks.add_subtitle_files(subtitles)
-        elif subtitles:
-            window.queue_controls.show_toast(
-                _("Open a video first, then drop its subtitles")
-            )
-    elif zone == "queue":
-        window.add_to_queue(videos)
-    else:
-        if originals is None:
-            originals = usable
-        window.play_files(
-            videos, queue_folder=len(originals) == 1 and videos[0] is originals[0]
-        )
-        # With several videos there is no telling which one they belong to.
-        # The player finds subtitles with matching names by itself.
-        window.tracks.pending = subtitles if len(videos) == 1 else ()
+    if not window.closed and (gfiles := _chosen_files(dialog, res)):
+        window.opener.open(gfiles, zone="queue")
 
 
 def show_error(window: "Window", entry: QueueEntry | None, message: str) -> None:
-    def copy_details(*_args) -> None:
-        window.get_clipboard().set(message)
+    def copy_details(*_args: object) -> None:
+        window.get_clipboard().set(diagnostics.redact(message))
         window.queue_controls.show_toast(_("Details copied"))
 
     retry = Adw.ButtonRow(title=_("Try Again"))
     retry.add_css_class("suggested-action")
-    retry.connect("activated", window._try_again)
+    retry.connect("activated", window.queue_controls.retry)
     another = Adw.ButtonRow(
         title=_("Open Another Video…"), action_name="win.open-video"
     )

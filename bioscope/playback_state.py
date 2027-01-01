@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+"""Properties and notifications shared by GTK controls and MPRIS."""
 
 from gi.repository import GObject
 
 from bioscope.play import PlayState
+from bioscope.util.signals import signal
 
 RATES_ALLOWED = (0.5, 0.75, 1.0, 1.25, 1.5, 2.0)
 MIN_RATE = RATES_ALLOWED[0]
@@ -17,13 +19,14 @@ class PlaybackState(GObject.Object):
     volume = GObject.Property(type=float, default=1.0)
     state = GObject.Property(type=object, default=None)
     media_info = GObject.Property(type=object, default=None)
-    position = GObject.Property(type=GObject.TYPE_INT64, default=0)
+    # Nanosecond timestamps need a 64-bit GType. The stubs accept Python classes only.
+    position = GObject.Property(type=GObject.TYPE_INT64, default=0)  # pyright: ignore[reportArgumentType]
     rate = GObject.Property(type=float, default=1.0)
     mute = GObject.Property(type=bool, default=False)
 
-    seeked = GObject.Signal(name="seeked", arg_types=(GObject.TYPE_INT64,))
+    seeked = signal("seeked", GObject.TYPE_INT64)
 
-    def __init__(self, **kwargs):
+    def __init__(self, **kwargs: object) -> None:
         super().__init__(**kwargs)
         self.state = PlayState.STOPPED
 

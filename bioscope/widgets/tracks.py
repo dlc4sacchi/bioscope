@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Select audio and subtitle tracks and control playback loops."""
 
 from collections.abc import Callable, Sequence
 from typing import TYPE_CHECKING
@@ -12,7 +13,7 @@ from bioscope.play import Track
 from bioscope.util.source import SourceId
 from bioscope.utils import nanoseconds_to_timestamp
 
-from .options import delay_label, track_name
+from .track_labels import delay_label, track_name
 from .video_changes import LIMITS
 
 if TYPE_CHECKING:
@@ -42,6 +43,8 @@ def picture_margin(codec: str | None, ratio: float) -> float:
 
 
 class Tracks:
+    """Select tracks and position primary and secondary subtitles."""
+
     def __init__(self, window: "Window") -> None:
         self.play = window.play
         self.osd = window.osd
@@ -91,7 +94,8 @@ class Tracks:
 
     @property
     def _controls_margin(self) -> int:
-        return self.bottom_overlay_box.get_parent().props.margin_bottom
+        parent = self.bottom_overlay_box.get_parent()
+        return parent.get_margin_bottom() if parent else 0
 
     def choose_audio(self, index: int) -> None:
         """Play an audio track, and prefer its language in this window from now on."""
@@ -280,6 +284,8 @@ class Tracks:
 
 
 class Loop:
+    """Manage the start and end points of a repeating segment."""
+
     def __init__(self, window: "Window") -> None:
         self.play = window.play
         self.playback_state = window.playback_state

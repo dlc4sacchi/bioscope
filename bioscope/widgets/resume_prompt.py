@@ -34,7 +34,7 @@ class ResumePrompt:
         self.shown = True
         window.overlays.hide(window.controls_box)
         window.overlays.reveal(window.resume_bin)
-        window._on_motion()
+        window.reveal_controls()
         window.resume_button.grab_focus()
         logger.debug("Asking whether to resume")
 
@@ -47,4 +47,4 @@ class ResumePrompt:
         window.overlays.hide(window.resume_bin)
         window.overlays.reveal(window.controls_box)
         window.set_focus(None)
-        window._on_motion()
+        window.reveal_controls()

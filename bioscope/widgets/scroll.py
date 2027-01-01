@@ -3,7 +3,7 @@
 """Scrolling on the video: to seek, for volume and brightness, and with Ctrl to zoom."""
 
 from collections.abc import Callable
-from typing import TYPE_CHECKING, Protocol
+from typing import TYPE_CHECKING, Protocol, cast
 
 from gi.repository import Gdk, Gtk
 
@@ -33,7 +33,7 @@ class Level(Protocol):
     @property
     def level(self) -> float | None: ...
 
-    def set_level(self, level: float) -> None: ...
+    def set_level(self, level: float, /) -> None: ...
 
 
 class Scroll:
@@ -177,9 +177,15 @@ class Scroll:
         self._let_go_source.remove()
 
 
+class _ScrollEvent(Protocol):
+    """PyGObject exposes the direction on the event instance."""
+
+    def get_relative_direction(self) -> Gdk.ScrollRelativeDirection: ...
+
+
 def _follows_fingers(controller: Gtk.EventControllerScroll) -> bool:
     """Whether scrolling down means moving the fingers down, unlike “natural scrolling”."""
-    event = controller.get_current_event()
+    event = cast(_ScrollEvent | None, controller.get_current_event())
     return (
         not event
         or event.get_relative_direction() != Gdk.ScrollRelativeDirection.INVERTED

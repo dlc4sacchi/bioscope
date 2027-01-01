@@ -4,12 +4,13 @@
 # Kusano Takayuki <https://bsky.app/profile/tkusano.jp>,  2025.
 # Makoto Sakaguchi <ycco34vx@gmail.com>, 2025.
 # 小山田 純 <oyamadajun@outlook.jp>, 2026.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-02-28 11:22+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-03-02 21:16+0900\n"
 "Last-Translator: 小山田 純 <oyamadajun@outlook.jp>\n"
 "Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
@@ -19,139 +20,321 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6 bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "ビデオプレイヤー"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "ビデオを再生"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
 msgstr ""
-"Video;Movie;Film;Clip;Player;Bioscope;ビデオ;動画;ムービー;映画;フィルム;ク"
-"リップ;プレイヤー;プレーヤー;ショータイム;"
+"Video;Movie;Film;Clip;Player;Bioscope;ビデオ;動画;ムービー;映画;フィルム;クリップ;プレイヤー;プレーヤー;ショータイム;"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "新しいウィンドウ"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "動画を手軽に楽しむ"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "集中して動画を視聴"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
 msgid ""
-"Play your favorite movies and video files without hassle. Video Player "
-"features simple playback controls that fade out of your way when you're "
-"watching, fullscreen, adjustable playback speed, multiple language and "
-"subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
 msgstr ""
-"お気に入りの映画や動画ファイルを手間をかけずに再生できます。ビデオプレイヤー"
-"は、視聴中にフェードアウトするシンプルな再生コントロール、フルスクリーン、調"
-"整可能な再生速度、複数の言語と字幕トラック、スクリーンショットなど、快適な視"
-"聴体験に必要なすべてを備えています。"
+"Bioscope "
+"では、動画の再生中に操作ボタンが自動的に隠れます。シークバーにポインターを合わせてフレームやチャプターを確認したり、フォルダー内のエピソードをまとめて再生キューに追加したり、前回の続きから映画を再生したりできます。"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "ビデオを再生するアプリ"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"作業中に小さなウィンドウで動画を見たり、2 "
+"言語の字幕を同時に表示したり、動画のリンクを貼り付けたりできます。元のファイルを変更せずに、明るさや向き、音声のずれを調整できます。"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr "これはベータ版です。Bioscope は GNOME の動画プレーヤー Showtime をベースに、独自に開発されています。"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Bioscope の貢献者"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "シンプルなコントロールが自動的に消える映画を見る"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "新しいポジションにジャンプする前にビデオフレームと章を先見してください"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "プレイリストに全フォルダを追加してビデオの順番を変更します"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "同時に2つの言語で字幕を表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "サブタイトルの外観を選択"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "ビデオ を 小さい 窓 で 見続け"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"ローカル動画やウェブ配信を再生し、シークバーでフレームを確認したり、前回の続きから再生したりできます。初回リリースではピクチャーインピクチャーと 2 "
+"つの字幕トラックにも対応しています。"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "最後のタイムスタンプ位置に表示する内容"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "例: ビデオの総再生時間や残り時間など"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "視覚的な再生制御"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "シンプル、 中、 高度"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "すでに観た動画を公開する方法"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr "再生を再開するか、常に再開するか、または最初から始めるかを尋ねる"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "最近のファイルリストに本地ビデオを追加する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "フォルダ内の他のビデオを再生リストに追加"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "ビデオが公開されたとき"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "スクリーンショットで字幕を表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "0から1までの量"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "ビデオウィンドウの面比を保持する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "窓の面比を維持するには GNOME エクステンションが必要です"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "画像の画像ボタンを表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "画像イン画像モードで進捗バーを表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "16:9 の動画の幅は、画像中画像モードで"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "異なる比例のビデオが同じ領域を占める"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "前方または後方にスキップするボタンを表示する時"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr "プレイリストがあるときにボタンを隠し、常に表示するか、常に隠す"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "ボタンと矢印キーでスキップする秒数"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "プレイリストがあるときに前のボタンを表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "エピソードの入門と終結節を逃す提案"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "進捗バーの章を記入する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "ビデオフレームを進捗バー上に表示する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr "ビデオをスクロールして再生位置、音量、明るさを変更します"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "利用可能な場合、字幕を有効にする"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "優先された字幕言語"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "元の字幕格式化を保存、覆すまたは削除する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr "字幕フォントファミリー 字幕は空にして デフォルトフォントを使用します"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "字幕サイズ"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "字幕の色"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "字幕 — 太字"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "字幕 — 斜体"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "サブタイトルの文字間隔"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "字幕文字の概要幅"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "字幕文字の概要の色"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "サブタイトルの背後にある影の距離"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "サブタイトルの影色、不透明性から始まる"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "字幕の後ろに暗黒の箱を描く"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "サブタイトルの背景色、不透明性から始まる"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "ビデオが再生されているときに新しいウィンドウでファイルを開く"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr "各ビデオの画像切断、色と同期設定を復元する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "アプリケーションが起動したときに前のセッションのビデオを開く"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr "ビデオをクリックすると何もせず、停止して再生を再開する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr "ビデオを右クリックするとメニューが開き、再生を停止するか何もしない"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr "オンラインビデオの最大高度、スクリーン解像度または最高の品質"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "好きなオーディオ言語"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "静かなシーンと騒音なシーン間の音量差を減らす"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "ddcutil を使用して外部モニターの明るさを調整する"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "グラフィックカードを使ってビデオを解読する"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "ビデオを再生中"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1061
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "不明なタイトル"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
-msgid "Undetermined, {} Channel"
-msgid_plural "Undetermined, {} Channels"
-msgstr[0] "不明、{} チャンネル"
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "チャプター {}"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "不明"
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "あらすじをスキップ"
 
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "音声なし"
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "オープニングをスキップ"
 
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "なし"
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "次のエピソード"
 
-#: bioscope/widgets/options.py:122
-msgid "Undetermined Language"
-msgstr "不明な言語"
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "エンドロールをスキップ"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "字幕ファイルを追加…"
-
-#: bioscope/widgets/window.py:182 bioscope/gtk/window.blp:161
-msgid "Play"
-msgstr "再生"
-
-#: bioscope/widgets/window.py:182
-msgid "Pause"
-msgstr "一時停止"
-
-#: bioscope/widgets/window.py:754
-msgid "Details copied"
-msgstr "詳細をコピーしました"
-
-#: bioscope/widgets/window.py:756
-msgid "Copy Technical Details"
-msgstr "技術的な詳細をコピー"
-
-#: bioscope/widgets/window.py:759
-msgid "Try Again"
-msgstr "再試行"
-
-#: bioscope/widgets/window.py:816
-msgid "No plugin available for this media type"
-msgstr "このメディア形式に対応するプラグインがありません"
-
-#: bioscope/widgets/window.py:824
-msgid "Unable to install the required plugin"
-msgstr "必要なプラグインをインストールできません"
-
-#: bioscope/widgets/window.py:831
-msgid "Installing…"
-msgstr "インストール中…"
-
-#: bioscope/widgets/window.py:835
-msgid "“{}” codecs are required to play this video"
-msgstr "このビデオの再生には “{}” コーデックが必要です"
-
-#: bioscope/widgets/window.py:838
-msgid "Install Plugin"
-msgstr "プラグインをインストール"
-
-#: bioscope/widgets/window.py:844
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "このビデオの再生に必要な “{}” コーデックが見つかりませんでした"
-
-#: bioscope/widgets/window.py:854
-msgid "Try Anyway"
-msgstr "再試行"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1040
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
 msgid "translator-credits"
 msgstr ""
 "Kusano Takayuki https://bsky.app/profile/tkusano.jp\n"
@@ -159,199 +342,1532 @@ msgstr ""
 "Makoto Sakaguchi <ycco34vx@gmail.com>\n"
 "小山田 純 <oyamadajun@outlook.jp>"
 
-#: bioscope/widgets/window.py:1095
-msgid "Screenshot captured"
-msgstr "スクリーンショットをキャプチャしました"
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
 
-#: bioscope/widgets/window.py:1097
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "URL を開く"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "ビデオファイルまたは動画を含むウェブページへのリンク。"
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "開く"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "保存されたスクリーンショット"
+
+#: bioscope/widgets/dialogs.py
 msgid "Show in Files"
 msgstr "「ファイル」で表示"
 
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "言語(_L)"
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "スクリーンショットを保存できない"
 
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "字幕(_S)"
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "詳細をコピーしました"
 
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "繰り返し(_R)"
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "再試行"
 
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "回転"
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "別のビデオを開く…"
 
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "再生速度"
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "技術的な詳細をコピー"
 
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "左に回転"
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr "“{}” — ファイルは破損、欠落またはサポートされていないフォーマットで可能である。"
 
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "右に回転"
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "ビデオコーデックをインストール…"
 
-#: bioscope/gtk/options.blp:128
-msgid "Playback Options"
-msgstr "再生オプション"
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "コデックをインストールする方法"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "全般"
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr "「{}」には {} コーデックが必要です。インストール後に Bioscope を開き直してください。"
 
-#: bioscope/gtk/shortcuts-dialog.blp:9
-msgid "Show Shortcuts"
-msgstr "ショートカットを表示"
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "再生を開始します"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
-msgid "Open Video"
-msgstr "ビデオを開く"
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "再生キューに追加"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "ビデオオプション"
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "字幕を追加"
 
-#: bioscope/gtk/shortcuts-dialog.blp:24
-msgid "Take Screenshot"
-msgstr "スクリーンショットを撮る"
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "選択したファイルを読み取れない"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
-msgid "Close Window"
-msgstr "ウィンドウを閉じる"
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "このフォルダには動画はありません"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
-msgid "Quit"
-msgstr "終了"
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "まず動画を開いて 字幕を引っ張って"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
-msgid "Volume"
-msgstr "音量"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
-msgid "Increase Volume"
-msgstr "音量を上げる"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
-msgid "Decrease Volume"
-msgstr "音量を下げる"
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "モノラル"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
-msgid "Mute/Unmute"
-msgstr "ミュート/ミュート解除"
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "ステレオ"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
-msgid "View"
-msgstr "表示"
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "5.1 サラウンド"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
-msgid "Toggle Fullscreen"
-msgstr "全画面表示を切り替え"
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "7.1 サラウンド"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
-msgid "Exit Fullscreen"
-msgstr "全画面表示を終了"
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} チャンネル"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "再生"
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "メディア情報"
 
-#: bioscope/gtk/shortcuts-dialog.blp:81
-msgid "Play/Pause"
-msgstr "再生/一時停止"
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "ファイル"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "10秒戻る"
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "名前"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "10秒進む"
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "場所"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "音量を調整"
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "時間"
 
-#: bioscope/gtk/window.blp:6
-msgid "_New Window"
-msgstr "新しいウィンドウ(_N)"
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "サイズ"
 
-#: bioscope/gtk/window.blp:7
-msgid "_Open…"
-msgstr "開く(_O)…"
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "コンテナー"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "「ファイル」で表示(_F)"
-
-#: bioscope/gtk/window.blp:20
-msgid "Take _Screenshot"
-msgstr "スクリーンショットを撮る(_S)"
-
-#: bioscope/gtk/window.blp:27
-msgid "_Keyboard Shortcuts"
-msgstr "キーボードショートカット(_K)"
-
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "ビデオプレイヤーについて(_A)"
-
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "動画ファイルをドロップして再生"
-
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
-msgid "Main Menu"
-msgstr "メインメニュー"
-
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "ビデオを視聴"
-
-#: bioscope/gtk/window.blp:86
-msgid "Drag and drop videos here"
-msgstr "ビデオをここにドラッグ＆ドロップ"
-
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "開く…"
-
-#: bioscope/gtk/window.blp:102
-msgid "Unable to Play Video"
-msgstr "ビデオを再生できません"
-
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "プラグインが見つかりません"
-
-#: bioscope/gtk/window.blp:269
-msgid "Toggle Duration/Remaining"
-msgstr "総再生時間/残り時間を切り替え"
-
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "再開"
-
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "最初から再生"
-
-#: bioscope/gtk/window.blp:551
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
 msgid "Video"
 msgstr "ビデオ"
 
-#: bioscope/gtk/window.blp:561
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "解像度"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "コーデック"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "フレームレート"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "ビットレート"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "色"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "デコード"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "ハードウェア ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "ソフトウェア"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "音声"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "チャンネル"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "サンプリングレート"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_音声"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "字幕(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "チャプタ(_C)"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "映像(_P)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "ここから繰り返す(_L)"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "ここまで繰り返す(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "繰り返しを停止(_L)"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "速度"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "この動画の変更をリセット(_R)"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "遅延"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "音声なし"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "音声ファイルを追加…(_F)"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "オフ(_O)"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "第2字幕(_E)"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "字幕ファイルの追加…(_F)"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "高さ"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_スタイル…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "シークバーに表示(_M)"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "自動"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "オフ"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "埋める"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "アスペクト比(_S)"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "切り抜き(_C)"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "ズーム"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "回転"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "水平方向反転"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "垂直方向反転"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "反転"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "明るさ"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "コントラスト"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "彩度"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "ガンマ"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "色相"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "{}秒戻る"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "{}秒進む"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "主窓に戻る"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "ピクチャーインピクチャー"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "音声出力はありません"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "音声なし サポートされていないオーディオフォーマット ({})。"
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "ビデオコーデックを取得"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "「{}」には {} が必要です"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "ビデオを再生できない “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "ビデオと同じ比例で窓を保持する"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr "窓がタイル、最大化またはフルスクリーンモードでない限り、黒いバーはありません"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "PiP Corner 拡張機能が必要です"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "外部モニターの明るさ"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "インストール…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "ddcutil が必要です"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "ddcutil で調整します"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr "モニターにアクセスできない. コンピューターを再起動してみてください。"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "オープニングビデオ"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "新しいウィンドウでファイルを開く"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "ビデオが既に再生されているとき"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "フォルダー全体をキューに追加"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "ビデオを開くと、同じフォルダに他のビデオも追加されます"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "前回見た動画"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "指示を求める"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "再開"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "最初から再生"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "1分以上観たのにビデオを終わらなかった場合"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "各ビデオの設定を覚えておいてください"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "例えば、画像の切断、色や字幕の遅延"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "最後のビデオを再開する"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "アプリケーションが起動したときに再生リストを復元する"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "ビデオ再生履歴を保存する"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "ウィンドウ"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "選択された言語 (en、 pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "音量を均一にする"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "静かに話す音量を増やし、騒々しい場面を減らす"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "ハードウェアデコーディング"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "ビデオが視覚障害がある場合は、このオプションを無効にします"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "オンラインビデオ品質"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "スクリーン解像度を一致させる"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "ベスト"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "低品質の動画がより速く再生される"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "スクリーンショットに字幕を追加する"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "マウスとメニュー"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "クリック"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "何もしない"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "演奏または休憩"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "満画面モードに切り替えるにはダブルクリック"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "マウスの右クリック"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "オプションを表示"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "見られるオプション"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "シンプル"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "中"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "高度"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "再生オプションメニュー"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "ビデオをスクロールする"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr "横にスクロールして再生位置を変更します。ビデオの右半分の音量や明るさを調整するために垂直にスクロールしてください。"
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "ボタン"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "早戻し・早送りボタン"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "プレイリストがあるときに隠す"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "いつも見せてくれ"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "絶対に表示しない"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "前と次のボタンは"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "プレイリストがあるときに表示される"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "紹介をスキップするボタン"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "章のタイトルのエピソード"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "再生位置を変更する"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "時間間隔"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "ボタンまたは矢印キーを使用してスキップする秒"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "進捗バーの前見"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "マウスのポインタの下にビデオフレームを表示する"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "進捗バーの章"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "各章の初めに小さな隙間"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "位置"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr "GNOME は、すべての作業場や角にウィンドウを保持するために拡張機能が必要です"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "PiP Corner を入手"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "PiP Corner 拡張機能を通じて他のアプリと共有されます"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "左上"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "上右"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "左下"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "下右"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "常に最前面に配置する"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "すべての作業場において"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "スクリーンコーナー"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "辺から距離"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "画面の窓"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "幅"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "最後のウィンドウサイズを使用"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "シークバー"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "画像のボタンは"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "窓の隅に"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "設定"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "全般"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "再生"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "コントロール"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
 msgid "Subtitles"
 msgstr "字幕"
 
-#~ msgid "File"
-#~ msgstr "ファイル"
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "プレイリストが変更"
 
-#~ msgid "Window"
-#~ msgstr "ウィンドウ"
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "「{}」を再生キューに追加しました"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "{} 本の動画を再生キューに追加しました"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "「{}」を削除しました"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "プレイリストがクリア"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "元に戻す"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "再生キュー"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "シャッフル"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "再生キューに追加…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "再生キューを消去"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "この動画をリピート"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "再生キュー全体をリピート"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "リピートしない"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "次の動画 ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} 時間 {} 分"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} 分"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "{} 番目に移動しました"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "上へ(_U)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "下へ(_D)"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_削除"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "追加のオプション"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "再生失敗"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "再生中"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "今日"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "昨日"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%B%-d日"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "再生履歴"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "消去…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "再生履歴がない"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "ビデオはここで表示されます"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "歴史から削除"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "残り {} 分"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "記録がはっきりした?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "ビデオファイルは削除されない。"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "消去"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "ミュート"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "元のサイズの割合"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "リセット"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "フォント"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "影"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "影の色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "外観をリセット"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "外観"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "アウトライン"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "各文字の周りの境界線"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "アウトラインの色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "背景"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "影ではなく箱を表示する"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "背景色"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "太字"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "斜体"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "文字間隔"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "字幕は独自のフォーマットで"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "元のフォーマットを保持する"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "私のフォントと色を使って"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "すべてのフォーマットを削除して私のスタイルを適用"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr "DVD の よう な 画像 に 基づく サブタイトルは、常に 原装 を 保つ"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "言語"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "字幕がある場合は表示する"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "サブタイトルのプレビュー"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "サブタイトルはこうなります"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "Undetermined, {} Channel"
+msgid_plural "Undetermined, {} Channels"
+msgstr[0] "不明、{} チャンネル"
+
+#: bioscope/widgets/track_labels.py
+msgid "Undetermined Language"
+msgstr "不明な言語"
+
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "字幕オフ"
+
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "第2字幕オフ"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "字幕なし"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "字幕 {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "このオーディオファイルを読み取れない"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "サブタイトルのファイルを読み取れませんでした"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "{} から繰り返す"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "繰り返しオフ"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "字幕の高さ"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "埋める"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "切り抜き"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "反転"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "オーディオの遅延"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "字幕の遅延"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "アスペクト比"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "ズーム"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "回転"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "明るさ"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "コントラスト"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "彩度"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "ガンマ"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "色相"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
+msgid "Play"
+msgstr "再生"
+
+#: bioscope/widgets/window.py
+msgid "Pause"
+msgstr "一時停止"
+
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "フォルダーを開く"
+
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback Options"
+msgstr "再生オプション"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Shortcuts"
+msgstr "ショートカットを表示"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Open Video"
+msgstr "ビデオを開く"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Take Screenshot"
+msgstr "スクリーンショットを撮る"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "新しいウィンドウ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Close Window"
+msgstr "ウィンドウを閉じる"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Quit"
+msgstr "終了"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
+msgid "Volume"
+msgstr "音量"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Volume"
+msgstr "音量を上げる"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Volume"
+msgstr "音量を下げる"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Mute/Unmute"
+msgstr "ミュート/ミュート解除"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "View"
+msgstr "表示"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Toggle Fullscreen"
+msgstr "全画面表示を切り替え"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Exit Fullscreen"
+msgstr "全画面表示を終了"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Play/Pause"
+msgstr "再生/一時停止"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "戻る"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "順方向にシーク"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "再生速度を減らせる"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "再生速度を増やす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "前回のビデオフレーム"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "次のフレーム"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "区間を繰り返す"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "オープニングをスキップ / エンドロールをスキップ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "前のチャプター"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "次のチャプター"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "再生キューを表示"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "前回のビデオ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "次のビデオ"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "プレイリストの最後の変更を取り消す"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "ビデオを上下に移動する"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "ビデオを削除する"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "オーディオと字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "次の音声トラック"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "前の音声トラック"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "字幕を表示または隠す"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "前回のサブタイトルの表示"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "後でサブタイトルの表示"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "次の字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "前の字幕"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "第2字幕を切り替える"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "映像"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "拡大"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "縮小"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "拡大率を元に戻す"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "コントラストを減らす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "コントラストを増やす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "亮度を低下させる"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "亮度を増やす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "ガンマの減少"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "ガンマを増やす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "色の飽和度を減らす"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "色の飽和度を増やす"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "ミュート"
+
+#: bioscope/resources/ui/window.blp
+msgid "_New Window"
+msgstr "新しいウィンドウ(_N)"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Open…"
+msgstr "開く(_O)…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_フォルダーを開く…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "_URL を開く…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_再生履歴"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "再生キューに追加…(_Q)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "「ファイル」で表示(_L)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_メディア情報"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "ピクチャーインピクチャー(_P)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Take _Screenshot"
+msgstr "スクリーンショットを撮る(_S)"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Keyboard Shortcuts"
+msgstr "キーボードショートカット(_K)"
+
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_設定"
+
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "情報 Bioscope(_A)"
+
+#: bioscope/resources/ui/window.blp
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+#: bioscope/resources/ui/window.blp
+msgid "Drag and drop videos here"
+msgstr "ビデオをここにドラッグ＆ドロップ"
+
+#: bioscope/resources/ui/window.blp
+msgid "Unable to Play Video"
+msgstr "ビデオを再生できません"
+
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "コーデックが見つかりません"
+
+#: bioscope/resources/ui/window.blp
+msgid "Toggle Duration/Remaining"
+msgstr "総再生時間/残り時間を切り替え"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "音声ファイルを追加"
+
+#~ msgid "Video Player"
+#~ msgstr "ビデオプレイヤー"
+
+#~ msgid "Watch without distraction"
+#~ msgstr "集中して動画を視聴"
+
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "お気に入りの映画や動画ファイルを手間をかけずに再生できます。ビデオプレイヤーは、視聴中にフェードアウトするシンプルな再生コントロール、フルスクリーン、調整可能な再生速度、複数の言語と字幕トラック、スクリーンショットなど、快適な視聴体験に必要なすべてを備えています。"
+
+#~ msgid "The app playing a video"
+#~ msgstr "ビデオを再生するアプリ"
+
+#~ msgid "Undetermined"
+#~ msgstr "不明"
+
+#~ msgid "None"
+#~ msgstr "なし"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "字幕ファイルを追加…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "このメディア形式に対応するプラグインがありません"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "必要なプラグインをインストールできません"
+
+#~ msgid "Installing…"
+#~ msgstr "インストール中…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "このビデオの再生には “{}” コーデックが必要です"
+
+#~ msgid "Install Plugin"
+#~ msgstr "プラグインをインストール"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "このビデオの再生に必要な “{}” コーデックが見つかりませんでした"
+
+#~ msgid "Try Anyway"
+#~ msgstr "再試行"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "スクリーンショットをキャプチャしました"
+
+#~ msgid "_Language"
+#~ msgstr "言語(_L)"
+
+#~ msgid "_Repeat"
+#~ msgstr "繰り返し(_R)"
+
+#~ msgid "Playback Speed"
+#~ msgstr "再生速度"
+
+#~ msgid "Rotate Left"
+#~ msgstr "左に回転"
+
+#~ msgid "Rotate Right"
+#~ msgstr "右に回転"
+
+#~ msgid "Video Options"
+#~ msgstr "ビデオオプション"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "10秒戻る"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "10秒進む"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "音量を調整"
+
+#~ msgid "Show in _Files"
+#~ msgstr "「ファイル」で表示(_F)"
+
+#~ msgid "_About Video Player"
+#~ msgstr "ビデオプレイヤーについて(_A)"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "動画ファイルをドロップして再生"
+
+#~ msgid "Watch Videos"
+#~ msgstr "ビデオを視聴"
+
+#~ msgid "Open…"
+#~ msgstr "開く…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "プラグインが見つかりません"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "キーボードショートカット"

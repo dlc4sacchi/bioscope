@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlparse
 from gi.repository import Gio, GLib
 
 from bioscope.play_queue import QueueEntry
-from bioscope.utils import media_uri
+from bioscope.utils import is_json_array, is_json_object, media_uri
 
 MAX_ENTRIES = 500
 
@@ -47,19 +47,21 @@ def read_playlist(process: Gio.Subprocess, uri: str) -> tuple[list[QueueEntry], 
     """Collect playable web URLs and locate the requested video among them."""
     try:
         _, output, _ = process.communicate()
+        if output is None:
+            return [], 0
         data = json.loads(output.get_data() or b"")
     except (GLib.Error, ValueError, RecursionError):
         return [], 0
-    if not isinstance(data, dict) or not isinstance(data.get("entries"), list):
+    if not is_json_object(data) or not is_json_array(items := data.get("entries")):
         return [], 0
     address = urlparse(uri)
     wanted = parse_qs(address.query).get("v", [None])[0]
     if address.hostname == "youtu.be":
         wanted = address.path.strip("/")
-    entries = []
+    entries: list[QueueEntry] = []
     start = None
-    for item in data["entries"][:MAX_ENTRIES]:
-        if not isinstance(item, dict) or item.get("availability") not in (
+    for item in items[:MAX_ENTRIES]:
+        if not is_json_object(item) or item.get("availability") not in (
             None,
             "public",
             "unlisted",

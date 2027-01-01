@@ -28,6 +28,9 @@ class _Monitor:
     bus: str
     level: float
     maximum: int
+    sending: bool = False
+    wanted: float | None = None
+    revision: int = 0
 
 
 def ddcutil_installed() -> bool:
@@ -50,21 +53,26 @@ class ExternalBrightness:
     def __init__(self, window: Gtk.Window) -> None:
         self._window = window
         self._monitors: dict[str, _Monitor] = {}
-        # Only the newest level is worth sending
-        self._wanted: float | None = None
-        self._sending = False
+        self._scan = 0
         window.connect("notify::is-active", self.read)
 
     def read(self, *_args: object) -> None:
         """Find the monitors and their levels, if they are wanted."""
-        if not self._window.is_active():
+        if (
+            not state_settings.get_boolean("external-brightness")
+            or not ddcutil_installed()
+        ):
+            self._scan += 1
+            self._monitors.clear()
             return
-        if state_settings.get_boolean("external-brightness") and ddcutil_installed():
-            _run(self._on_detected, "detect", "--brief")
-        else:
-            self._monitors = {}
+        if self._window.is_active():
+            self._scan += 1
+            scan = self._scan
+            _run(lambda output: self._on_detected(scan, output), "detect", "--brief")
 
-    def _on_detected(self, output: str | None) -> None:
+    def _on_detected(self, scan: int, output: str | None) -> None:
+        if scan != self._scan:
+            return
         found = {
             # Without the letter that only the kernel uses
             connector.replace("HDMI-A-", "HDMI-"): bus
@@ -76,35 +84,48 @@ class ExternalBrightness:
             if found.get(connector) == monitor.bus
         }
         for connector, bus in found.items():
+            self._read_level(scan, connector, bus)
 
-            def read(output: str | None, connector=connector, bus=bus) -> None:
-                if match := VALUE.search(output or ""):
-                    value, maximum = map(int, match.groups())
-                    self._monitors[connector] = _Monitor(bus, value / maximum, maximum)
+    def _read_level(self, scan: int, connector: str, bus: str) -> None:
+        monitor = self._monitors.get(connector)
+        if monitor and monitor.sending:
+            return
+        revision = monitor.revision if monitor else 0
 
-            _run(read, "getvcp", FEATURE, "--brief", "--bus", bus)
+        def read(output: str | None) -> None:
+            # A write can start and finish while getvcp is still running.
+            if scan != self._scan or (monitor and monitor.revision != revision):
+                return
+            if match := VALUE.search(output or ""):
+                value, maximum = map(int, match.groups())
+                self._monitors[connector] = _Monitor(bus, value / maximum, maximum)
+
+        _run(read, "getvcp", FEATURE, "--brief", "--bus", bus)
 
     def level(self, connector: str) -> float | None:
         """From 0 to 1, or `None` if this monitor can't be adjusted."""
         if not (monitor := self._monitors.get(connector)):
             return None
-        return monitor.level if self._wanted is None else self._wanted
+        return monitor.level if monitor.wanted is None else monitor.wanted
 
     def set_level(self, connector: str, level: float) -> None:
-        self._wanted = level
-        if not self._sending:
-            self._send(connector)
+        if monitor := self._monitors.get(connector):
+            monitor.revision += 1
+            monitor.wanted = level
+            if not monitor.sending:
+                self._send(connector, monitor)
 
-    def _send(self, connector: str) -> None:
-        level, self._wanted = self._wanted, None
-        if level is None or not (monitor := self._monitors.get(connector)):
+    def _send(self, connector: str, monitor: _Monitor) -> None:
+        # Coalesce only writes to the same physical monitor.
+        level, monitor.wanted = monitor.wanted, None
+        if level is None or self._monitors.get(connector) is not monitor:
             return
         monitor.level = level
-        self._sending = True
+        monitor.sending = True
 
         def done(_output: str | None) -> None:
-            self._sending = False
-            self._send(connector)
+            monitor.sending = False
+            self._send(connector, monitor)
 
         value = str(round(level * monitor.maximum))
         _run(done, "setvcp", FEATURE, value, "--noverify", "--bus", monitor.bus)

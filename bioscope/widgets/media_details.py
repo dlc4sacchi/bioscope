@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+"""Format container, video and audio metadata for the information dialog."""
 
 from typing import TYPE_CHECKING
 

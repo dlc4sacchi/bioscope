@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Register window actions and enable shortcuts according to focus."""
 
 from collections.abc import Callable, Sequence
 from functools import partial
@@ -24,11 +25,11 @@ def create_actions(window: "Window") -> None:
 
     def add(
         name: str,
-        callback: Callable[[Gio.SimpleAction, GLib.Variant], None],
+        callback: Callable[[], object],
         shortcuts: Sequence[str] | None = None,
     ) -> Gio.SimpleAction:
         action = Gio.SimpleAction.new(name, None)
-        action.connect("activate", callback)
+        action.connect("activate", lambda *_: callback())
         window.add_action(action)
 
         if shortcuts and (app := window.props.application):
@@ -46,7 +47,7 @@ def create_actions(window: "Window") -> None:
 
         return action
 
-    def _set_plain_shortcuts(self, *_args) -> None:
+    def _set_plain_shortcuts(*_args: object) -> None:
         """Turn the shortcuts without a modifier key on or off."""
         if not (app := window.props.application):
             return
@@ -60,12 +61,16 @@ def create_actions(window: "Window") -> None:
             app.set_accels_for_action(f"win.{name}", active)
 
     # Panels and dialogs need the arrow keys, space, Escape and letters for themselves
-    popovers = (
-        window.queue_panel,
-        *window.options.popovers,
-        window.sound_options.popover,
-        window.video_primary_menu_button.get_popover(),
-        window.placeholder_primary_menu_button.get_popover(),
+    popovers = tuple(
+        p
+        for p in (
+            window.queue_panel,
+            *window.options.popovers,
+            window.sound_options.popover,
+            window.video_primary_menu_button.get_popover(),
+            window.placeholder_primary_menu_button.get_popover(),
+        )
+        if p is not None
     )
     for popover in popovers:
         popover.connect("map", _set_plain_shortcuts)
@@ -75,47 +80,47 @@ def create_actions(window: "Window") -> None:
 
     add(
         "close-window",
-        lambda *_: window.close(),
+        window.close,
         ("<primary>w", "q"),
     )
 
     add(
         "about",
-        lambda *_: dialogs.present_about_dialog(window),
+        partial(dialogs.present_about_dialog, window),
     )
 
     add(
         "preferences",
-        lambda *_: dialogs.present_preferences(window),
+        partial(dialogs.present_preferences, window),
         ("<primary>comma",),
     )
     add(
         "subtitle-style",
-        lambda *_: dialogs.present_preferences(window, "subtitles"),
+        lambda: dialogs.present_preferences(window, "subtitles"),
     )
 
     add(
         "media-information",
-        lambda *_: dialogs.show_media_details(window),
+        partial(dialogs.show_media_details, window),
         ("<primary>i",),
     )
 
-    add("cycle-repeat", lambda *_: window.queue_controls.cycle_repeat())
-    add("undo-queue", lambda *_: window.queue_controls.undo_queue(), ("<primary>z",))
-    add("clear-queue", lambda *_: window.queue_controls.clear_queue())
+    add("cycle-repeat", window.queue_controls.cycle_repeat)
+    add("undo-queue", window.queue_controls.undo_queue, ("<primary>z",))
+    add("clear-queue", window.queue_controls.clear_queue)
     add(
         "next-video",
-        lambda *_: window.queue_controls.play_next(),
+        window.queue_controls.play_next,
         ("<primary>Right", "n"),
     )
     add(
         "previous-video",
-        lambda *_: window.queue_controls.play_previous(),
+        window.queue_controls.play_previous,
         ("<primary>Left", "b"),
     )
     add(
         "add-to-queue",
-        lambda *_: window.add_to_queue_dialog.open_multiple(
+        lambda: window.add_to_queue_dialog.open_multiple(
             window, None, partial(dialogs.on_add_to_queue, window)
         ),
         ("<primary><shift>o",),
@@ -128,27 +133,31 @@ def create_actions(window: "Window") -> None:
     )
     window.add_action(shuffle_action)
 
-    add("toggle-pip", lambda *_: window.pip.toggle(), ("i",))
-    add("loop-part", lambda *_: window.loop.cycle(), ("l",))
-    add("previous-frame", lambda *_: window._step_frame("frame-back-step"), ("comma",))
-    add("next-frame", lambda *_: window._step_frame("frame-step"), ("period",))
-    add("toggle-subtitles", lambda *_: window.tracks.toggle_subtitles(), ("c",))
-    add("subtitles-earlier", lambda *_: window.tracks.shift_subtitles(-100), ("z",))
-    add("subtitles-later", lambda *_: window.tracks.shift_subtitles(100), ("x",))
+    add("toggle-pip", window.pip.toggle, ("i",))
+    add("loop-part", window.loop.cycle, ("l",))
+    add(
+        "previous-frame",
+        lambda: window.session.step_frame("frame-back-step"),
+        ("comma",),
+    )
+    add("next-frame", lambda: window.session.step_frame("frame-step"), ("period",))
+    add("toggle-subtitles", window.tracks.toggle_subtitles, ("c",))
+    add("subtitles-earlier", lambda: window.tracks.shift_subtitles(-100), ("z",))
+    add("subtitles-later", lambda: window.tracks.shift_subtitles(100), ("x",))
 
-    add("next-subtitles", lambda *_: window.tracks.step_subtitles(1), ("v",))
+    add("next-subtitles", lambda: window.tracks.step_subtitles(1), ("v",))
     add(
         "previous-subtitles",
-        lambda *_: window.tracks.step_subtitles(-1),
+        lambda: window.tracks.step_subtitles(-1),
         ("<shift>v",),
     )
     add(
         "next-second-subtitles",
-        lambda *_: window.tracks.step_second_subtitles(),
+        window.tracks.step_second_subtitles,
         ("u",),
     )
-    add("next-audio", lambda *_: window.tracks.step_audio(1), ("a",))
-    add("previous-audio", lambda *_: window.tracks.step_audio(-1), ("<shift>a",))
+    add("next-audio", lambda: window.tracks.step_audio(1), ("a",))
+    add("previous-audio", lambda: window.tracks.step_audio(-1), ("<shift>a",))
 
     # The same keys as in mpv
     for color, less, more in (
@@ -160,94 +169,93 @@ def create_actions(window: "Window") -> None:
         for name, key, step in (("less", less, -5), ("more", more, 5)):
             add(
                 f"{name}-{color}",
-                lambda *_, color=color, step=step: window.changes.step_color(
-                    color, step
-                ),
+                partial(window.changes.step_color, color, step),
                 (key,),
             )
     add(
         "zoom-in",
-        lambda *_: window.changes.zoom_by(0.1),
+        lambda: window.changes.zoom_by(0.1),
         ("plus", "equal", "KP_Add"),
     )
-    add("zoom-out", lambda *_: window.changes.zoom_by(-0.1), ("minus", "KP_Subtract"))
-    add("reset-zoom", lambda *_: window.changes.reset_zoom(), ("0", "KP_0"))
+    add("zoom-out", lambda: window.changes.zoom_by(-0.1), ("minus", "KP_Subtract"))
+    add("reset-zoom", window.changes.reset_zoom, ("0", "KP_0"))
+
+    def on_mouse_button(action: str, *_args: object) -> None:
+        window.activate_action(action)
 
     for button, action in (
         (MOUSE_BACK, "win.previous-video"),
         (MOUSE_FORWARD, "win.next-video"),
     ):
         click = Gtk.GestureClick(button=button)
-        click.connect(
-            "pressed", lambda *_, action=action: window.activate_action(action)
-        )
+        click.connect("pressed", partial(on_mouse_button, action))
         window.video_overlay.add_controller(click)
 
     add(
         "leave-fullscreen",
-        lambda *_: window.unfullscreen(),
+        window.unfullscreen,
         ("Escape",),
     )
 
     add(
         "toggle-fullscreen",
-        lambda *_: window._toggle_fullscreen(),
+        window.toggle_fullscreen,
         ("F11", "f"),
     )
 
     add(
         "toggle-playback",
-        lambda *_: window.toggle_play_pause(),
+        window.session.toggle_play_pause,
         ("p", "k", "space"),
     )
 
     add(
         "increase-volume",
-        lambda *_: window.audio.step_volume(0.05),
+        lambda: window.audio.step_volume(0.05),
         ("Up",),
     )
 
     add(
         "decrease-volume",
-        lambda *_: window.audio.step_volume(-0.05),
+        lambda: window.audio.step_volume(-0.05),
         ("Down",),
     )
 
     add(
         "toggle-mute",
-        lambda *_: window.audio.toggle_mute(),
+        window.audio.toggle_mute,
         ("m",),
     )
 
     add(
         "backwards",
-        lambda *_: window.seeking.seek_by(-state_settings.get_int("seek-step")),
+        lambda: window.seeking.seek_by(-state_settings.get_int("seek-step")),
         ("Left",),
     )
 
     add(
         "forwards",
-        lambda *_: window.seeking.seek_by(state_settings.get_int("seek-step")),
+        lambda: window.seeking.seek_by(state_settings.get_int("seek-step")),
         ("Right",),
     )
 
     add(
         "previous-chapter",
-        lambda *_: window.chapter_controls.previous(),
+        window.chapter_controls.previous,
         ("<shift>Left", "<primary>Page_Up"),
     ).props.enabled = False
 
     add(
         "next-chapter",
-        lambda *_: window.chapter_controls.next(),
+        window.chapter_controls.next,
         ("<shift>Right", "<primary>Page_Down"),
     ).props.enabled = False
 
-    add("skip-chapter", lambda *_: window.chapter_controls.skip(), ("s",))
+    add("skip-chapter", window.chapter_controls.skip, ("s",))
 
     add(
         "decrease-rate",
-        lambda *_: window.audio.step_rate(-1),
+        lambda: window.audio.step_rate(-1),
         (
             "bracketleft",
             "less",
@@ -256,7 +264,7 @@ def create_actions(window: "Window") -> None:
 
     add(
         "increase-rate",
-        lambda *_: window.audio.step_rate(1),
+        lambda: window.audio.step_rate(1),
         (
             "bracketright",
             "greater",
@@ -265,30 +273,30 @@ def create_actions(window: "Window") -> None:
 
     add(
         "rotate-left",
-        lambda *_: window.changes.rotate(-90),
+        lambda: window.changes.rotate(-90),
     )
 
     add(
         "rotate-right",
-        lambda *_: window.changes.rotate(90),
+        lambda: window.changes.rotate(90),
     )
 
     add(
         "screenshot",
-        lambda *_args: dialogs.screenshot(window),
+        partial(dialogs.screenshot, window),
         ("<primary><alt>s",),
     ).props.enabled = False
 
     add(
         "show-in-files",
-        lambda *_: Gtk.FileLauncher.new(window.playing_gfile).open_containing_folder(
+        lambda: Gtk.FileLauncher.new(window.playing_gfile).open_containing_folder(
             window, None, None
         ),
     ).props.enabled = False
 
     add(
         "open-video",
-        lambda *_: window.open_video_dialog.open_multiple(
+        lambda: window.open_video_dialog.open_multiple(
             window, None, partial(dialogs.on_open_video, window)
         ),
         ("<primary>o",),
@@ -296,26 +304,26 @@ def create_actions(window: "Window") -> None:
 
     add(
         "open-folder",
-        lambda *_: Gtk.FileDialog(title=_("Open Folder")).select_folder(
+        lambda: Gtk.FileDialog(title=_("Open Folder")).select_folder(
             window, None, partial(dialogs.on_open_folder, window)
         ),
         ("<primary><shift>f",),
     )
 
-    add("show-history", lambda *_: dialogs.show_history(window), ("<primary>h",))
+    add("show-history", partial(dialogs.show_history, window), ("<primary>h",))
 
-    add("open-url", lambda *_: dialogs.ask_for_url(window), ("<primary>l",))
+    add("open-url", partial(dialogs.ask_for_url, window), ("<primary>l",))
 
     add(
         "show-queue",
-        lambda *_: window.queue_controls.show_queue(),
+        window.queue_controls.show_queue,
         ("<primary>j",),
     )
 
-    add("add-audio", lambda *_: dialogs.open_choose_audio(window))
+    add("add-audio", partial(dialogs.open_choose_audio, window))
     add(
         "choose-subtitles",
-        lambda *_: dialogs.open_choose_subtitles(window),
+        partial(dialogs.open_choose_subtitles, window),
     )
 
 

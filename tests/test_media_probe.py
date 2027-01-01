@@ -75,7 +75,7 @@ class Probe(unittest.TestCase):
         process = subprocess.Popen
         running = []
 
-        def spawn(*args, **kwargs):
+        def spawn(*_args, **kwargs):
             child = process(
                 [sys.executable, "-B", "-c", "import time; time.sleep(20)"], **kwargs
             )

@@ -24,10 +24,12 @@ _INPUT_OPTIONS = (
     "-protocol_whitelist",
     "file",
     "-format_whitelist",
-    "mov,matroska,avi,asf,flv,live_flv,mpeg,mpegts,mpegtsraw,mpegvideo,m4v,"
-    "ogg,rm,mxf,asf_o,flac,wav,aac,mp3,ac3,eac3,dts,ape,wv,amr,aiff,"
-    "h264,hevc,vvc,av1,ivf,vp8,vp9,vc1,dv,gxf,nut,wtv,yuv4mpegpipe,"
-    "gif,apng,webp_pipe,mjpeg,mj2,smk,bink,roq,flic,swf,film_cpk,3dostr",
+    (
+        "mov,matroska,avi,asf,flv,live_flv,mpeg,mpegts,mpegtsraw,mpegvideo,m4v,"
+        "ogg,rm,mxf,asf_o,flac,wav,aac,mp3,ac3,eac3,dts,ape,wv,amr,aiff,"
+        "h264,hevc,vvc,av1,ivf,vp8,vp9,vc1,dv,gxf,nut,wtv,yuv4mpegpipe,"
+        "gif,apng,webp_pipe,mjpeg,mj2,smk,bink,roq,flic,swf,film_cpk,3dostr"
+    ),
 )
 
 
@@ -61,7 +63,8 @@ def cached_thumbnail(gfile: Gio.File, width: int) -> Gdk.Texture | None:
                 path := info.get_attribute_byte_string(path_key)
             ):
                 image = GdkPixbuf.Pixbuf.new_from_file_at_scale(path, width, -1, True)
-                return Gdk.Texture.new_for_pixbuf(image)
+                if image is not None:
+                    return Gdk.Texture.new_for_pixbuf(image)
         except GLib.Error:
             continue
     return None
@@ -86,9 +89,9 @@ def _save(file: Path, data: bytes) -> None:
 class _Job:
     """Only this object crosses threads. Widget callbacks stay with the probe."""
 
-    def __init__(self, generation: int):
+    def __init__(self, generation: int) -> None:
         self.generation = generation
-        self.process: subprocess.Popen | None = None
+        self.process: subprocess.Popen[bytes] | None = None
         self.cancelled = False
 
     def cancel(self) -> None:
@@ -124,7 +127,7 @@ class _Job:
             finally:
                 self.process = None
 
-    def read(self, path: str, width: int, position: int):
+    def read(self, path: str, width: int, position: int) -> int | Gdk.Texture | None:
         if self.cancelled or not os.path.isabs(path):
             return None
         try:
@@ -167,11 +170,17 @@ class _Job:
             return texture
         return None
 
-    def work(self, owner, key, position):
+    def work(
+        self,
+        owner: weakref.ReferenceType["MediaProbe"],
+        key: tuple[str, int],
+        position: int,
+    ) -> None:
         if self.cancelled:
             return
         try:
-            value = self.read(*key, position)
+            path, width = key
+            value = self.read(path, width, position)
         except Exception:
             if not self.cancelled:
                 logger.exception("Cannot probe %s", key[0])
@@ -179,20 +188,16 @@ class _Job:
         if not self.cancelled:
             GLib.idle_add(self.finish, owner, key, value)
 
-    def finish(self, owner, key, value):
+    def finish(
+        self,
+        owner: weakref.ReferenceType["MediaProbe"],
+        key: tuple[str, int],
+        value: int | Gdk.Texture | None,
+    ) -> None:
         probe = owner()
         if self.cancelled or probe is None:
             return
-        path, width = key
-        _, callbacks = probe._jobs.pop(key)
-        cache = probe.covers if width else probe.durations
-        cache[path] = value
-        if width and len(cache) > 48:
-            del cache[next(iter(cache))]
-        for callback in callbacks:
-            if probe._generation != self.generation:
-                break
-            callback()
+        probe.complete(self, key, value)
 
 
 class MediaProbe:
@@ -201,7 +206,7 @@ class MediaProbe:
     def __init__(self) -> None:
         self.durations: dict[str, int | None] = {}
         self.covers: dict[str, Gdk.Texture | None] = {}
-        self._jobs: dict[tuple[str, int], tuple[_Job, list[Callable]]] = {}
+        self._jobs: dict[tuple[str, int], tuple[_Job, list[Callable[[], None]]]] = {}
         self._generation = 0
 
     def request_duration(self, path: str, done: Callable[[], None]) -> None:
@@ -222,6 +227,25 @@ class MediaProbe:
         _WORKERS.submit(
             job.work, weakref.ref(self), key, (self.durations.get(path) or 0) // 10
         )
+
+    def complete(
+        self, job: _Job, key: tuple[str, int], value: int | Gdk.Texture | None
+    ) -> None:
+        """Cache the result and notify rows still waiting for this job."""
+        path, width = key
+        _, callbacks = self._jobs.pop(key)
+        if width:
+            assert not isinstance(value, int)
+            self.covers[path] = value
+            if len(self.covers) > 48:
+                del self.covers[next(iter(self.covers))]
+        else:
+            assert value is None or isinstance(value, int)
+            self.durations[path] = value
+        for callback in callbacks:
+            if self._generation != job.generation:
+                break
+            callback()
 
     def keep_visible(self, paths: set[str]) -> None:
         """Drop stale requests when rows are recycled during fast scrolling."""

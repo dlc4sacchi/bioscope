@@ -36,7 +36,7 @@ class ScreenBrightness:
             self._on_proxy,
         )
 
-    def _on_proxy(self, _source: None, result: Gio.AsyncResult) -> None:
+    def _on_proxy(self, _source: Gio.DBusProxy | None, result: Gio.AsyncResult) -> None:
         try:
             self._proxy = Gio.DBusProxy.new_for_bus_finish(result)
         except GLib.Error as error:
@@ -87,7 +87,7 @@ class ScreenBrightness:
             self._send()
 
     def _send(self) -> None:
-        if not (found := self._backlight):
+        if self._proxy is None or not (found := self._backlight):
             self._wanted = None
             return
         serial, light = found

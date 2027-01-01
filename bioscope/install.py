@@ -6,6 +6,7 @@ import configparser
 from gi.repository import Gio, GLib, Gtk
 
 from bioscope import APP_ID, logger
+from bioscope.util.weak import weak_ref
 
 GUIDE = "https://github.com/dlc4sacchi/bioscope/blob/main/docs/install-help.md"
 CODECS = "libavcodec-freeworld"
@@ -56,7 +57,7 @@ def install(window: Gtk.Window, package: str, topic: str) -> None:
         return
 
     # Closing Software can leave the request unanswered.
-    parent = window.weak_ref()
+    parent = weak_ref(window)
 
     def finished(bus: Gio.DBusConnection, result: Gio.AsyncResult) -> None:
         try:

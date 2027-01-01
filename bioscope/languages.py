@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+"""Match preferred languages to the language tags reported by mpv."""
 
 import gettext
 from collections.abc import Sequence
@@ -13,7 +14,7 @@ def _names() -> dict[str, str]:
     """Get English language names by their two and three letter codes, from iso-codes."""
     import json
 
-    names = {}
+    names: dict[str, str] = {}
     for directory in GLib.get_system_data_dirs():
         try:
             data = json.loads(

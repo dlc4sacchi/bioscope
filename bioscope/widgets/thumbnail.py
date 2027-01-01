@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+"""Display scaled preview frames in the queue and watch history."""
 
 from gi.repository import Gdk, Gtk
 

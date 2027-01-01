@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Copyright 2024-2026 kramo
+"""Own the application lifecycle, window selection and session restore."""
 
 import logging
 import signal
 import sys
 from collections.abc import Callable, Sequence
-from logging.handlers import RotatingFileHandler
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, cast
 
 import gi
 
@@ -18,13 +18,13 @@ from gi.repository import Adw, Gio, GLib, GLibUnix, Gtk
 import bioscope
 from bioscope import APP_ID, PROFILE, VERSION, log_file, logger, state_settings, system
 
+from . import diagnostics
 from .utils import (
-    expand_folders,
     flush_state,
     get_file_hash_identifier,
-    in_background,
     media_uri,
     read_state,
+    shareable_uri,
     write_state,
 )
 from .widgets.window import Window
@@ -49,7 +49,6 @@ class Application(Adw.Application):
         )
 
         self.inhibit_cookies = {}
-        self._opening: dict[Window, object] = {}
 
         logger.debug("Starting %s v%s (%s)", APP_ID, VERSION, PROFILE)
         logger.debug("Python version: %s", sys.version)
@@ -64,13 +63,11 @@ class Application(Adw.Application):
         self.connect("shutdown", self._on_shutdown)
 
     @property
-    def win(self) -> Window | None:  # pyright: ignore[reportAttributeAccessIssue]
+    def win(self) -> Window | None:
         """The currently active window."""
-        return (
-            win if isinstance(win := self.props.active_window, Window) else None  # pyright: ignore[reportAttributeAccessIssue]
-        )
+        return win if isinstance(win := self.props.active_window, Window) else None
 
-    def inhibit_win(self, win: Window) -> None:  # pyright: ignore[reportAttributeAccessIssue]
+    def inhibit_win(self, win: Window) -> None:
         """Try to add an inhibitor associated with `win`.
 
         This will automatically be removed when `win` is closed.
@@ -81,7 +78,7 @@ class Application(Adw.Application):
             win, Gtk.ApplicationInhibitFlags.IDLE, _("Playing a video")
         )
 
-    def uninhibit_win(self, win: Window) -> None:  # pyright: ignore[reportAttributeAccessIssue]
+    def uninhibit_win(self, win: Window) -> None:
         """Remove the inhibitor associated with `win` if one exists."""
         if not (cookie := self.inhibit_cookies.pop(win, 0)):
             return
@@ -91,7 +88,7 @@ class Application(Adw.Application):
     def save_play_position(self, win: Window) -> None:
         """Save the play position of the currently playing video to restore later."""
         info = win.playback_state.media_info
-        if not info or not (uri := win.play.props.uri) or info.uri != uri:
+        if not info or not (uri := win.play.uri) or info.uri != uri:
             return
 
         key = get_file_hash_identifier(uri)
@@ -107,7 +104,7 @@ class Application(Adw.Application):
                 saved = dict(list(saved.items())[-MAX_HIST_ITEMS:])
             write_state(name, saved)
 
-        if not win.restoring:
+        if not win.session.restoring:
             remember("playback_history.json", win.playback_state.position)
         if state_settings.get_boolean("remember-changes"):
             remember("video_changes.json", win.changes.saved)
@@ -119,10 +116,10 @@ class Application(Adw.Application):
         if not isinstance(videos, list):
             return
         current = saved.get("current")
-        files = []
+        files: list[Gio.File] = []
         start = 0
-        for index, uri in enumerate(videos):
-            if not isinstance(uri, str) or not media_uri(uri):
+        for index, uri in enumerate(cast(list[object], videos)):
+            if not isinstance(uri, str) or not media_uri(uri) or not shareable_uri(uri):
                 continue
             gfile = Gio.File.new_for_uri(uri)
             if gfile.is_native() and not gfile.query_exists():
@@ -139,10 +136,15 @@ class Application(Adw.Application):
 
         Adw.StyleManager.get_default().props.color_scheme = Adw.ColorScheme.PREFER_DARK
 
-        self._create_action("new-window", lambda *_: self.activate(), ("<primary>n",))
-        self._create_action("quit", lambda *_: self.quit(), ("<primary>q",))
+        self._create_action("new-window", self.activate, ("<primary>n",))
+        self._create_action("quit", self.quit, ("<primary>q",))
+
         # Logging out ends apps this way. Without this it would lose the position and the queue.
-        GLibUnix.signal_add(GLib.PRIORITY_DEFAULT, signal.SIGTERM, self.quit)
+        def on_terminate() -> bool:
+            self.quit()
+            return GLib.SOURCE_REMOVE
+
+        GLibUnix.signal_add(GLib.PRIORITY_DEFAULT, signal.SIGTERM, on_terminate)
 
     def do_activate(self) -> None:
         win = self._new_window()
@@ -151,11 +153,11 @@ class Application(Adw.Application):
 
     def _new_window(self) -> Window:
         win = Window(
-            application=self,  # pyright: ignore[reportAttributeAccessIssue]
-            maximized=state_settings.get_boolean("is-maximized"),  # pyright: ignore[reportAttributeAccessIssue]
+            application=self,
+            maximized=state_settings.get_boolean("is-maximized"),
         )
 
-        def remember_maximized(window: Window, _spec) -> None:
+        def remember_maximized(window: Window, _spec: object) -> None:
             if not window.pip.active:
                 state_settings.set_boolean("is-maximized", window.props.maximized)
 
@@ -172,44 +174,28 @@ class Application(Adw.Application):
 
             self._mpris = MPRIS(self)
 
-    def do_open(self, gfiles: Sequence[Gio.File], _n_files: int, _hint: str) -> None:  # pyright: ignore[reportIncompatibleMethodOverride]
+    def do_open(self, files: Sequence[Gio.File], n_files: int, hint: str) -> None:
         """Open the given files."""
+        del n_files, hint
         win = self.win
         if win is None or (
-            (win.has_video or win in self._opening)
+            (win.has_video or win.opener.pending)
             and state_settings.get_boolean("new-windows")
         ):
             win = self._new_window()
         else:
             win.present()
 
-        request = self._opening[win] = object()
-        entries = win.queue.entries
-
-        def opened(found: tuple[list[Gio.File], bool]) -> None:
-            files, empty = found
-            if self._opening.get(win) is not request:
-                return
-            del self._opening[win]
-            if win.play is None or win.queue.entries is not entries:
-                return
-            if empty:
-                win.queue_controls.show_toast(_("No videos in this folder"))
-            if files:
-                win.play_files(
-                    files, queue_folder=len(gfiles) == 1 and files[0] is gfiles[0]
-                )
-
-        in_background(lambda: expand_folders(gfiles), opened)
+        win.opener.open(files)
 
     def _create_action(
         self,
         name: str,
-        callback: Callable[[Gio.SimpleAction, GLib.Variant], None],
+        callback: Callable[[], None],
         shortcuts: Sequence[str] | None = None,
     ) -> None:
         action = Gio.SimpleAction.new(name, None)
-        action.connect("activate", callback)
+        action.connect("activate", lambda *_: callback())
         self.add_action(action)
 
         if shortcuts:
@@ -232,23 +218,30 @@ class Application(Adw.Application):
 
     @staticmethod
     def _queue_state(win: Window) -> dict[str, object]:
-        return {
-            "videos": [entry.gfile.get_uri() for entry in win.queue.entries],
-            "current": max(win.queue.index, 0),
-        }
+        videos: list[str] = []
+        current = 0
+        for entry in win.queue.entries:
+            uri = entry.gfile.get_uri()
+            if not shareable_uri(uri):
+                continue
+            if entry is win.queue.current:
+                current = len(videos)
+            videos.append(uri)
+        return {"videos": videos, "current": current}
 
-    def _on_window_removed(self, _obj, win: Window) -> None:
-        if not isinstance(win, Window) or win.play is None:
+    def _on_window_removed(self, _obj: object, win: Gtk.Window) -> None:
+        if not isinstance(win, Window) or win.closed:
             return
-        self._opening.pop(win, None)
         if win.queue.entries or win.queue.can_undo:
             self._closed_queue = self._queue_state(win)
         self._cleanup_window(win, uninhibit_manually=False)
 
-    def _on_shutdown(self, *_args) -> None:
+    def _on_shutdown(self, *_args: object) -> None:
         # Gtk.Application lists windows in most recently focused order.
         windows = [
-            win for win in self.get_windows() if isinstance(win, Window) and win.play
+            win
+            for win in self.get_windows()
+            if isinstance(win, Window) and not win.closed
         ]
         try:
             if state_settings.get_boolean("reopen-queue"):
@@ -271,16 +264,9 @@ class Application(Adw.Application):
 
 def main() -> int:
     """Run the application."""
-    handlers: list[logging.Handler] = [logging.StreamHandler()]
-    if log_file:
-        try:
-            handlers.append(RotatingFileHandler(log_file, maxBytes=1_000_000))
-        except OSError as error:
-            logger.warning("Cannot open log file: %s", error)
     logging.basicConfig(
         level=logging.DEBUG if PROFILE == "development" else logging.INFO,
-        format="%(levelname)s: %(name)s:%(lineno)d %(message)s",
-        handlers=handlers,
+        handlers=diagnostics.handlers(log_file),
     )
 
     bioscope.app = Application()

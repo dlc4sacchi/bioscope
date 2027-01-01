@@ -2,12 +2,13 @@
 # Copyright (C) 2024 bioscope's COPYRIGHT HOLDER
 # This file is distributed under the same license as the bioscope package.
 # Yuras Shumovich <shumovichy@gmail.com>,  2024.
+# Additional translations drafted with language tools in 2027, pending review.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bioscope main\n"
 "Report-Msgid-Bugs-To: https://github.com/dlc4sacchi/bioscope/issues\n"
-"POT-Creation-Date: 2026-04-04 07:19+0000\n"
+"POT-Creation-Date: 2027-01-01 18:28+0100\n"
 "PO-Revision-Date: 2026-08-01 13:04+0300\n"
 "Last-Translator: Yuras Shumovich <shumovichy@gmail.com>\n"
 "Language-Team: Belarusian <Belarusian>\n"
@@ -15,351 +16,1898 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || "
-"n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:2 data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:6
-#: bioscope/gtk/window.blp:37
-msgid "Video Player"
-msgstr "Відэапрайгравальнік"
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+#: bioscope/widgets/playback_view.py bioscope/widgets/window.py
+#: bioscope/resources/ui/window.blp
+msgid "Bioscope"
+msgstr "Bioscope"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:3
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Play videos"
 msgstr "Прайграванне відэа"
 
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:9
+#: data/io.github.dlc4sacchi.Bioscope.desktop.in
 msgid "Video;Movie;Film;Clip;Player;Bioscope;"
-msgstr "Video;Movie;Film;Clip;Player;Bioscope;Відэа;Фільм;Кліп;Прайгравальнік;Відэапрайгравальнік;Плэер;"
-
-#: data/io.github.dlc4sacchi.Bioscope.desktop.in:17 bioscope/gtk/shortcuts-dialog.blp:29
-msgid "New Window"
-msgstr "Новае акно"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:7
-msgid "Watch without distraction"
-msgstr "Прагляд без перашкод"
-
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:9
-msgid ""
-"Play your favorite movies and video files without hassle. Video Player features simple playback "
-"controls that fade out of your way when you're watching, fullscreen, adjustable playback speed, "
-"multiple language and subtitle tracks, and screenshots — everything you need for a straightforward "
-"viewing experience."
 msgstr ""
-"Глядзіце ўлюбёныя фільмы і відэафайлы без перашкод. Відэапрайгравальнік мае простыя элементы "
-"кіравання, якія знікаюць падчас прагляду, а таксама поўнаэкранны рэжым, змяненне хуткасці "
-"прайгравання, здымкі экрана, падтрымку некалькіх моў для аўдыядарожак і субцітраў — усё, што трэба для "
-"простага прагляду."
+"Video;Movie;Film;Clip;Player;Bioscope;Відэа;Фільм;Кліп;Прайгравальнік;Відэапрайгравальнік;Плэер;"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:18
-msgid "The GNOME Project"
-msgstr "Праект GNOME"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch videos with ease"
+msgstr "Паглядзіце відэа лёгка"
 
-#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in:37
-msgid "The app playing a video"
-msgstr "Праграма прайграе відэа"
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Bioscope keeps the controls out of the way and the useful things close. "
+"Point at the seek bar to see the frame and the chapter there, line up a "
+"whole folder of episodes, and continue a film where you stopped."
+msgstr ""
+"Bioscope — Кіраванне адлюстроўваннем аўтаматычна схаваецца, калі вы глядзіце"
+" відэа. Перасоўвайце паказальнік над радком прагрэсу, каб праглядзець каркас"
+" відэа і раздзел. Дадайце цэлую папку эпізодаў да спісу і працягвайце "
+"глядзець фільм з таго месца, дзе вы спыніліся."
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:12
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Shrink the video into a small window while you do something else, show "
+"subtitles in two languages at once, or paste a link to a video. If a video "
+"is dark, sideways or out of sync, you can correct it without touching the "
+"file."
+msgstr ""
+"Вы можаце глядзець відэа ў невялікім акне, калі працуеце. Паказаць субтытры "
+"адразу на двух мовах або ўставіць спасылку на відэа. Вы можаце рэгуляваць "
+"яркасць, кручэнне і сінхранізацыю без змены арыгінальнага файла."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"This is a beta version. Bioscope is based on Showtime, the video player of "
+"GNOME, and is developed independently."
+msgstr ""
+"Bioscope — Гэта бета-версія. Гэта прыкладанне распрацавана самастойна і "
+"заснавана на відэагульніце GNOME Showtime."
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Bioscope contributors"
+msgstr "Удзельнікі — Bioscope"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Watch a film with simple controls that fade away"
+msgstr "Глядзіце фільм з простымі кіраваннямі, якія знікаюць аўтаматычна"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "See the frame and the chapter before you jump there"
+msgstr "Перагледзіце каркас відэа і раздзел, перш чым скакаць у новую пазіцыю"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Line up a whole folder and change the order"
+msgstr "Дадаць у спіс гульняў цэлы папк і змяніць парадку відэа"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Show subtitles in two languages at once"
+msgstr "Паказаць субтытры на двух мовах адначасова"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Choose how subtitles look"
+msgstr "Выберыце знешні выгляд субтытраў"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid "Keep watching in a small window"
+msgstr "Працягвайце глядзець відэа ў невялікім акне"
+
+#: data/io.github.dlc4sacchi.Bioscope.metainfo.xml.in
+msgid ""
+"Play local videos and web streams, preview frames on the seek bar, and "
+"resume where you left off. This first release also supports picture-in-"
+"picture and two subtitle tracks."
+msgstr ""
+"Гуляць мясцовыя відэа і онлайн-трансляцыі. Перагляд каркасаў на радку "
+"прагрэсу і аднавіць адгулкі з апошняй пазіцыі. Першая версія таксама "
+"падтрымлівае рэжым малюнка ў малюнку і два трэкі субтытраў."
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "What to show in the end timestamp position"
 msgstr "Што паказваць у канцавой пазіцыі"
 
-#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in:13
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
 msgid "E.g. total duration of the video or the amount of time remaining"
 msgstr "Гэта значыць агульная працягласць відэа або колькі часу засталося"
 
-#: bioscope/main.py:88
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Visible playback controls profile"
+msgstr "Візуальныя кіраванні адлюстроўвання"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Simple, Medium, or Advanced"
+msgstr "Просты, Сярэдні, Дадаткова"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What to do with videos that were watched before"
+msgstr "Як адкрыць відэа, якія вы ўжо глядзелі"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid ""
+"Ask whether to continue from the last position, always do, or start over"
+msgstr ""
+"Пытайцеся, ці трэба аднавіць прайграванне, заўсёды аднаўляць, або пачаць з "
+"пачатку"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Add local videos to the recent files"
+msgstr "Дадаць мясцовыя відэа ў спіс нядаўніх файлаў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Queue the other videos in the folder"
+msgstr "Дадаць іншыя відэа ў папцы ў спіс гульняў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When a single video is opened"
+msgstr "Калі адкрываецца адзін відэа"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the subtitles in screenshots"
+msgstr "Паказаць субтытры ў скрыншотах"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Volume from 0 to 1"
+msgstr "Аб'ём ад 0 да 1"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Keep the window in the shape of the video"
+msgstr "Захоўвайце суадносіны аспекту відэа акна"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Needs a GNOME extension that keeps windows in the shape they ask for"
+msgstr "Для захавання суадносін аспектаў акна патрабуецца пашырэнне GNOME"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the picture-in-picture button"
+msgstr "Паказаць кнопку \"Фота ў малюнку\""
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show the seek bar in picture-in-picture"
+msgstr "Паказаць радку прагрэсу ў рэжыме малюнак у малюнку"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of a 16:9 video in picture-in-picture"
+msgstr "Шырыня відэа 16:9 у рэжыме малюнка ў малюнку"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Videos in other shapes cover the same area"
+msgstr "Відэа з рознымі прапорцыямі займаюць тую ж плошчу"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "When to show the seek buttons over the video"
+msgstr "Калі адлюстроўваць кнопкі, каб пераскочыць наперад або назад"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "auto hides them when there is a queue, always, or never"
+msgstr ""
+"Схаваць кнопкі, калі ёсць спіс гульняў, заўсёды паказаць іх або заўсёды "
+"схаваць іх"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seconds the seek buttons and arrow keys move by"
+msgstr "Колькасць секунд, каб прапусціць кнопкі і клавішы стрэл"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show previous and next buttons when there is a queue"
+msgstr "Паказаць папярэднія і наступныя кнопкі, калі ёсць спіс гульняў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Offer to skip the intro and credits of episodes"
+msgstr "Прапануйце прапусціць ўвядзенне і заканчэнне крэдытаў эпізодаў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Mark chapters on the seek bar"
+msgstr "Адзначыць раздзелы на радку прагрэсу"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Show frames above the seek bar"
+msgstr "Паказаць відэакадраў вышэй радкі прагрэсу"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Seek and change the volume and brightness by scrolling on the video"
+msgstr ""
+"Пракруціце праз відэа, каб змяніць становішча адлюстравання, аб'ём і яркасць"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Turn on subtitles when a video has them"
+msgstr "Уключыць субтытры, калі яны даступныя"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred subtitle languages"
+msgstr "Пераважная мова падпісаў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "keep, force or strip the styling embedded in subtitles"
+msgstr "Захоўваць, перакрыць або выдаліць арыгінальны фарматаванне падпісаў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle font family, or empty for the default"
+msgstr ""
+"Сям'я субтытраў. Пакіньце яе пустой, каб выкарыстоўваць падставовы шрыфт"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle size"
+msgstr "Памер субтытраў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Subtitle color"
+msgstr "Колер субтытраў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bold subtitles"
+msgstr "Субцітры — Тоўсты"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Italic subtitles"
+msgstr "Субцітры — Курсіў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Space between the letters of subtitles"
+msgstr "Разрыў паміж літарамі ў субтытрах"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Width of the border around the letters of subtitles"
+msgstr "Шырыня канструкцыі літараў падпісаў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the border around the letters of subtitles"
+msgstr "Колер абароны літар субтытраў"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Distance of the shadow of subtitles"
+msgstr "Адлегласць цені за субтытрамі"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color of the shadow of subtitles, opacity first"
+msgstr "Колер-цень падпісаў, пачынаючы з непранікальнасці"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Draw a dark box behind subtitles"
+msgstr "Нацніце цёмную скрынку за субтытрамі"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Color behind subtitles, opacity first"
+msgstr "Колер фону субтытраў, пачынаючы з непранікальнасці"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open files in a new window when a video is playing"
+msgstr "Адкрыць файлы ў новым акне, калі відэа гуляе"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Bring back crop, colors and delays with each video"
+msgstr ""
+"Вярнуць настройкі рэзкавання малюнка, колеру і сінхранізацыі кожнага відэа"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Open the videos of the last session on start"
+msgstr "Адкрыйце відэа з папярэдняй сесіі, калі прыкладанне стартуе"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a click on the video does: none or play-pause"
+msgstr ""
+"Націснуўшы на відэа нічога не робіць або прыпыніцца і аднавіць прайграванне"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "What a right click on the video does: menu, play-pause or none"
+msgstr ""
+"Правы націск на відэа адкрывае меню, прыпыняе прайграванне або нічога не "
+"робіць"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Largest height of web videos, or screen or best"
+msgstr ""
+"Максімальная вышыня онлайн-відэа, развіццё экрана або найлепшая якасць"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Preferred audio languages"
+msgstr "Пераважны аўдыёмовы"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Reduce the difference between quiet and loud parts"
+msgstr "Зменшыце розніцу паміж ціхімі і гучнымі сцэнамі"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Change the brightness of external monitors with ddcutil"
+msgstr "Рэгулюйце яркасць знешніх манітораў з дапамогай ddcutil"
+
+#: data/io.github.dlc4sacchi.Bioscope.gschema.xml.in
+msgid "Decode video on the graphics card"
+msgstr "Выкарыстоўвайце графічную карту для расшыфроўкі відэа"
+
+#: bioscope/main.py
 msgid "Playing a video"
 msgstr "Прайграванне відэа"
 
-#: bioscope/mpris.py:288 bioscope/widgets/window.py:1080
+#: bioscope/mpris.py bioscope/widgets/dialogs.py
 msgid "Unknown Title"
 msgstr "Невядомы загаловак"
 
-#. Translators: The variable is the number of channels
-#. in an audio track
-#: bioscope/widgets/options.py:93
+#: bioscope/widgets/chapters.py
+#, python-brace-format
+msgid "Chapter {}"
+msgstr "Раздзел {}"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Recap"
+msgstr "Прапусціць кароткі змест"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Intro"
+msgstr "Прапусціць застаўку"
+
+#: bioscope/widgets/chapters.py
+msgid "Next Episode"
+msgstr "Наступная серыя"
+
+#: bioscope/widgets/chapters.py
+msgid "Skip Credits"
+msgstr "Прапусціць тытры"
+
+#. Translators: Replace this with your name for it to show up in the about
+#. dialog
+#: bioscope/widgets/dialogs.py
+msgid "translator-credits"
+msgstr "Юрась Шумовіч <shumovichy@gmail.com>"
+
+#: bioscope/widgets/dialogs.py
+msgid "URL"
+msgstr "URL"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Open URL"
+msgstr "Адкрыць URL"
+
+#: bioscope/widgets/dialogs.py
+msgid "A link to a video file, or to a page with a video."
+msgstr "Спасылка на відэафайл або вэб-старонку, якая змяшчае відэа."
+
+#: bioscope/widgets/dialogs.py bioscope/widgets/recent_videos.py
+msgid "Cancel"
+msgstr "Скасаваць"
+
+#: bioscope/widgets/dialogs.py bioscope/resources/ui/window.blp
+msgid "Open"
+msgstr "Адкрыць"
+
+#: bioscope/widgets/dialogs.py
+msgid "Screenshot saved"
+msgstr "Здымкі экрана захаваныя"
+
+#: bioscope/widgets/dialogs.py
+msgid "Show in Files"
+msgstr "Паказаць праз «Файлы»"
+
+#: bioscope/widgets/dialogs.py
+msgid "Couldn’t save the screenshot"
+msgstr "Не ў стане захаваць скрыншот"
+
+#: bioscope/widgets/dialogs.py
+msgid "Details copied"
+msgstr "Звесткі скапіяваны"
+
+#: bioscope/widgets/dialogs.py
+msgid "Try Again"
+msgstr "Паспрабаваць зноў"
+
+#: bioscope/widgets/dialogs.py
+msgid "Open Another Video…"
+msgstr "Адкрыйце іншае відэа…"
+
+#: bioscope/widgets/dialogs.py
+msgid "Copy Technical Details"
+msgstr "Скапіяваць тэхнічныя звесткі"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” may be damaged, missing or in a format that isn’t supported."
+msgstr ""
+"“{}” — Файл можа быць пашкоджаны, зніклі або ў непадтрымліваемым фармаце."
+
+#: bioscope/widgets/dialogs.py
+msgid "Install Codecs…"
+msgstr "Ўсталяваць відэакодэкі…"
+
+#: bioscope/widgets/dialogs.py
+msgid "How to Get Codecs"
+msgstr "Як усталяваць кодэкі"
+
+#: bioscope/widgets/dialogs.py
+#, python-brace-format
+msgid "“{}” needs the {} codec. Reopen Bioscope after installing it."
+msgstr ""
+"“{}” — Неабходны кодэк: {}. Адкрыць прыкладанне пасля ўстаноўкі кодэка "
+"(Bioscope)."
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Play Now"
+msgstr "Пачынайце прайграванне зараз"
+
+#: bioscope/widgets/drag_overlay.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Add to Queue"
+msgstr "Дадаць у чаргу"
+
+#: bioscope/widgets/drag_overlay.py
+msgid "Add Subtitles"
+msgstr "Дадаць субцітры"
+
+#: bioscope/widgets/file_opener.py
+msgid "Couldn’t read the selected files"
+msgstr "Не ў стане прачытаць абраныя файлы"
+
+#: bioscope/widgets/file_opener.py
+msgid "No videos in this folder"
+msgstr "У гэтым папцы няма відэа"
+
+#: bioscope/widgets/file_opener.py
+msgid "Open a video first, then drop its subtitles"
+msgstr "Адкрыць відэа спачатку, а затым перацягнуць субтытры на яго"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.1f} Mbit/s"
+msgstr "{:.1f} Mbit/s"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:.0f} kbit/s"
+msgstr "{:.0f} kbit/s"
+
+#: bioscope/widgets/media_details.py
+msgid "Mono"
+msgstr "Мона"
+
+#: bioscope/widgets/media_details.py
+msgid "Stereo"
+msgstr "Стэрэа"
+
+#: bioscope/widgets/media_details.py
+msgid "5.1 Surround"
+msgstr "Аб’ёмны гук 5.1"
+
+#: bioscope/widgets/media_details.py
+msgid "7.1 Surround"
+msgstr "Аб’ёмны гук 7.1"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{} channels"
+msgstr "{} каналы"
+
+#: bioscope/widgets/media_details.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Media Information"
+msgstr "Звесткі пра медыяфайл"
+
+#: bioscope/widgets/media_details.py
+msgid "File"
+msgstr "Файл"
+
+#: bioscope/widgets/media_details.py
+msgid "Name"
+msgstr "Назва"
+
+#: bioscope/widgets/media_details.py
+msgid "Location"
+msgstr "Размяшчэнне"
+
+#: bioscope/widgets/media_details.py
+msgid "Duration"
+msgstr "Працягласць"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/options.py
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Size"
+msgstr "Памер"
+
+#: bioscope/widgets/media_details.py
+msgid "Container"
+msgstr "Кантэйнер"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Video"
+msgstr "Відэа"
+
+#: bioscope/widgets/media_details.py
+msgid "Resolution"
+msgstr "Раздзяляльнасць"
+
+#: bioscope/widgets/media_details.py
+msgid "Codec"
+msgstr "Кодэк"
+
+#: bioscope/widgets/media_details.py
+msgid "Frame Rate"
+msgstr "Частата кадраў"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} fps"
+msgstr "{:g} fps"
+
+#: bioscope/widgets/media_details.py
+msgid "Bitrate"
+msgstr "Бітрэйт"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/subtitle_preferences.py
+msgid "Color"
+msgstr "Колер"
+
+#: bioscope/widgets/media_details.py
+msgid "Decoding"
+msgstr "Дэкадаванне"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "Hardware ({})"
+msgstr "Апаратнае ({})"
+
+#: bioscope/widgets/media_details.py
+msgid "Software"
+msgstr "Праграмнае забеспячэнне"
+
+#: bioscope/widgets/media_details.py bioscope/widgets/preferences.py
+#: bioscope/resources/ui/window.blp
+msgid "Audio"
+msgstr "Аўдыя"
+
+#: bioscope/widgets/media_details.py
+msgid "Channels"
+msgstr "Каналы"
+
+#: bioscope/widgets/media_details.py
+msgid "Sample Rate"
+msgstr "Частата дыскрэтызацыі"
+
+#: bioscope/widgets/media_details.py
+#, python-brace-format
+msgid "{:g} kHz"
+msgstr "{:g} kHz"
+
+#: bioscope/widgets/options.py
+msgid "_Audio"
+msgstr "_Аўдыя"
+
+#: bioscope/widgets/options.py
+msgid "_Subtitles"
+msgstr "_Субцітры"
+
+#: bioscope/widgets/options.py
+msgid "_Chapters"
+msgstr "_Раздзелы"
+
+#: bioscope/widgets/options.py
+msgid "_Picture"
+msgstr "_Відарыс"
+
+#: bioscope/widgets/options.py
+msgid "_Loop From Here"
+msgstr "_Паўтараць адсюль"
+
+#: bioscope/widgets/options.py
+msgid "_Loop Until Here"
+msgstr "_Паўтараць дасюль"
+
+#: bioscope/widgets/options.py
+msgid "Stop _Looping"
+msgstr "_Спыніць паўтор"
+
+#: bioscope/widgets/options.py
+msgid "Speed"
+msgstr "Скорасць"
+
+#: bioscope/widgets/options.py
+msgid "_Reset Changes to This Video"
+msgstr "_Перазагрузіць усе змены ў гэтым відэа"
+
+#: bioscope/widgets/options.py
+msgid "Delay"
+msgstr "Затрымка"
+
+#. An action that doesn't exist makes the item insensitive
+#: bioscope/widgets/options.py bioscope/widgets/tracks.py
+msgid "No Audio"
+msgstr "Няма аўдыядарожкі"
+
+#: bioscope/widgets/options.py
+msgid "Add Audio _File…"
+msgstr "_Дадаць аўдыёфайл…"
+
+#: bioscope/widgets/options.py
+msgid "_Off"
+msgstr "_Выключана"
+
+#: bioscope/widgets/options.py
+msgid "S_econd Subtitles"
+msgstr "_Другія субцітры"
+
+#: bioscope/widgets/options.py
+msgid "Add Subtitle _File…"
+msgstr "_Дадаць файл субтытраў…"
+
+#: bioscope/widgets/options.py
+msgid "Height"
+msgstr "Вышыня"
+
+#: bioscope/widgets/options.py
+msgid "St_yle…"
+msgstr "_Стыль…"
+
+#: bioscope/widgets/options.py
+msgid "_Mark on Seek Bar"
+msgstr "_Знак на радку прагрэсу"
+
+#: bioscope/widgets/options.py
+msgid "Auto"
+msgstr "Аўтаматычна"
+
+#: bioscope/widgets/options.py
+msgid "Off"
+msgstr "Выключана"
+
+#: bioscope/widgets/options.py
+msgid "Fill"
+msgstr "Запаўненне"
+
+#: bioscope/widgets/options.py
+msgid "_Shape"
+msgstr "_Суадносіны бакоў"
+
+#: bioscope/widgets/options.py
+msgid "_Crop"
+msgstr "_Кадраванне"
+
+#: bioscope/widgets/options.py
+msgid "Zoom"
+msgstr "Маштабаванне"
+
+#: bioscope/widgets/options.py
+msgid "Rotate"
+msgstr "Павярнуць"
+
+#: bioscope/widgets/options.py
+msgid "Flip Horizontally"
+msgstr "Адлюстраваць па гарызанталі"
+
+#: bioscope/widgets/options.py
+msgid "Flip Vertically"
+msgstr "Адлюстраваць па вертыкалі"
+
+#: bioscope/widgets/options.py
+msgid "Flip"
+msgstr "Адлюстраванне"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Brightness"
+msgstr "Яркасць"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Contrast"
+msgstr "Кантраснасць"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Saturation"
+msgstr "Насычанасць"
+
+#: bioscope/widgets/options.py bioscope/widgets/video_changes.py
+msgid "Gamma"
+msgstr "Гама"
+
+#: bioscope/widgets/options.py
+msgid "Hue"
+msgstr "Тон"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Back {} Second"
+msgid_plural "Go Back {} Seconds"
+msgstr[0] "Назад {} с"
+msgstr[1] "Назад {} с"
+msgstr[2] "Назад {} с"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "Go Forward {} Second"
+msgid_plural "Go Forward {} Seconds"
+msgstr[0] "Наперад {} с"
+msgstr[1] "Наперад {} с"
+msgstr[2] "Наперад {} с"
+
+#: bioscope/widgets/playback_controls.py
+msgid "Back to Window"
+msgstr "Вярнуцца ў галоўнае акно"
+
+#: bioscope/widgets/playback_controls.py
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture-in-Picture"
+msgstr "Відарыс у відарысе"
+
+#: bioscope/widgets/playback_controls.py
+msgid "No sound output available"
+msgstr "Ніякіх аўдыё выхаду не даступна"
+
+#: bioscope/widgets/playback_controls.py
+#, python-brace-format
+msgid "{} of {}"
+msgstr "{} / {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "No sound. {} isn’t supported."
+msgstr "Без гуку. Непадтрымліваецца аўдыёфармат ({})."
+
+#: bioscope/widgets/playback_view.py
+msgid "Get Codecs"
+msgstr "Атрымаць відэакодэкі"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "“{}” needs {}"
+msgstr "“{}” — Неабходны кодэк: {}"
+
+#: bioscope/widgets/playback_view.py
+#, python-brace-format
+msgid "Couldn’t play “{}”"
+msgstr "Не можа прайграць відэа “{}”"
+
+#: bioscope/widgets/preferences.py
+msgid "Lock Window to Video Shape"
+msgstr "Трымаць акно ў тых жа прапорцыях, што і відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "No black bars, unless tiled, maximized or fullscreen"
+msgstr ""
+"Ніякіх чорных шэрагаў, калі акно не пабудавана, максімалізавана або ў рэжыме"
+" поўнага экрана"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs the PiP Corner extension"
+msgstr "Неабходнае пашырэнне PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Brightness of External Monitors"
+msgstr "Яркасць знешніх манітораў"
+
+#: bioscope/widgets/preferences.py
+msgid "Install…"
+msgstr "Усталяваць…"
+
+#: bioscope/widgets/preferences.py
+msgid "Needs ddcutil"
+msgstr "Патрабаванае праграмнае забеспячэнне ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "Changed with ddcutil"
+msgstr "Рэгулюецца праз ddcutil"
+
+#: bioscope/widgets/preferences.py
+msgid "No monitor access. Try restarting the computer."
+msgstr ""
+"Не магу атрымаць доступ да манітора. Паспрабуйце перазагрузіць кампутар."
+
+#: bioscope/widgets/preferences.py
+msgid "Opening Videos"
+msgstr "Відэа адкрыцця"
+
+#: bioscope/widgets/preferences.py
+msgid "Open Files in New Windows"
+msgstr "Адкрыць файлы ў новых вокнах"
+
+#: bioscope/widgets/preferences.py
+msgid "When a video is already playing"
+msgstr "Калі відэа ўжо гуляе"
+
+#: bioscope/widgets/preferences.py
+msgid "Queue the Whole Folder"
+msgstr "Дадаць усю папку ў чаргу"
+
+#: bioscope/widgets/preferences.py
+msgid "Opening one video adds the others next to it"
+msgstr "Адкрыццё відэа таксама дадае іншыя відэа ў той жа папцы"
+
+#: bioscope/widgets/preferences.py
+msgid "Videos Watched Before"
+msgstr "Папярэднія відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "Ask"
+msgstr "Спытаць"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Resume"
+msgstr "Узнавіць"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Start Again"
+msgstr "Прайграваць спачатку"
+
+#: bioscope/widgets/preferences.py
+msgid "Longer than a minute, and not to the end"
+msgstr "Калі вы глядзелі больш за хвіліну, але не скончылі відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "Remember Changes to Each Video"
+msgstr "Памятаеце налады для кожнага відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "Such as crop, colors and subtitle delay"
+msgstr "Напрыклад, рэзкасць малюнка, колеры і затрымка субтытраў"
+
+#: bioscope/widgets/preferences.py
+msgid "Reopen Last Videos"
+msgstr "Адкрыйце апошнія відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "Brings back the queue when Bioscope starts"
+msgstr "Вярнуць спіс гульняў, калі прыкладанне запушчана"
+
+#: bioscope/widgets/preferences.py
+msgid "Keep a Watch History"
+msgstr "Захоўваць гісторыю прайгравання відэа"
+
+#: bioscope/widgets/preferences.py
+msgid "Window"
+msgstr "Акно"
+
+#: bioscope/widgets/preferences.py bioscope/widgets/subtitle_preferences.py
+msgid "Preferred Languages, Such as “en, pl”"
+msgstr "Прывабныя мовы (en, pl)"
+
+#: bioscope/widgets/preferences.py
+msgid "Even Out Loudness"
+msgstr "Выраўноўваць гучнасць"
+
+#: bioscope/widgets/preferences.py
+msgid "Makes quiet speech louder and loud scenes quieter"
+msgstr "Павялічце гучнасць ціхія словы і зменшыце гучнасці гучных сцэнаў"
+
+#: bioscope/widgets/preferences.py
+msgid "Hardware Decoding"
+msgstr "Апаратнае дэкадаванне"
+
+#: bioscope/widgets/preferences.py
+msgid "Turn off if videos show glitches"
+msgstr "Адключыце гэты варыянт, калі відэа мае візуальныя дэфекты"
+
+#: bioscope/widgets/preferences.py
+msgid "Quality of Web Videos"
+msgstr "Якасць відэа ў Інтэрнэце"
+
+#: bioscope/widgets/preferences.py
+msgid "Match Screen"
+msgstr "Падыходзіць да рашэння экрана"
+
+#: bioscope/widgets/preferences.py
+msgid "Best"
+msgstr "Найлепшы"
+
+#: bioscope/widgets/preferences.py
+msgid "1080p"
+msgstr "1080p"
+
+#: bioscope/widgets/preferences.py
+msgid "720p"
+msgstr "720p"
+
+#: bioscope/widgets/preferences.py
+msgid "480p"
+msgstr "480p"
+
+#: bioscope/widgets/preferences.py
+msgid "Lower ones start faster"
+msgstr "Відэа меншай якасці пачынаюць гуляць хутчэй"
+
+#: bioscope/widgets/preferences.py
+msgid "Subtitles in Screenshots"
+msgstr "Уключыце субтытры ў скрыншоты"
+
+#: bioscope/widgets/preferences.py
+msgid "Mouse and Menu"
+msgstr "Мыш і меню"
+
+#: bioscope/widgets/preferences.py
+msgid "Click"
+msgstr "Націснуць мышшу"
+
+#: bioscope/widgets/preferences.py
+msgid "Do Nothing"
+msgstr "Нічога не рабіць"
+
+#: bioscope/widgets/preferences.py
+msgid "Play or Pause"
+msgstr "Гульня або паза"
+
+#: bioscope/widgets/preferences.py
+msgid "Double-click is always fullscreen"
+msgstr "Двойчы націсніце, каб перайсці ў рэжым поўнага экрана"
+
+#: bioscope/widgets/preferences.py
+msgid "Right Click"
+msgstr "Правы клік мышы"
+
+#: bioscope/widgets/preferences.py
+msgid "Show Options"
+msgstr "Паказаць параметры"
+
+#: bioscope/widgets/preferences.py
+msgid "Options Shown"
+msgstr "Бачныя варыянты"
+
+#: bioscope/widgets/preferences.py
+msgid "Simple"
+msgstr "Просты"
+
+#: bioscope/widgets/preferences.py
+msgid "Medium"
+msgstr "Сярэдні"
+
+#: bioscope/widgets/preferences.py
+msgid "Advanced"
+msgstr "Дадаткова"
+
+#: bioscope/widgets/preferences.py
+msgid "In the playback options menu"
+msgstr "У меню варыянтаў прайгравання"
+
+#: bioscope/widgets/preferences.py
+msgid "Scroll on the Video"
+msgstr "Пракруціце відэа"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"Sideways to seek, up and down for volume, or for brightness on the right "
+"half"
+msgstr ""
+"Пракруціце гарызантальна, каб змяніць становішча адлюстравання. Пракруціце "
+"вертыкальна, каб наладзіць гук або яркасць правай паловы відэа."
+
+#: bioscope/widgets/preferences.py
+msgid "Buttons"
+msgstr "Кнопкі"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Buttons"
+msgstr "Наперад і назад кнопкі"
+
+#: bioscope/widgets/preferences.py
+msgid "Hide With a Queue"
+msgstr "Схавацца, калі ёсць спіс гульняў"
+
+#: bioscope/widgets/preferences.py
+msgid "Always Show"
+msgstr "Заўсёды паказаць"
+
+#: bioscope/widgets/preferences.py
+msgid "Never Show"
+msgstr "Ніколі не паказваць"
+
+#: bioscope/widgets/preferences.py
+msgid "Previous and Next Buttons"
+msgstr "Папярэднія і наступныя кнопкі"
+
+#: bioscope/widgets/preferences.py
+msgid "Appear when there is a queue"
+msgstr "Паказаны, калі ёсць спіс прайгравання"
+
+#: bioscope/widgets/preferences.py
+msgid "Skip Intro Button"
+msgstr "Кнопка, каб прапусціць ўвядзенне"
+
+#: bioscope/widgets/preferences.py
+msgid "For episodes with named chapters"
+msgstr "Для эпізодаў з назвамі статак"
+
+#: bioscope/widgets/preferences.py
+msgid "Seeking"
+msgstr "Змена пазіцыі адлюстравання"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Step"
+msgstr "Часовы інтэрвал"
+
+#: bioscope/widgets/preferences.py
+msgid "Seconds for the seek buttons and arrow keys"
+msgstr "Сэкунды, каб прапусціць з дапамогай кнопкі або клавішаў стрэл"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar Previews"
+msgstr "Папярэднія праверкі ў радку прагрэсу"
+
+#: bioscope/widgets/preferences.py
+msgid "Show the frame under the pointer"
+msgstr "Паказаць каркас відэа пад паказчыкам мышы"
+
+#: bioscope/widgets/preferences.py
+msgid "Chapters on the Seek Bar"
+msgstr "Кіраўнікі на баку прагрэсу"
+
+#: bioscope/widgets/preferences.py
+msgid "Small gaps where they start"
+msgstr "Невялікая прастора ў пачатку кожнага раздзела"
+
+#: bioscope/widgets/preferences.py
+msgid "Placement"
+msgstr "Размяшчэнне"
+
+#: bioscope/widgets/preferences.py
+msgid ""
+"GNOME needs an extension to keep windows on top, on all workspaces or in a "
+"corner"
+msgstr ""
+"GNOME мае патрэбу ў пашырэнні, каб трымаць вокны на вяршыні, на ўсіх "
+"працоўных месцах або ў куце"
+
+#: bioscope/widgets/preferences.py
+msgid "Get PiP Corner"
+msgstr "Усталёўваць пашырэнне PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Shared with other apps through the PiP Corner extension"
+msgstr "Падзяляецца з іншымі прыкладаннямі праз пашырэнне PiP Corner"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Left"
+msgstr "Верхні левы кут"
+
+#: bioscope/widgets/preferences.py
+msgid "Top Right"
+msgstr "Верхні правы"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Left"
+msgstr "Ніжні левы кут"
+
+#: bioscope/widgets/preferences.py
+msgid "Bottom Right"
+msgstr "Ніжэй направа"
+
+#: bioscope/widgets/preferences.py
+msgid "Always on Top"
+msgstr "Заўсёды наверсе"
+
+#: bioscope/widgets/preferences.py
+msgid "On All Workspaces"
+msgstr "На ўсіх працоўных месцах"
+
+#: bioscope/widgets/preferences.py
+msgid "Corner"
+msgstr "Кут экрана"
+
+#: bioscope/widgets/preferences.py
+msgid "Distance From the Edge"
+msgstr "Адлегласць ад краю"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Window"
+msgstr "Пераклад з малюнкам"
+
+#: bioscope/widgets/preferences.py
+msgid "Width"
+msgstr "Шырыня"
+
+#: bioscope/widgets/preferences.py
+msgid "Follows the size you last gave the window"
+msgstr "Выкарыстоўвайце апошні памер акна"
+
+#: bioscope/widgets/preferences.py
+msgid "Seek Bar"
+msgstr "Радок прагрэсу"
+
+#: bioscope/widgets/preferences.py
+msgid "Picture-in-Picture Button"
+msgstr "Кнопка малюнка ў малюнку"
+
+#: bioscope/widgets/preferences.py
+msgid "In the corner of the normal window"
+msgstr "У куце галоўнага акна"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Preferences"
+msgstr "Налады"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "General"
+msgstr "Агульныя"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Playback"
+msgstr "Прайграванне"
+
+#: bioscope/widgets/preferences.py
+msgid "Controls"
+msgstr "Параметры"
+
+#: bioscope/widgets/preferences.py
+msgid "PiP"
+msgstr "PiP"
+
+#: bioscope/widgets/preferences.py bioscope/resources/ui/window.blp
+msgid "Subtitles"
+msgstr "Субцітры"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue replaced"
+msgstr "Замена спісу гульняў"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added “{}” to the queue"
+msgstr "“{}” — Дададзены ў спіс гульняў"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Added {} videos to the queue"
+msgstr "Відэа дададзены ў спіс прайгравання ({})"
+
+#: bioscope/widgets/queue_controls.py
+#, python-brace-format
+msgid "Removed “{}”"
+msgstr "Выдалены “{}”"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Queue cleared"
+msgstr "Плей-ліст ачышчаны"
+
+#: bioscope/widgets/queue_controls.py
+msgid "Undo"
+msgstr "Адрабіць"
+
+#: bioscope/widgets/queue_panel.py bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/window.blp
+msgid "Queue"
+msgstr "Чарга"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Shuffle"
+msgstr "Перамяшаць"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Add to Queue…"
+msgstr "Дадаць у чаргу…"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Clear Queue"
+msgstr "Ачысціць чаргу"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: This Video"
+msgstr "Паўтараць гэта відэа"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Whole Queue"
+msgstr "Паўтараць усю чаргу"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Repeat: Off"
+msgstr "Без паўтору"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} up next"
+msgstr "Далей ({})"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} h {} min"
+msgstr "{} г {} хв"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "{} min"
+msgstr "{} хв"
+
+#: bioscope/widgets/queue_panel.py
+#, python-brace-format
+msgid "Moved to position {}"
+msgstr "Пераведзены на пазіцыю {}"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Up"
+msgstr "_Перамясціць вышэй"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Move _Down"
+msgstr "_Перамясціць ніжэй"
+
+#: bioscope/widgets/queue_panel.py
+msgid "_Remove"
+msgstr "_Выдаліць"
+
+#: bioscope/widgets/queue_panel.py
+msgid "More Options"
+msgstr "Больш параметраў"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Couldn’t play"
+msgstr "Прайграванне не атрымалася"
+
+#: bioscope/widgets/queue_panel.py
+msgid "Now playing"
+msgstr "Зараз прайграецца"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Today"
+msgstr "Сёння"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Yesterday"
+msgstr "Учора"
+
+#. Translators: Day and month, such as “24 December”
+#: bioscope/widgets/recent_videos.py
+msgid "%-d %B"
+msgstr "%-d %B"
+
+#: bioscope/widgets/recent_videos.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Watch History"
+msgstr "Гісторыя праглядаў"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear…"
+msgstr "Ачысціць…"
+
+#: bioscope/widgets/recent_videos.py
+msgid "No History"
+msgstr "Ніякай гісторыі прайгравання"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Videos you play show up here"
+msgstr "Відэа, якія вы гуляеце, з'явіцца тут"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Remove From History"
+msgstr "Выдаліць з гісторыі"
+
+#: bioscope/widgets/recent_videos.py
+#, python-brace-format
+msgid "{} min left"
+msgstr "Засталося {} хвіліны"
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear Watch History?"
+msgstr "Ясная гісторыя прайгравання?"
+
+#: bioscope/widgets/recent_videos.py
+msgid "The videos themselves are kept."
+msgstr "Відэафайлы не будуць выдалены."
+
+#: bioscope/widgets/recent_videos.py
+msgid "Clear"
+msgstr "Ачысціць"
+
+#: bioscope/widgets/sound_options.py
+msgid "Muted"
+msgstr "Абязгучана"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Percent of the normal size"
+msgstr "Процэнт першапачатковага памеру"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset"
+msgstr "Скінуць"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Font"
+msgstr "Шрыфт"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow"
+msgstr "Цень"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Shadow Color"
+msgstr "Колер ценю"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Reset Appearance"
+msgstr "Скінуць налады выгляду"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Appearance"
+msgstr "Выгляд"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline"
+msgstr "Змест"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "The border around each letter"
+msgstr "Граница вакол кожнай літары"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Outline Color"
+msgstr "Колер абрысу"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background"
+msgstr "Фон"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "A box instead of the shadow"
+msgstr "Паказаць скрынку замест цені"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Background Color"
+msgstr "Колер фону"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Bold"
+msgstr "Тоўсты"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Italic"
+msgstr "Курсіў"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Letter Spacing"
+msgstr "Адлегласць лістоў"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Subtitles With Their Own Look"
+msgstr "Субтытлы з уласным фарматаваннем"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Keep It"
+msgstr "Захоўвайце арыгінальны фарматаванне"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "My Font and Colors"
+msgstr "Выкарыстоўвайце мой шрыфт і колеры"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Plain, Mine Everywhere"
+msgstr "Выдаліць усе фарматаванне і прымяніць мой ўласны стыль"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Those made of pictures, as on discs, always keep it"
+msgstr ""
+"Субтытлы на базе малюнкаў, такія як DVD, заўсёды захоўваюць арыгінальны "
+"выгляд"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Language"
+msgstr "Мова"
+
+#: bioscope/widgets/subtitle_preferences.py
+msgid "Show Subtitles When Available"
+msgstr "Паказваць субцітры, калі яны ёсць"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Preview of the subtitles"
+msgstr "Папярэдняя праверка падпісаў"
+
+#: bioscope/widgets/subtitle_preview.py
+msgid "Subtitles look like this"
+msgstr "Вось як будуць выглядаць субтытры"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
+msgid "{:+d} ms"
+msgstr "{:+d} ms"
+
+#: bioscope/widgets/track_labels.py
+msgid "0 ms"
+msgstr "0 ms"
+
+#: bioscope/widgets/track_labels.py
+#, python-brace-format
 msgid "Undetermined, {} Channel"
 msgid_plural "Undetermined, {} Channels"
 msgstr[0] "Нявызначана, {} канал"
 msgstr[1] "Нявызначана, {} каналы"
 msgstr[2] "Нявызначана, {} каналаў"
 
-#: bioscope/widgets/options.py:98
-msgid "Undetermined"
-msgstr "Нявызначана"
-
-#: bioscope/widgets/options.py:111
-msgid "No Audio"
-msgstr "Няма аўдыядарожкі"
-
-#: bioscope/widgets/options.py:116
-msgid "None"
-msgstr "Няма"
-
-#: bioscope/widgets/options.py:122
+#: bioscope/widgets/track_labels.py
 msgid "Undetermined Language"
 msgstr "Нявызначаная мова"
 
-#: bioscope/widgets/options.py:133
-msgid "Add Subtitle File…"
-msgstr "Дадаць файл субцітраў…"
+#: bioscope/widgets/tracks.py
+msgid "Subtitles Off"
+msgstr "Субцітры — Выключана"
 
-#: bioscope/widgets/window.py:189 bioscope/gtk/window.blp:161
+#: bioscope/widgets/tracks.py
+msgid "Second Subtitles Off"
+msgstr "Другія субцітры — Выключана"
+
+#: bioscope/widgets/tracks.py
+msgid "No Subtitles"
+msgstr "Без субцітраў"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Subtitles {}"
+msgstr "Субцітры {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that audio file"
+msgstr "Не ў стане прачытаць гэты аўдыёфайл"
+
+#: bioscope/widgets/tracks.py
+msgid "Couldn’t read that subtitle file"
+msgstr "Не ў стане прачытаць гэты файл субтытраў"
+
+#: bioscope/widgets/tracks.py
+#, python-brace-format
+msgid "Loop from {}"
+msgstr "Паўтарыце прайграванне з {}"
+
+#: bioscope/widgets/tracks.py
+msgid "Loop Off"
+msgstr "Без паўтору"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle height"
+msgstr "вышыня субтытраў"
+
+#: bioscope/widgets/video_changes.py
+msgid "fill"
+msgstr "запаўненне"
+
+#: bioscope/widgets/video_changes.py
+msgid "crop"
+msgstr "кадраванне"
+
+#: bioscope/widgets/video_changes.py
+msgid "flip"
+msgstr "адлюстраванне"
+
+#: bioscope/widgets/video_changes.py
+msgid "audio delay"
+msgstr "затрымка гуку"
+
+#: bioscope/widgets/video_changes.py
+msgid "subtitle delay"
+msgstr "затрымка субтытраў"
+
+#: bioscope/widgets/video_changes.py
+msgid "shape"
+msgstr "суадносіны бакоў"
+
+#: bioscope/widgets/video_changes.py
+msgid "zoom"
+msgstr "маштабаванне"
+
+#: bioscope/widgets/video_changes.py
+msgid "rotation"
+msgstr "паварот"
+
+#: bioscope/widgets/video_changes.py
+msgid "brightness"
+msgstr "яркасць"
+
+#: bioscope/widgets/video_changes.py
+msgid "contrast"
+msgstr "кантраснасць"
+
+#: bioscope/widgets/video_changes.py
+msgid "saturation"
+msgstr "насычанасць"
+
+#: bioscope/widgets/video_changes.py
+msgid "gamma"
+msgstr "гама"
+
+#: bioscope/widgets/video_changes.py
+msgid "hue"
+msgstr "тон"
+
+#: bioscope/widgets/window.py bioscope/resources/ui/window.blp
 msgid "Play"
 msgstr "Прайграць"
 
-#: bioscope/widgets/window.py:189
+#: bioscope/widgets/window.py
 msgid "Pause"
 msgstr "Паўза"
 
-#: bioscope/widgets/window.py:761
-msgid "Details copied"
-msgstr "Звесткі скапіяваны"
+#: bioscope/widgets/window_actions.py
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Open Folder"
+msgstr "Адкрыць папку"
 
-#: bioscope/widgets/window.py:763
-msgid "Copy Technical Details"
-msgstr "Скапіяваць тэхнічныя звесткі"
-
-#: bioscope/widgets/window.py:766
-msgid "Try Again"
-msgstr "Паспрабаваць зноў"
-
-#: bioscope/widgets/window.py:823
-msgid "No plugin available for this media type"
-msgstr "Для гэтага тыпу мультымедыя плагіны недаступны"
-
-#: bioscope/widgets/window.py:831
-msgid "Unable to install the required plugin"
-msgstr "Немагчыма ўсталяваць патрэбны плагін"
-
-#: bioscope/widgets/window.py:838
-msgid "Installing…"
-msgstr "Усталяванне…"
-
-#: bioscope/widgets/window.py:842
-msgid "“{}” codecs are required to play this video"
-msgstr "Каб прайграць гэта відэа патрабуюцца кодэкі «{}»"
-
-#: bioscope/widgets/window.py:845
-msgid "Install Plugin"
-msgstr "Усталяваць плагін"
-
-#: bioscope/widgets/window.py:851
-msgid "The “{}” codecs required to play this video could not be found"
-msgstr "Не знойдзены кодэкі «{}», якія патрабуюцца каб прайграць гэта відэа"
-
-#: bioscope/widgets/window.py:861
-msgid "Try Anyway"
-msgstr "Усё роўна паспрабаваць"
-
-#. Translators: Replace this with your name for it to show up in the about dialog
-#: bioscope/widgets/window.py:1059
-msgid "translator-credits"
-msgstr "Юрась Шумовіч <shumovichy@gmail.com>"
-
-#: bioscope/widgets/window.py:1114
-msgid "Screenshot captured"
-msgstr "Здымак экрана зроблены"
-
-#: bioscope/widgets/window.py:1116
-msgid "Show in Files"
-msgstr "Паказаць праз «Файлы»"
-
-#: bioscope/gtk/options.blp:17
-msgid "_Language"
-msgstr "_Мова"
-
-#: bioscope/gtk/options.blp:21
-msgid "_Subtitles"
-msgstr "_Субцітры"
-
-#: bioscope/gtk/options.blp:26
-msgid "_Repeat"
-msgstr "_Паўтор"
-
-#: bioscope/gtk/options.blp:30
-msgid "Rotate"
-msgstr "Павярнуць"
-
-#: bioscope/gtk/options.blp:61
-msgid "Playback Speed"
-msgstr "Хуткасць прайгравання"
-
-#: bioscope/gtk/options.blp:107
-msgid "Rotate Left"
-msgstr "Павярнуць улева"
-
-#: bioscope/gtk/options.blp:118
-msgid "Rotate Right"
-msgstr "Павярнуць управа"
-
-#: bioscope/gtk/options.blp:128
+#: bioscope/resources/ui/options.blp
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Playback Options"
 msgstr "Параметры прайгравання"
 
-#: bioscope/gtk/shortcuts-dialog.blp:6
-msgid "General"
-msgstr "Агульныя"
-
-#: bioscope/gtk/shortcuts-dialog.blp:9
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Show Shortcuts"
 msgstr "Паказаць спалучэнні клавіш"
 
-#: bioscope/gtk/shortcuts-dialog.blp:14
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Open Video"
 msgstr "Адкрыць відэа"
 
-#: bioscope/gtk/shortcuts-dialog.blp:19
-msgid "Video Options"
-msgstr "Параметры відэа"
-
-#: bioscope/gtk/shortcuts-dialog.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Take Screenshot"
 msgstr "Зрабіць здымак экрана"
 
-#: bioscope/gtk/shortcuts-dialog.blp:34
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "New Window"
+msgstr "Новае акно"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Close Window"
 msgstr "Закрыць акно"
 
-#: bioscope/gtk/shortcuts-dialog.blp:39
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Quit"
 msgstr "Выйсці"
 
-#: bioscope/gtk/shortcuts-dialog.blp:45
+#: bioscope/resources/ui/shortcuts-dialog.blp
+#: bioscope/resources/ui/sound-options.blp
 msgid "Volume"
 msgstr "Гучнасць"
 
-#: bioscope/gtk/shortcuts-dialog.blp:48
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Increase Volume"
 msgstr "Павялічыць гучнасць"
 
-#: bioscope/gtk/shortcuts-dialog.blp:53
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Decrease Volume"
 msgstr "Паменшыць гучнасць"
 
-#: bioscope/gtk/shortcuts-dialog.blp:58 bioscope/gtk/sound-options.blp:24
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Mute/Unmute"
 msgstr "Адключыць/уключыць гук"
 
-#: bioscope/gtk/shortcuts-dialog.blp:64
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "View"
 msgstr "Выгляд"
 
-#: bioscope/gtk/shortcuts-dialog.blp:67 bioscope/gtk/window.blp:449
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
 msgid "Toggle Fullscreen"
 msgstr "Поўнаэкранны рэжым"
 
-#: bioscope/gtk/shortcuts-dialog.blp:72
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Exit Fullscreen"
 msgstr "Выйсці з поўнаэкраннага рэжыму"
 
-#: bioscope/gtk/shortcuts-dialog.blp:78
-msgid "Playback"
-msgstr "Прайграванне"
-
-#: bioscope/gtk/shortcuts-dialog.blp:81
+#: bioscope/resources/ui/shortcuts-dialog.blp
 msgid "Play/Pause"
 msgstr "Прайграванне/паўза"
 
-#: bioscope/gtk/shortcuts-dialog.blp:86 bioscope/gtk/window.blp:142
-msgid "Go Back 10 Seconds"
-msgstr "Назад на 10 секунд"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Back"
+msgstr "Назад"
 
-#: bioscope/gtk/shortcuts-dialog.blp:91 bioscope/gtk/window.blp:178
-msgid "Go Forward 10 Seconds"
-msgstr "Наперад на 10 секунд"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Seek Forward"
+msgstr "Пераматаць наперад"
 
-#: bioscope/gtk/sound-options.blp:48
-msgid "Adjust Volume"
-msgstr "Змяненне гучнасці"
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Decrease Playback Speed"
+msgstr "Паменшыце хуткасць адлюстравання"
 
-#: bioscope/gtk/window.blp:6
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Increase Playback Speed"
+msgstr "Павялічыць хуткасць адлюстроўвання"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Frame"
+msgstr "Папярэдні відэа кадр"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Frame"
+msgstr "Наступны кадр"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Loop a Part"
+msgstr "Паўтараць фрагмент"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Skip Intro or Credits"
+msgstr "Прапусціць застаўку / Прапусціць тытры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Chapter"
+msgstr "Папярэдні раздзел"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Chapter"
+msgstr "Наступны раздзел"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Queue"
+msgstr "Паказаць чаргу"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Previous Video"
+msgstr "Папярэдняе відэа"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp bioscope/resources/ui/window.blp
+msgid "Next Video"
+msgstr "Наступнае відэа"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Undo Last Queue Change"
+msgstr "Адмяніць апошні змены ў спіс гульняў"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Move Video Up or Down"
+msgstr "Перасоўвайце відэа ўверх або ўніз"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Remove Video"
+msgstr "Зніміце відэа"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Audio and Subtitles"
+msgstr "Аўдыя і субтытры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Audio Track"
+msgstr "Наступная гукавая дарожка"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Audio Track"
+msgstr "Папярэдняя гукавая дарожка"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show or Hide Subtitles"
+msgstr "Паказаць або схаваць субтытры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Earlier"
+msgstr "Паказаць субтытры раней"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Show Subtitles Later"
+msgstr "Паказаць субтытры пазней"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Subtitles"
+msgstr "Наступныя субцітры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Previous Subtitles"
+msgstr "Папярэднія субцітры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Next Second Subtitles"
+msgstr "Змяніць другія субцітры"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Picture"
+msgstr "Відарыс"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom In"
+msgstr "Павялічыць"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Zoom Out"
+msgstr "Паменшыць"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Reset Zoom"
+msgstr "Скінуць маштаб"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Contrast"
+msgstr "Паменшыць кантраст"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Contrast"
+msgstr "Павялічыць кантраст"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Darker"
+msgstr "Зніжэнне яркасці"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Brighter"
+msgstr "Павялічыць яркасць"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Gamma"
+msgstr "Зніжэнне гама"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Gamma"
+msgstr "Павелічэнне гама"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "Less Saturation"
+msgstr "Зніжэнне насычэння колерам"
+
+#: bioscope/resources/ui/shortcuts-dialog.blp
+msgid "More Saturation"
+msgstr "Павялічыць насычанасць колерам"
+
+#: bioscope/resources/ui/sound-options.blp
+msgid "Mute"
+msgstr "Адключыць гук"
+
+#: bioscope/resources/ui/window.blp
 msgid "_New Window"
 msgstr "_Новае акно"
 
-#: bioscope/gtk/window.blp:7
+#: bioscope/resources/ui/window.blp
 msgid "_Open…"
 msgstr "_Адкрыць…"
 
-#: bioscope/gtk/window.blp:12
-msgid "Show in _Files"
-msgstr "Паказаць праз «_Файлы»"
+#: bioscope/resources/ui/window.blp
+msgid "Open _Folder…"
+msgstr "_Адкрыць папку…"
 
-#: bioscope/gtk/window.blp:20
+#: bioscope/resources/ui/window.blp
+msgid "Open _URL…"
+msgstr "Адкрыць _URL…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Watch _History"
+msgstr "_Гісторыя праглядаў"
+
+#: bioscope/resources/ui/window.blp
+msgid "Add to _Queue…"
+msgstr "_Дадаць у чаргу…"
+
+#: bioscope/resources/ui/window.blp
+msgid "Show in Fi_les"
+msgstr "_Паказаць праз «Файлы»"
+
+#: bioscope/resources/ui/window.blp
+msgid "Media _Information"
+msgstr "_Звесткі пра медыяфайл"
+
+#: bioscope/resources/ui/window.blp
+msgid "_Picture-in-Picture"
+msgstr "_Відарыс у відарысе"
+
+#: bioscope/resources/ui/window.blp
 msgid "Take _Screenshot"
 msgstr "Зрабіць _здымак экрана"
 
-#: bioscope/gtk/window.blp:27
+#: bioscope/resources/ui/window.blp
 msgid "_Keyboard Shortcuts"
 msgstr "_Спалучэнні клавіш"
 
-#: bioscope/gtk/window.blp:28
-msgid "_About Video Player"
-msgstr "_Аб праграме"
+#: bioscope/resources/ui/window.blp
+msgid "P_references"
+msgstr "_Налады"
 
-#: bioscope/gtk/window.blp:61
-msgid "Drop Video to Play"
-msgstr "Перацягніце відэа, каб яго прайграць"
+#: bioscope/resources/ui/window.blp
+msgid "_About Bioscope"
+msgstr "_Аб праграме Bioscope"
 
-#: bioscope/gtk/window.blp:76 bioscope/gtk/window.blp:489
+#: bioscope/resources/ui/window.blp
 msgid "Main Menu"
 msgstr "Галоўнае меню"
 
-#: bioscope/gtk/window.blp:85
-msgid "Watch Videos"
-msgstr "Прагляд відэа"
-
-#: bioscope/gtk/window.blp:86
+#: bioscope/resources/ui/window.blp
 msgid "Drag and drop videos here"
 msgstr "Перацягніце відэа сюды"
 
-#: bioscope/gtk/window.blp:89
-msgid "Open…"
-msgstr "Адкрыць…"
-
-#: bioscope/gtk/window.blp:102
+#: bioscope/resources/ui/window.blp
 msgid "Unable to Play Video"
 msgstr "Немагчыма прайграць відэа"
 
-#: bioscope/gtk/window.blp:107
-msgid "Missing Plugin"
-msgstr "Плагін адсутнічае"
+#: bioscope/resources/ui/window.blp
+msgid "Missing Codec"
+msgstr "Адсутнічае кодэк"
 
-#: bioscope/gtk/window.blp:269
+#: bioscope/resources/ui/window.blp
 msgid "Toggle Duration/Remaining"
 msgstr "Паказваць працягласць або колькі часу засталося"
 
-#: bioscope/gtk/window.blp:324
-msgid "Resume"
-msgstr "Узнавіць"
+#: bioscope/resources/ui/window.blp
+msgid "Add Audio File"
+msgstr "Дадаць аўдыёфайл"
 
-#: bioscope/gtk/window.blp:364
-msgid "Start Again"
-msgstr "Прайграваць спачатку"
+#~ msgid "Video Player"
+#~ msgstr "Відэапрайгравальнік"
 
-#: bioscope/gtk/window.blp:551
-msgid "Video"
-msgstr "Відэа"
+#~ msgid "Watch without distraction"
+#~ msgstr "Прагляд без перашкод"
 
-#: bioscope/gtk/window.blp:561
-msgid "Subtitles"
-msgstr "Субцітры"
+#~ msgid ""
+#~ "Play your favorite movies and video files without hassle. Video Player "
+#~ "features simple playback controls that fade out of your way when you're "
+#~ "watching, fullscreen, adjustable playback speed, multiple language and "
+#~ "subtitle tracks, and screenshots — everything you need for a straightforward"
+#~ " viewing experience."
+#~ msgstr ""
+#~ "Глядзіце ўлюбёныя фільмы і відэафайлы без перашкод. Відэапрайгравальнік мае "
+#~ "простыя элементы кіравання, якія знікаюць падчас прагляду, а таксама "
+#~ "поўнаэкранны рэжым, змяненне хуткасці прайгравання, здымкі экрана, падтрымку"
+#~ " некалькіх моў для аўдыядарожак і субцітраў — усё, што трэба для простага "
+#~ "прагляду."
 
-#~ msgid "File"
-#~ msgstr "Файл"
+#~ msgid "The GNOME Project"
+#~ msgstr "Праект GNOME"
 
-#~ msgid "Window"
-#~ msgstr "Акно"
+#~ msgid "The app playing a video"
+#~ msgstr "Праграма прайграе відэа"
+
+#~ msgid "Undetermined"
+#~ msgstr "Нявызначана"
+
+#~ msgid "None"
+#~ msgstr "Няма"
+
+#~ msgid "Add Subtitle File…"
+#~ msgstr "Дадаць файл субцітраў…"
+
+#~ msgid "No plugin available for this media type"
+#~ msgstr "Для гэтага тыпу мультымедыя плагіны недаступны"
+
+#~ msgid "Unable to install the required plugin"
+#~ msgstr "Немагчыма ўсталяваць патрэбны плагін"
+
+#~ msgid "Installing…"
+#~ msgstr "Усталяванне…"
+
+#~ msgid "“{}” codecs are required to play this video"
+#~ msgstr "Каб прайграць гэта відэа патрабуюцца кодэкі «{}»"
+
+#~ msgid "Install Plugin"
+#~ msgstr "Усталяваць плагін"
+
+#~ msgid "The “{}” codecs required to play this video could not be found"
+#~ msgstr "Не знойдзены кодэкі «{}», якія патрабуюцца каб прайграць гэта відэа"
+
+#~ msgid "Try Anyway"
+#~ msgstr "Усё роўна паспрабаваць"
+
+#~ msgid "Screenshot captured"
+#~ msgstr "Здымак экрана зроблены"
+
+#~ msgid "_Language"
+#~ msgstr "_Мова"
+
+#~ msgid "_Repeat"
+#~ msgstr "_Паўтор"
+
+#~ msgid "Playback Speed"
+#~ msgstr "Хуткасць прайгравання"
+
+#~ msgid "Rotate Left"
+#~ msgstr "Павярнуць улева"
+
+#~ msgid "Rotate Right"
+#~ msgstr "Павярнуць управа"
+
+#~ msgid "Video Options"
+#~ msgstr "Параметры відэа"
+
+#~ msgid "Go Back 10 Seconds"
+#~ msgstr "Назад на 10 секунд"
+
+#~ msgid "Go Forward 10 Seconds"
+#~ msgstr "Наперад на 10 секунд"
+
+#~ msgid "Adjust Volume"
+#~ msgstr "Змяненне гучнасці"
+
+#~ msgid "Show in _Files"
+#~ msgstr "Паказаць праз «_Файлы»"
+
+#~ msgid "_About Video Player"
+#~ msgstr "_Аб праграме"
+
+#~ msgid "Drop Video to Play"
+#~ msgstr "Перацягніце відэа, каб яго прайграць"
+
+#~ msgid "Watch Videos"
+#~ msgstr "Прагляд відэа"
+
+#~ msgid "Open…"
+#~ msgstr "Адкрыць…"
+
+#~ msgid "Missing Plugin"
+#~ msgstr "Плагін адсутнічае"
 
 #~ msgid "Keyboard Shortcuts"
 #~ msgstr "Спалучэнні клавіш"
 
 #~ msgid "Help"
 #~ msgstr "Даведка"
-
-#~ msgid "Bioscope"
-#~ msgstr "Bioscope"
-
-#~ msgid "_About Bioscope"
-#~ msgstr "_Аб праграме"

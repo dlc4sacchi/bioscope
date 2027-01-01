@@ -1,5 +1,6 @@
 name: Test and package
 on:
+  pull_request:
   push:
     branches: ['**']
 
@@ -7,20 +8,40 @@ permissions:
   contents: read
 
 jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - run: python -m pip install --group dev
+      - run: python -m pip install --no-deps --group gtk-stubs
+      - run: ruff check bioscope tests typings
+      - run: ruff format --check bioscope tests typings
+      - run: pyright
+      - run: sudo apt-get update && sudo apt-get install -y gettext
+      - run: build-aux/check-translations.sh
+
   packages:
+    needs: quality
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
 
+      - run: mkdir artifacts
+
       - name: Test and build the Flatpak
+        if: github.event_name == 'push'
         run: |
           sudo apt-get update
           sudo apt-get install -y flatpak flatpak-builder
           flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
           id=io.github.dlc4sacchi.Bioscope
-          mkdir artifacts
           flatpak-builder -y --user --install-deps-from=flathub --jobs=2 --repo="$RUNNER_TEMP/repo" "$RUNNER_TEMP/app" "build-aux/flatpak/$id.yml"
           flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo "$RUNNER_TEMP/repo" artifacts/Bioscope-x86_64.flatpak "$id" stable
 
@@ -28,16 +49,22 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/src/artifacts" -w /src ubuntu:26.04 bash -euc '
             apt-get update
-            DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends meson gettext blueprint-compiler libgtk-4-dev libadwaita-1-dev libmpv-dev python3-mpv python3-gi ffmpeg dbus-daemon desktop-file-utils appstream
+            DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends meson gettext blueprint-compiler libgtk-4-dev libadwaita-1-dev libmpv-dev python3-mpv python3-gi ffmpeg dbus-daemon desktop-file-utils appstream libglib2.0-bin xvfb xauth libegl-mesa0 libglx-mesa0 libgl1-mesa-dri adwaita-icon-theme
             build-aux/ubuntu.sh
+            # The minimal Ubuntu image excludes message catalogs by default.
+            dpkg --path-include="/usr/share/locale/*/LC_MESSAGES/bioscope.mo" --unpack artifacts/*.deb
+            glib-compile-schemas /usr/share/glib-2.0/schemas
+            python3 tests/installed.py /usr/bin/bioscope
           '
 
       - name: Prepare the source archive
+        if: github.event_name == 'push'
         run: |
           version=$(awk '/^Version:/ {print $2}' build-aux/bioscope.spec)
           git archive --prefix="bioscope-$version/" -o "artifacts/bioscope-$version.tar.gz" HEAD
 
       - name: Test and build for Fedora
+        if: github.event_name == 'push'
         run: |
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /tmp registry.fedoraproject.org/fedora:45 bash -euc '
             dnf install -y rpm-build dnf5-plugins
@@ -51,6 +78,7 @@ jobs:
           '
 
       - name: Test and build for Arch Linux
+        if: github.event_name == 'push'
         run: |
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" archlinux:base-devel bash -euc '
             pacman -Syu --noconfirm --needed pacman-contrib namcap sudo
@@ -68,6 +96,7 @@ jobs:
           '
 
       - name: Bundle the x86-64 AppImage
+        if: github.event_name == 'push'
         run: |
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /out archlinux:base bash -euc '
             pacman -Syu --noconfirm --needed curl binutils file patchelf squashfs-tools zstd findutils gawk mesa libarchive xz strace rsync

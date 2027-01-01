@@ -9,14 +9,14 @@ import gi
 
 gi.require_version("Gtk", "4.0")
 
-import bioscope  # noqa: E402
+import bioscope
 
 bioscope.logger = mock.Mock()
 bioscope.APP_ID = "org.example.App"
 
-from gi.repository import Gio, GLib  # noqa: E402
+from gi.repository import Gio, GLib
 
-from bioscope import install  # noqa: E402
+from bioscope import install
 
 
 class InstallTest(unittest.TestCase):
@@ -40,7 +40,8 @@ class InstallTest(unittest.TestCase):
         arguments = self.bus.call.call_args.args[4]
         self.assertIsInstance(arguments, GLib.Variant)
         self.assertEqual(
-            arguments.unpack(), (["ddcutil"], "hide-confirm-search", "org.example.App.desktop", {})
+            arguments.unpack(),
+            (["ddcutil"], "hide-confirm-search", "org.example.App.desktop", {}),
         )
         self.answer()
         self.open_guide.assert_not_called()
@@ -58,8 +59,9 @@ class InstallTest(unittest.TestCase):
             ("fedora", "fedora"),
             (None, "external-monitor-brightness"),
         ):
-            with self.subTest(system=system), mock.patch.object(
-                GLib, "get_os_info", return_value=system
+            with (
+                self.subTest(system=system),
+                mock.patch.object(GLib, "get_os_info", return_value=system),
             ):
                 install.install_ddcutil(self.window)
                 self.answer("org.freedesktop.DBus.Error.UnknownMethod")
@@ -95,7 +97,9 @@ class InstallTest(unittest.TestCase):
                 self.open_guide.assert_called_once_with(self.window, install.CODEC_HELP)
                 repo.write_text("[rpmfusion-free]\nenabled=1\n")
                 install.get_codecs(self.window)
-                self.assertEqual(self.bus.call.call_args.args[4].unpack()[0], [install.CODECS])
+                self.assertEqual(
+                    self.bus.call.call_args.args[4].unpack()[0], [install.CODECS]
+                )
                 override.write_text("[rpmfusion-free]\nenabled=0\n")
                 self.assertFalse(install.can_install_codecs())
                 override.write_text("invalid")
