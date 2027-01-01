@@ -104,5 +104,5 @@ modules:
     run-tests: true
     sources:
       - type: dir
-        path: .
+        path: ../..
         skip: [.git, .flatpak-builder, artifacts, _build]

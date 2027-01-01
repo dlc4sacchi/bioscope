@@ -26,6 +26,6 @@ pkgbase = bioscope
 	depends = glib2
 	optdepends = ddcutil: brightness controls for external monitors
 	source = bioscope-0.1.0.tar.gz::https://github.com/dlc4sacchi/bioscope/archive/refs/tags/v0.1.0.tar.gz
-	sha256sums = 25c7fa216038e9080ad847712b1625b56385d27e8c997e57466b1d0f86436b90
+	sha256sums = 254dce83e1adaf79016513712fdbcfde232388be2a16ba6bdd627578fab33bee
 
 pkgname = bioscope

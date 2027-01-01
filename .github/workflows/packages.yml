@@ -1,5 +1,8 @@
 name: Test and package
-on: [push]
+on:
+  push:
+    branches: ['**']
+
 permissions:
   contents: read
 
@@ -18,7 +21,7 @@ jobs:
           flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
           id=io.github.dlc4sacchi.Bioscope
           mkdir artifacts
-          flatpak-builder -y --user --install-deps-from=flathub --jobs=2 --repo="$RUNNER_TEMP/repo" "$RUNNER_TEMP/app" "$id.yml"
+          flatpak-builder -y --user --install-deps-from=flathub --jobs=2 --repo="$RUNNER_TEMP/repo" "$RUNNER_TEMP/app" "build-aux/flatpak/$id.yml"
           flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo "$RUNNER_TEMP/repo" artifacts/Bioscope-x86_64.flatpak "$id" stable
 
       - name: Test and build for Ubuntu and Debian
@@ -26,19 +29,19 @@ jobs:
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/src/artifacts" -w /src ubuntu:26.04 bash -euc '
             apt-get update
             DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends meson gettext blueprint-compiler libgtk-4-dev libadwaita-1-dev libmpv-dev python3-mpv python3-gi ffmpeg dbus-daemon desktop-file-utils appstream
-            packaging/ubuntu.sh
+            build-aux/ubuntu.sh
           '
 
       - name: Prepare the source archive
         run: |
-          version=$(awk '/^Version:/ {print $2}' packaging/bioscope.spec)
+          version=$(awk '/^Version:/ {print $2}' build-aux/bioscope.spec)
           git archive --prefix="bioscope-$version/" -o "artifacts/bioscope-$version.tar.gz" HEAD
 
       - name: Test and build for Fedora
         run: |
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /tmp registry.fedoraproject.org/fedora:45 bash -euc '
             dnf install -y rpm-build dnf5-plugins
-            spec=/src/packaging/bioscope.spec
+            spec=/src/build-aux/bioscope.spec
             dnf builddep -y "$spec"
             cp /out/*.tar.gz .
             curl -fsSLO "$(grep ^Source1: "$spec" | cut -d: -f2- | xargs)"
@@ -53,10 +56,10 @@ jobs:
             pacman -Syu --noconfirm --needed pacman-contrib namcap sudo
             useradd -m builder
             cd /home/builder
-            cp /src/packaging/aur/PKGBUILD /out/*.tar.gz .
+            cp /src/build-aux/aur/PKGBUILD /out/*.tar.gz .
             chown builder PKGBUILD
             pacman -S --needed --noconfirm $(sudo -u builder makepkg --printsrcinfo | awk "/^[[:space:]]+(depends|makedepends|checkdepends) = / {print \$3}")
-            # Test the source from this push before the tag exists.
+            # Test the source from this branch instead of the release archive.
             sudo -u builder updpkgsums
             sudo -u builder makepkg --clean
             pacman -U --noconfirm *.pkg.tar.zst
@@ -69,7 +72,7 @@ jobs:
           docker run --rm -v "$PWD:/src:ro" -v "$PWD/artifacts:/out" -w /out archlinux:base bash -euc '
             pacman -Syu --noconfirm --needed curl binutils file patchelf squashfs-tools zstd findutils gawk mesa libarchive xz strace rsync
             pacman -U --noconfirm bioscope-*.pkg.tar.zst
-            /src/packaging/appimage.sh
+            /src/build-aux/appimage.sh
             ./Bioscope-x86_64.AppImage --appimage-extract-and-run ffprobe -version
           '
 
